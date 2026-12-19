@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>Planner Financeiro</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-W/hlpJ5D9ZULMSrMsiiVqdlpuqwm6n/uuDPfYVoHrsk=' 'sha256-/sq/USVZ6Mo65i2CSxSH6jSVhDwBiiDh1rIobVGEUn0=' 'sha256-I3+0CcC5I40QuY3ILUCyYCUhX3d81mPTyy0WCURN95M=' https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; worker-src 'self' blob: https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://login.microsoftonline.com https://graph.microsoft.com https://*.1drv.com https://*.sharepoint.com https://*.microsoftpersonalcontent.com https://*.onedrive.com https://*.live.com; manifest-src 'self'; frame-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-P2CUqMUKJ0OO7ucw4aP/TCbsLHeuU0mo1+wDgtrwfp8=' 'sha256-/sq/USVZ6Mo65i2CSxSH6jSVhDwBiiDh1rIobVGEUn0=' 'sha256-McdTrvacM0p5V8SgOrtK2U9ROPQkJn1STsJk7OOSA64=' https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; worker-src 'self' blob: https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://login.microsoftonline.com https://graph.microsoft.com https://*.1drv.com https://*.sharepoint.com https://*.microsoftpersonalcontent.com https://*.onedrive.com https://*.live.com; manifest-src 'self'; frame-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="theme-color" content="#FAF8FF">
@@ -1488,9 +1488,11 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       const gastosMes = SP.gastos.reduce((a, g) => a + (g.data && !g.fixa && g.data >= ym && g.data < next ? num(g.valor) : 0), 0);
       // gastos variáveis do plano: orçamento por categoria (sem limites nem "geral", é só o que foi registado)
       const orcM = orcMes(SP, key, fixasCat, hojeFull);
+      // o que se pagou com o cartão refeição conta no orçamento, mas não sai da conta principal
+      const noCartao = SP.gastos.reduce((a, g) => a + (g.conta === 'Cartão refeição' && g.data && !g.fixa && g.data >= ym && g.data < next ? num(g.valor) : 0), 0), cartaoGasto = Math.max(0, Math.min(noCartao, orcM.varPlano));
       months.push({ i, ym, key, fase: faseDe(per), dias, uteis, hol, fer, pont, pontDesc, km: num(per.km), per,
         bruto, liq, irs: irsT, X, contaX, subs: sub, subsExcesso, subsAuto, subsAutoLiq, comb, port, manut, fixas, fixasCat, extra, gastosMes, varPlano: orcM.varPlano, orc: orcM, preco, cartao: per.cartao,
-        G: subsAutoLiq, H: 0, totalDesp: comb + port + manut + fixas + extra + orcM.varPlano, man });
+        G: subsAutoLiq, H: 0, totalDesp: comb + port + manut + fixas + extra + orcM.varPlano - cartaoGasto, cartaoGasto, man });
     }
     // extras de rendimento (valor automático = salário líquido do mês da data)
     const liqPorMes = {}; months.forEach(mo => { liqPorMes[mo.key] = mo.liq; });
@@ -1963,7 +1965,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   function saldoConta(S, conta, hoje) {
     const s = (S.saldos || {})[conta]; if (!s || !has(s.valor) || !s.data) return null;
     const dep = x => x.conta === conta && x.data && x.data > s.data && x.data <= hoje;
-    const g = (S.gastos || []).filter(dep).reduce((a, x) => a + num(x.valor), 0), r = (S.extras || []).filter(x => dep(x) && x.freq === 'Única' && x.contar === 'Sim' && has(x.valor)).reduce((a, x) => a + num(x.valor), 0);
+    const g = (S.gastos || []).filter(dep).reduce((a, x) => a + num(x.valor), 0), r = (S.extras || []).filter(x => dep(x) && x.freq === 'Única' && (x.contar === 'Sim' || x.soSaldo) && has(x.valor)).reduce((a, x) => a + num(x.valor), 0);
     return { valor: Math.round((num(s.valor) - g + r) * 100) / 100, data: s.data, mexido: g !== 0 || r !== 0 };
   }
   // saídas que já parecem estar registadas (mesma data e mesmo valor) e entradas já registadas
@@ -3048,6 +3050,9 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
   const numPt = s => { s = String(s).replace(/\s/g, ''); if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, ''); return parseFloat(s.replace(',', '.')); };
   function lerLinha(txt) {
+    // «900 ordenado e 150 no cartão»: são duas entradas, cada uma na sua conta
+    const dois = /^(.*(?:ordenado|sal[aá]rio).*?)\s+e\s+(.*(?:cart[aã]o|alimenta[cç][aã]o|refei[cç][aã]o).*)$/i.exec(String(txt).trim());
+    if (dois && /\d/.test(dois[1]) && /\d/.test(dois[2])) { const a = lerLinha(dois[1]), b = lerLinha('recebi ' + dois[2].replace(/^\s*(recebi|recebido|entrou)\s+/i, '')); if (a.tipo === 'r' && b.valor > 0) a.mais = b.valor; return a; }
     let t = ' ' + limpaTexto(txt, 160).trim() + ' '; const o = { tipo: 'g', valor: null, data: '', litros: null, km: null, desc: '', cat: '', comb: false }, hi = hojeIso();
     const tira = (re, f) => { const m = re.exec(t); if (!m || (f && f(m) === false)) return false; t = t.slice(0, m.index) + ' ' + t.slice(m.index + m[0].length); return true; };
     if (tira(/^\s*\+/) || tira(/\s(recebi|recebido|entrou|ganhei|deram-me)(?=\s)/i)) o.tipo = 'r'; else if (/\s(reembolso|sal[aá]rio|subs[ií]dio|devolu[cç][aã]o)(?=\s)/i.test(t)) o.tipo = 'r';
@@ -3058,15 +3063,19 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       tira(/\s(\d{3} \d{3}|\d{1,3}(?:\.\d{3})+|\d+)\s*km(?=\s)/i, m => { o.km = numPt(m[1]); });
     tira(/\s(\d+(?:[.,]\d+)?)\s*(?:litros?|lts?|l)(?=\s)/i, m => { o.litros = numPt(m[1]); });
     const ac = lerAcerto(t); t = ac.t + ' '; o.ac = ac;
+    // «no cartão» ou «cartão refeição»: vai para essa conta (o cartão de crédito ou de débito não conta)
+    if (!tira(/\s(?:(?:no|com o|pelo|do)\s+)?cart[aã]o\s+(?:de\s+)?refei[cç][aã]o(?=\s)/i)) { if ((E.periodoAt(S, o.data || hi) || {}).cartao === 'Sim' && tira(/\s(?:no|com o|pelo)\s+cart[aã]o(?!\s+de\s)(?=\s)/i)) o.conta = 'Cartão refeição'; } else o.conta = 'Cartão refeição';
+    if (o.tipo === 'r' && /\s(?:sub\.?|subs[ií]dio)\s+(?:de\s+)?(?:alimenta[cç][aã]o|refei[cç][aã]o)(?=\s)/i.test(t) && (E.periodoAt(S, o.data || hi) || {}).cartao === 'Sim') o.conta = 'Cartão refeição';
     const N = '(\\d{1,3}(?:\\.\\d{3})+(?:,\\d{1,2})?|\\d+(?:[.,]\\d{1,2})?)', v = m => { o.valor = numPt(m[1]); };
     if (!tira(new RegExp('\\s' + N + '\\s*(?:€|euros?|eur)(?=\\s)', 'i'), v) && !tira(/\s(\d+[.,]\d{1,2})(?=\s)/, v)) { if (/^\s+\d/.test(t)) tira(new RegExp('^\\s*' + N + '(?=\\s)'), v); else { const todos = t.match(new RegExp('\\s' + N + '(?=\\s)', 'g')); if (todos) { const u = todos[todos.length - 1], k = t.lastIndexOf(u); o.valor = numPt(u); t = t.slice(0, k) + ' ' + t.slice(k + u.length); } } }
     let d = t.replace(/\s+/g, ' ').trim().replace(/^(de|do|da|no|na|em|para|pelo|pela|com) /i, '').replace(/ (de|do|da|no|na|em|a|por)$/i, ''); if (d) d = d[0].toUpperCase() + d.slice(1);
     o.desc = d; if (ac.modo === 'emprestei' || ac.modo === 'devo') { o.tipo = 'g'; o.desc = ac.modo === 'devo' ? d : 'Emprestei' + (ac.quem ? ' ' + ac.prep + ' ' + ac.quem : ''); o.nota = d; o.cat = catNomes().indexOf('Transferências') >= 0 ? 'Transferências' : ''; return o; }
     if (o.tipo === 'r') ac.modo = ''; if (o.tipo === 'g') { const c = adivinhaCat(d, o.valor || 0); o.cat = c.cat || ''; o.comb = !!c.comb; if (c.desc) o.desc = c.desc; } else { const nd = E.normalizaDesc(d); o.cat = LISTAS.tipos.find(x => nd.split(' ').some(w => w.length > 4 && E.normalizaDesc(x).indexOf(w.slice(0, 6)) >= 0)) || 'Outro'; }
+    if (o.tipo === 'r') { if (/ (ordenado|salario|vencimento) /.test(' ' + E.normalizaDesc(d) + ' ')) o.cat = 'Salário'; else if (/ (alimentacao|refeicao) /.test(' ' + E.normalizaDesc(d) + ' ')) o.cat = 'Outro'; }
     if (o.litros && o.tipo === 'g') { o.comb = true; if (!o.cat && catNomes().indexOf('Carro') >= 0) o.cat = 'Carro'; }
     return o;
   }
-  function rapidoLido() { const o = lerLinha(rapido.txt.replace(/,$/, '')); o.sug = o.cat; if (rapido.data) o.data = rapido.data; if (!o.data) o.data = hojeIso(); if (rapido.cat) { o.cat = rapido.cat; if (rapido.cat !== o.sug && !o.litros) o.comb = false; } return o; }
+  function rapidoLido() { const o = lerLinha(rapido.txt.replace(/,$/, '')); o.sug = o.cat; if (rapido.data) o.data = rapido.data; if (rapido.conta) o.conta = rapido.conta === 'Principal' ? '' : rapido.conta; if (!o.data) o.data = hojeIso(); if (rapido.cat) { o.cat = rapido.cat; if (rapido.cat !== o.sug && !o.litros) o.comb = false; } return o; }
   const quandoTxt = d => { const hi = hojeIso(); return d === hi ? 'hoje' : d === addDiasIso(hi, -1) ? 'ontem' : diaTxt(d); };
   const nomeDe = o => o.desc || (o.comb ? 'Combustível' : o.cat || (o.tipo === 'r' ? 'Entrada' : 'Gasto'));
   function kmErro(km, data, fora) {
@@ -3075,6 +3084,9 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     return !(km > 0) || km > 5e6 ? 'Os km não parecem certos.' : a && km <= num(a.kmConta) ? 'Os km têm de passar os do abastecimento anterior (' + f0.format(num(a.kmConta)) + ').' : d && km >= num(d.kmConta) ? 'Os km têm de ser menos do que os do abastecimento seguinte (' + f0.format(num(d.kmConta)) + ').' : '';
   }
   function rapidoErro(o) { return !(o.valor > 0) ? 'Falta o valor.' : o.valor > 1e7 ? 'O valor é demasiado alto.' : o.data > hojeIso() ? 'A data ainda não chegou.' : o.litros && (o.litros > 500 || o.valor / o.litros > 20 || o.valor / o.litros < 0.3) ? 'Os litros não batem certo com o valor.' : o.km != null && o.comb ? kmErro(o.km, o.data, -1) : ''; }
+  // no registo à mão escolhe-se a conta; só aparece a quem usa cartão refeição
+  const usaCartao = () => { const per = E.periodoAt(S, hojeIso()) || {}; return (per.cartao === 'Sim' && num(per.subs) > 0) || !!(S.saldos || {})['Cartão refeição'] || S.gastos.some(g => g.conta === 'Cartão refeição'); };
+  const contaRapida = o => !usaCartao() || o.ac.modo === 'devo' ? '' : '<div class="rg-f" role="group" aria-label="Conta">' + [['Principal', '🏦'], ['Cartão refeição', '🍽️']].map((c, i) => '<button type="button" class="rg-b" data-act="q-conta:' + i + '" aria-pressed="' + ((o.conta || 'Principal') === c[0]) + '"><span aria-hidden="true">' + c[1] + '</span>' + esc(c[0]) + '</button>').join('') + '</div>';
   function habituais() {
     const de = addDiasIso(hojeIso(), -90), m = {}, rec = S.fixas.map(f => E.normalizaDesc(f.texto || '')).filter(Boolean); S.gastos.forEach(g => { if (!(g.data >= de) || g.fixa || rec.some(t => E.normalizaDesc(g.desc).indexOf(t) >= 0) || g.comb || PV_FIXAS.indexOf(g.cat) >= 0 || g.cat === 'Portagens' || !(num(g.valor) > 0)) return; const k = (E.chaveDesc(g.desc) || g.desc) + '|' + num(g.valor).toFixed(2); if (!E.chaveDesc(g.desc)) return; const x = m[k] = m[k] || { n: 0, g }; x.n++; if (g.data > x.g.data) x.g = g; });
     return Object.keys(m).map(k => m[k]).filter(x => x.n >= 3).sort((a, b) => b.n - a.n).slice(0, 5).map(x => x.g);
@@ -3083,7 +3095,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   function rapidoMeio() {
     if (!rapido.txt.trim()) {
       habLista = habituais();
-      return '<div class="rg-p vz">Escreva o valor e o que foi. Também percebe <b>ontem</b>, <b>dia 12</b>, <b>+50 prenda</b>, <b>gasóleo 40 25 L</b>, <b>30 jantar a dividir com Ana</b> e <b>emprestei 20 ao Rui</b>.</div>' + (habLista.length ? '<p class="rg-t">Habituais: um toque regista hoje</p><div class="rg-f">' + habLista.map((g, i) => '<button type="button" class="rg-b" data-act="q-hab:' + i + '"><span aria-hidden="true">' + esc(catIcon(g.cat)) + '</span>' + esc(nomeLoja(g.desc)) + ' <b>' + eur(num(g.valor)) + '</b></button>').join('') + '</div>' : '') +
+      return '<div class="rg-p vz">Escreva o valor e o que foi. Também percebe <b>ontem</b>, <b>dia 12</b>, <b>+50 prenda</b>, <b>gasóleo 40 25 L</b>, <b>30 jantar a dividir com Ana</b> e <b>emprestei 20 ao Rui</b>.</div>' + (habLista.length ? '<p class="rg-t">Habituais: um toque regista hoje</p><div class="rg-f">' + habLista.map((g, i) => '<button type="button" class="rg-b" data-act="q-hab:' + i + '"><span aria-hidden="true">' + esc(catIcon(g.cat)) + '</span>' + esc(nomeLoja(g.desc)) + ' <b>' + eur(num(g.valor)) + '</b>' + (g.conta === 'Cartão refeição' ? ' <span aria-label="no cartão refeição">🍽️</span>' : '') + '</button>').join('') + '</div>' : '') +
         '<p class="rg-t">Outras ações</p><div class="rg-o"><button type="button" class="rg-b" data-act="importa">Importar extrato</button><button type="button" class="rg-b" data-act="ir:horario">Dia de trabalho</button><button type="button" class="rg-b" data-act="ir:ferias">Férias</button></div>';
     }
     const o = rapidoLido(), g = o.tipo === 'g', hi = hojeIso(), lista = g ? usoCats() : LISTAS.tipos, ord = o.cat ? [o.cat].concat(lista.filter(c => c !== o.cat)) : lista;
@@ -3091,7 +3103,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     const acV = acertoValor(o); if (o.ac.modo === 'devo') { det.length = 0; det.push('Fica por acertar' + (o.desc ? ', ' + o.desc.toLowerCase() : ''), quandoTxt(o.data)); } else if (acV > 0) det.push((o.ac.quem || 'Outros') + (o.ac.n > 2 || !o.ac.quem ? ' devem-lhe ' : ' deve-lhe ') + eur(acV));
     const er = o.valor ? rapidoErro(o) : '';
     return '<div class="rg-p" aria-live="polite">' + chipIco(o.comb ? '⛽' : g ? catIcon(o.cat) : (TIPO_ICO[o.cat] || '✨'), g ? catCor(o.cat) : '#3FA07A') + '<span><b>' + esc(o.ac.modo === 'devo' ? 'Devo' + (o.ac.quem ? ' ' + o.ac.prep + ' ' + o.ac.quem : '') : nomeDe(o)) + '</b><small>' + esc(det.join(' · ')) + '</small></span><span class="v' + (g ? '' : ' good') + '">' + (o.valor ? (g ? '' : '+') + eur(o.valor) : '— €') + '</span></div>' + (er ? '<p class="rg-e" role="alert">' + er + '</p>' : '') +
-      '<div class="rg-f" role="group" aria-label="' + (g ? 'Categoria' : 'Tipo') + '">' + ord.map(c => '<button type="button" class="rg-b" data-act="q-cat:' + lista.indexOf(c) + '" aria-pressed="' + (c === o.cat) + '"><span aria-hidden="true">' + esc(g ? catIcon(c) : (TIPO_ICO[c] || '✨')) + '</span>' + esc(c) + '</button>').join('') + '</div>' +
+      '<div class="rg-f" role="group" aria-label="' + (g ? 'Categoria' : 'Tipo') + '">' + ord.map(c => '<button type="button" class="rg-b" data-act="q-cat:' + lista.indexOf(c) + '" aria-pressed="' + (c === o.cat) + '"><span aria-hidden="true">' + esc(g ? catIcon(c) : (TIPO_ICO[c] || '✨')) + '</span>' + esc(c) + '</button>').join('') + '</div>' + contaRapida(o) +
       '<div class="rg-f" role="group" aria-label="Data">' + [[0, 'Hoje'], [1, 'Ontem']].map(x => '<button type="button" class="rg-b" data-act="q-data:' + x[0] + '" aria-pressed="' + (o.data === addDiasIso(hi, -x[0])) + '">' + x[1] + '</button>').join('') + '<input type="date" class="rg-b" id="q-data" aria-label="Outra data" min="1990-01-01" max="' + hi + '" value="' + esc(o.data) + '"></div>';
   }
   function rapidoHtml() {
@@ -3103,7 +3115,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
   function rapidoNum() {
     const o = rapidoLido(), hi = hojeIso(), l = usoCats(), ord = l.map((c, i) => ({ c, i })); if (o.cat) ord.sort((x, y) => (y.c === o.cat) - (x.c === o.cat));
-    return '<p class="kp-v' + (rapido.txt ? '' : ' z') + '" aria-live="polite">' + esc(rapido.txt || '0') + ' <small>€</small></p><p class="kp-d">' + esc((o.cat || 'Escolha a categoria') + ', ' + quandoTxt(o.data)) + '</p><div class="rg-f" role="group" aria-label="Categoria">' + ord.map(({ c, i }) => '<button type="button" class="rg-b" data-act="q-cat:' + i + '" aria-pressed="' + (c === o.cat) + '"><span aria-hidden="true">' + esc(catIcon(c)) + '</span>' + esc(c) + '</button>').join('') + '</div><div class="rg-f" role="group" aria-label="Data">' + [[0, 'Hoje'], [1, 'Ontem']].map(x => '<button type="button" class="rg-b" data-act="q-data:' + x[0] + '" aria-pressed="' + (o.data === addDiasIso(hi, -x[0])) + '">' + x[1] + '</button>').join('') + '<input type="date" class="rg-b" id="q-data" aria-label="Outra data" min="1990-01-01" max="' + hi + '" value="' + esc(o.data) + '"></div>';
+    return '<p class="kp-v' + (rapido.txt ? '' : ' z') + '" aria-live="polite">' + esc(rapido.txt || '0') + ' <small>€</small></p><p class="kp-d">' + esc((o.cat || 'Escolha a categoria') + ', ' + quandoTxt(o.data)) + '</p><div class="rg-f" role="group" aria-label="Categoria">' + ord.map(({ c, i }) => '<button type="button" class="rg-b" data-act="q-cat:' + i + '" aria-pressed="' + (c === o.cat) + '"><span aria-hidden="true">' + esc(catIcon(c)) + '</span>' + esc(c) + '</button>').join('') + '</div>' + contaRapida(o) + '<div class="rg-f" role="group" aria-label="Data">' + [[0, 'Hoje'], [1, 'Ontem']].map(x => '<button type="button" class="rg-b" data-act="q-data:' + x[0] + '" aria-pressed="' + (o.data === addDiasIso(hi, -x[0])) + '">' + x[1] + '</button>').join('') + '<input type="date" class="rg-b" id="q-data" aria-label="Outra data" min="1990-01-01" max="' + hi + '" value="' + esc(o.data) + '"></div>';
   }
   function rapidoTecla(k) { let t = rapido.txt; if (k === 'x') t = t.slice(0, -1); else if (k === ',') { if (t.indexOf(',') < 0) t = (t || '0') + ','; } else if (!(/,\d\d$/.test(t)) && t.replace(/\D/g, '').length < 8) t = (t === '0' ? '' : t) + k; rapido.txt = t; rapidoVe(); }
   function rapidoVe() { if (rapido && rapido.num) { const m = document.getElementById('q-meio'), b = document.querySelector('[data-act="rapido-ok"]'), f = m && m.querySelector('.rg-f'), sl = f ? f.scrollLeft : 0; if (m) { m.innerHTML = rapidoNum(); const g = m.querySelector('.rg-f'); if (g) g.scrollLeft = rapido.cat !== rapido.cv ? 0 : sl; rapido.cv = rapido.cat; } if (b) b.disabled = !rapido.txt || !!rapidoErro(rapidoLido()); return; } const m = document.getElementById('q-meio'), b = document.querySelector('[data-act="rapido-ok"]'); if (!rapido || !m) return; m.innerHTML = rapidoMeio(); if (b) { b.parentNode.hidden = !rapido.txt.trim(); b.disabled = !rapido.txt.trim() || !!rapidoErro(rapidoLido()); } }
@@ -3116,11 +3128,17 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     if (acV > 0) acertos().push({ id: novoId(), quem: limpaTexto(o.ac.quem, 60), prep: o.ac.prep, valor: acV, desc: limpaTexto(o.ac.modo === 'divide' ? nome : o.ac.modo === 'devo' ? o.desc : o.nota || '', 80), data: o.data, sentido: o.ac.modo === 'devo' ? 'devo' : 'deve' });
     if (o.ac.modo === 'devo') { rapido = null; queueSave(); renderKeep(); aviso('Guardado: deve ' + eur(acV) + (o.ac.quem ? ' ' + o.ac.prep + ' ' + o.ac.quem : '') + '.', voltaAtras(antes)); return; }
     if (o.tipo === 'g') {
-      const g = { data: o.data, desc: nome, cat: catNomes().indexOf(o.cat) >= 0 ? o.cat : '', valor: o.valor, conta: 'Principal', notas: '' };
+      const g = { data: o.data, desc: nome, cat: catNomes().indexOf(o.cat) >= 0 ? o.cat : '', valor: o.valor, conta: o.conta || 'Principal', notas: '' };
       if (o.comb) { g.comb = 1; S.combustivel.abast.push({ data: o.data, valor: o.valor, litros: o.litros || '', kmConta: o.km || '', posto: RE_GASOLEO.test(E.normalizaDesc(nome)) ? '' : nome.slice(0, 60) }); }
       S.gastos.push(g); gastoMes = o.data.slice(0, 7); if (o.cat && o.cat !== o.sug && o.desc) E.aprender(S.importacao.regras, o.desc, o.cat);
-    } else S.extras.push({ data: o.data, tipo: LISTAS.tipos.indexOf(o.cat) >= 0 ? o.cat : 'Outro', desc: nome, origem: '', valor: o.valor, freq: 'Única', ate: '', conta: 'Principal', contar: 'Sim', notas: '' });
-    rapido = null; queueSave(); renderKeep(); aviso(nome + ', ' + eur(o.valor) + ': guardado.', voltaAtras(antes));
+    } else {
+      const tipo = LISTAS.tipos.indexOf(o.cat) >= 0 ? o.cat : 'Outro', x = { data: o.data, tipo, desc: nome, origem: '', valor: o.valor, freq: 'Única', ate: '', conta: o.conta || 'Principal', contar: 'Sim', notas: '' };
+      // o ordenado de um contrato e o dinheiro do cartão já estão no plano: mexem só no saldo da conta
+      if (x.conta === 'Cartão refeição' || (tipo === 'Salário' && num((E.periodoAt(S, o.data) || {}).bruto) > 0)) { x.contar = 'Não'; x.soSaldo = 1; }
+      S.extras.push(x);
+      if (o.mais > 0) S.extras.push({ data: o.data, tipo: 'Outro', desc: 'Subsídio de alimentação', origem: '', valor: o.mais, freq: 'Única', ate: '', conta: 'Cartão refeição', contar: 'Não', soSaldo: 1, notas: '' });
+    }
+    rapido = null; queueSave(); renderKeep(); aviso(nome + ', ' + eur(o.valor) + ': guardado' + (o.conta ? ' no cartão refeição.' : o.mais > 0 ? '. E ' + eur(o.mais) + ' no cartão refeição.' : '.'), voltaAtras(antes));
   }
   document.addEventListener('input', ev => { if (rapido && ev.target && ev.target.id === 'q-linha') { rapido.txt = String(ev.target.value || ''); rapidoVe(); } });
   document.addEventListener('change', ev => { if (rapido && ev.target && ev.target.id === 'q-data' && dataOk(ev.target.value)) { rapido.data = ev.target.value; rapidoVe(); } });
@@ -3530,7 +3548,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   const OBJ_ICO = [[/emerg|seguran/i, '🛟'], [/sui[cç]a|viage|mudan/i, '✈️'], [/f[eé]ria|praia/i, '🏖️'], [/carta/i, '🪪'], [/carro|astra|ibiza/i, '🚗'], [/casa|renda|m[oó]vel/i, '🏠'], [/computador|port[aá]til|\bpc\b|telem/i, '💻'], [/curso|propina|certif|licenc/i, '🎓'], [/natal|prenda/i, '🎁']];
   const objIco = nome => (OBJ_ICO.find(x => x[0].test(nome || '')) || [0, '🎯'])[1], OBJ_COR = ['#7656E0', '#E2694B', '#1F9D6B', '#D05C93', '#C48A14'];
   // entradas que já aconteceram: as importadas do extrato e as registadas a contar
-  const recebidos = () => { const hi = hojeIso(); return S.extras.filter(e => e.data && e.data <= hi && e.freq === 'Única' && num(e.valor) > 0 && (e.contar === 'Sim' || /^Importado/.test(e.notas || ''))); };
+  const recebidos = () => { const hi = hojeIso(); return S.extras.filter(e => e.data && e.data <= hi && e.freq === 'Única' && num(e.valor) > 0 && (e.contar === 'Sim' || e.soSaldo || /^Importado/.test(e.notas || ''))); };
   const somaMes = (l, ym, ate) => l.reduce((a, x) => a + (x.data && x.data.slice(0, 7) === ym && (!ate || +x.data.slice(8) <= ate) ? num(x.valor) : 0), 0);
   // pagamentos marcados até ao próximo salário e o que fica na principal depois deles
   function ateSalario() {
@@ -4019,6 +4037,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       lin('Preço do combustível (€/L)', inp(base + 'preco', { ph: f2.format(m.preco), aria: 'Preço combustível ' + k })) +
       lin('Combustível', eur(m.comb)) + lin('Portagens', eur(m.port)) + lin('Manutenção do carro', eur(m.manut)) + lin('Despesas fixas', eur(m.fixas)) +
       lin('Extras / imprevistos', inp(base + 'extras', { aria: 'Extras ' + k })) +
+      (m.cartaoGasto > 0 ? lin('Pago com o cartão refeição' + peq('Não sai da conta principal'), eur(-m.cartaoGasto)) : '') +
       lin('Gastos variáveis (plano)' + peq('Gastos já registados: ' + eur(m.gastosMes)), eur(m.varPlano)) +
       lin('Total que sai', eur(m.totalDesp), 'tot') + '</tbody></table></div>' +
       '<h3>Resultado</h3><div class="tablewrap"><table class="mini def"><tbody>' +
@@ -6107,7 +6126,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     if (tem(/ (marca|marcar|tenho|adiciona|poe|junta|vou ter) /) && tem(/ (prova|exame|teste|frequencia) /) && !/ (quando|quantas|que dia|que provas) /.test(f)) { const r = lerQuando(q), k = /\b(prova|exame|teste|frequ[eê]ncia)\b(.*)$/i.exec(r.resto), disc = limpaTexto(semPonta(k ? k[2] : ''), 60); if (!r.de) return { h: P_('Em que dia é? Escreva, por exemplo, "marca prova dia 21 às 18h".') }; return { p: 'Marco a prova' + (disc ? ' de <b>' + esc(disc) + '</b>' : '') + ' para ' + DIAS_N[diaIdx(r.de)] + ', ' + dm(r.de) + (r.hora ? ', às ' + r.hora : '') + '?', faz: () => { S.provas = (S.provas || []).concat({ id: novoId(), data: r.de, disc, hora: r.hora }); }, ok: 'Prova marcada. Já aparece no Horário.' }; }
     if (tem(/ (marca|marcar|poe|quero|tira|tirar|marco) /) && tem(/ ferias /) && !tem(/ (tenho|quantas|quantos|falta|faltam) .*ferias |ferias (para|por) marcar |ferias tenho /)) { const r = lerQuando(q); if (!r.de) return { h: P_('Que dias? Escreva, por exemplo, "marca férias de 7 a 11 de junho".') }; const ja = feriasSetUi(); let n = 0, rep = 0; if (r.ate <= addDiasIso(r.de, 60)) eachIso(r.de, r.ate, d => { if (ja.has(d)) rep++; else if (uteisEntre(d, d)) n++; }); if (!n && rep) return { h: P_('Esses dias já estão marcados como férias.') }; if (!n) return { h: P_('Nesses dias não há nada a descontar. Veja as datas.') }; return { p: 'Marco férias ' + (r.de === r.ate ? 'a ' + dm(r.de) : 'de ' + dm(r.de) + ' a ' + dm(r.ate)) + ' de ' + r.ate.slice(0, 4) + '? ' + (n === 1 ? 'Gasta 1 dia útil.' : 'Gasta ' + n + ' dias úteis.'), faz: () => { S.ferias.push({ de: r.de, ate: r.ate }); S.ferias = normFerias(S.ferias); }, ok: 'Férias marcadas. Combine as datas com a empresa.' }; }
     if (nv && tem(/ (orcamento|limite) /) && !/^\s*(quanto|qual)/.test(f)) { const v = numPt(nv[1]), mm = new RegExp(' (' + RM + ') ').exec(f), todos = tem(/ (todos os meses|sempre|por mes|mensal) /); let k = hojeYm; if (mm) { k = hi.slice(0, 4) + '-' + E.pad(nMes(mm[1])); if (k < hojeYm) k = (+hi.slice(0, 4) + 1) + k.slice(4); } else if (tem(/ (proximo mes|mes que vem) /)) k = E.addM(hojeYm + '-01', 1).slice(0, 7); if (v >= 0 && v < 1e6) return { p: 'Ponho o orçamento do dia a dia em <b>' + eur(v) + '</b> ' + (todos ? 'para todos os meses sem valor próprio' : 'em ' + mesLongo(k + '-01')) + '?', faz: () => { if (todos) S.orcamento.geral = v; else { S.orcamento.geralMeses = S.orcamento.geralMeses || {}; S.orcamento.geralMeses[k] = v; } }, ok: 'Orçamento alterado. O plano já conta com isso.' }; }
-    if (nv && tem(/ saldo /) && tem(/ (e|de|sao|esta|agora|atual|para|tenho|fica|:) /) && !/^\s*(quanto|qual)/.test(f)) { const v = numPt(nv[1]), c = tem(/ revolut /) ? 'Revolut' : 'Principal'; return { p: 'Atualizo o saldo da conta ' + (c === 'Principal' ? 'principal' : 'Revolut') + ' para <b>' + eur(v) + '</b>, com data de hoje?', faz: () => { S.saldos = S.saldos || {}; S.saldos[c] = { valor: v, data: hi }; }, ok: 'Saldo atualizado.' }; }
+    if (nv && tem(/ saldo /) && tem(/ (e|de|sao|esta|agora|atual|para|tenho|fica|:) /) && !/^\s*(quanto|qual)/.test(f)) { const v = numPt(nv[1]), c = tem(/ revolut /) ? 'Revolut' : tem(/ (cartao|refeicao) /) ? 'Cartão refeição' : 'Principal'; return { p: 'Atualizo o saldo ' + (c === 'Principal' ? 'da conta principal' : c === 'Revolut' ? 'da conta Revolut' : 'do cartão refeição') + ' para <b>' + eur(v) + '</b>, com data de hoje?', faz: () => { S.saldos = S.saldos || {}; S.saldos[c] = { valor: v, data: hi }; }, ok: 'Saldo atualizado.' }; }
     const acha = achaFixa;
     if (!/\?/.test(q) && (m = /^\s*(?:ja )?paguei (.+?)\s*$/.exec(f)) && !/\d/.test(m[1])) { const ids = acha(m[1]).map(z => z.x.id), oc = E.ocorrencias(S, addDiasIso(hi, -40), addDiasIso(hi, 40)).filter(x => x.estado === 'pendente' && ids.indexOf(S.fixas[x.idx].id) >= 0).sort((a, b) => Math.abs(Date.parse(a.data) - Date.parse(hi)) - Math.abs(Date.parse(b.data) - Date.parse(hi)))[0]; if (oc) { const x = S.fixas[oc.idx]; return { p: 'Marco <b>' + esc(x.desc) + '</b>, ' + eur(oc.valor) + ', de ' + dm(oc.data) + ', como pago?', faz: () => { pagarOc(oc.id, oc.data); }, ok: 'Marcado como pago.' }; } return { h: P_('Não encontrei esse pagamento por pagar. Se foi um gasto, escreva também o valor, por exemplo "12 farmácia".') }; }
     if ((m = /^\s*(?:deixa de contar|para de contar|cancela|cancelei|desativa|tira) (.+?)\s*$/.exec(f))) { const l = acha(m[1]); if (l.length === 1) { const x = l[0].x; return { p: 'Deixo de contar <b>' + esc(x.desc) + '</b> no plano? São ' + eur(E.fixaEquiv(x)) + ' por mês. A subscrição em si cancela-se no site de quem a cobra.', faz: () => { S.fixas[l[0].i].ativa = 'Não'; }, ok: 'Já não conta no plano. Pode voltar a ligá-la em Recorrentes.' }; } if (l.length > 1) return { h: P_('Há mais do que um: ' + l.map(z => esc(z.x.desc)).join(', ') + '. Diga qual.') }; }
@@ -6642,8 +6661,9 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     else if (act === 'rapido-fechar') { if (ev.target === b || b.classList.contains('x')) { rapido = null; renderKeep(); } }
     else if (act === 'rapido-ok') { if (rapido) rapidoGuardar(); }
     else if (act === 'q-cat') { if (rapido) { const o = rapidoLido(), l = o.tipo === 'g' ? usoCats() : LISTAS.tipos; if (l[+a1]) { rapido.cat = l[+a1]; rapidoVe(); } } }
+    else if (act === 'q-conta') { if (rapido) { rapido.conta = a1 === '1' ? 'Cartão refeição' : 'Principal'; rapidoVe(); } }
     else if (act === 'q-data') { if (rapido) { rapido.data = addDiasIso(hojeIso(), -(+a1)); rapidoVe(); } }
-    else if (act === 'q-hab') { const g = habLista[+a1]; if (g) { const antes = JSON.stringify(S); S.gastos.push({ data: hojeIso(), desc: g.desc, cat: g.cat, valor: num(g.valor), conta: 'Principal', notas: '' }); rapido = null; queueSave(); renderKeep(); aviso(nomeLoja(g.desc) + ', ' + eur(num(g.valor)) + ': guardado.', voltaAtras(antes)); } }
+    else if (act === 'q-hab') { const g = habLista[+a1]; if (g) { const antes = JSON.stringify(S); S.gastos.push({ data: hojeIso(), desc: g.desc, cat: g.cat, valor: num(g.valor), conta: g.conta || 'Principal', notas: '' }); rapido = null; queueSave(); renderKeep(); aviso(nomeLoja(g.desc) + ', ' + eur(num(g.valor)) + ': guardado.', voltaAtras(antes)); } }
     else if (act === 'importa') escolheExtrato();
     else if (act === 'tempo-todo') { tempoTodo = !tempoTodo; renderKeep(); }
     else if (act === 'cv-abre') { menu = null; cv = []; pedeClaude(); renderKeep(); const t = document.getElementById('cv-t'); if (t) t.focus(); }
