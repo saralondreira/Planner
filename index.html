@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>Planner Financeiro</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-6jl/TDviAGeDmT68YAYqPTJuTKJtuLSBsoxIs3A1M0E=' 'sha256-/sq/USVZ6Mo65i2CSxSH6jSVhDwBiiDh1rIobVGEUn0=' 'sha256-/0e0m7lfuTsqbfo7j7yyQTz9pEqgGF3mFiCxK8+lc9M=' https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; worker-src 'self' blob: https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://login.microsoftonline.com https://graph.microsoft.com https://*.1drv.com https://*.sharepoint.com https://*.microsoftpersonalcontent.com https://*.onedrive.com https://*.live.com; manifest-src 'self'; frame-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-1aNTojlAUYMKBE5T6hBDk0pZmq6cuCSsXL5uzOU70a0=' 'sha256-/sq/USVZ6Mo65i2CSxSH6jSVhDwBiiDh1rIobVGEUn0=' 'sha256-LoGWJJlSE6S46O+qD4LMkX1zE3dh8usmxG0vDxpf+Zc=' https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; worker-src 'self' blob: https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://login.microsoftonline.com https://graph.microsoft.com https://*.1drv.com https://*.sharepoint.com https://*.microsoftpersonalcontent.com https://*.onedrive.com https://*.live.com; manifest-src 'self'; frame-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="theme-color" content="#FAF8FF">
@@ -863,7 +863,17 @@ h2:has(> .aj), h3:has(> .aj) { display: flex; align-items: center; gap: 10px; } 
 :root[data-cor] { --onda: color-mix(in srgb, var(--accent) 16%, var(--bg)); } :root[data-cor] .cto:nth-child(2) { background: linear-gradient(135deg, var(--hero), color-mix(in srgb, var(--hero) 55%, #000)); } .cf b { position: relative; z-index: 1; }
 /* horário e férias */
 .hj-b { position: relative; height: 46px; border-radius: 14px; background: var(--head); overflow: hidden; margin: 14px 0 6px; } .hj-b i { position: absolute; top: 0; bottom: 0; border-radius: 10px; } .hj-b .ag { width: 3px; background: var(--ink); border-radius: 3px; z-index: 2; } .hz-t { background: var(--c1); } .hz-a { background: var(--c2); } .hz-p { background: var(--bad); } .hj-h { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); } .hj-l { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; } .hj-l li { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-weight: 600; } .hj-l li i { width: 12px; height: 12px; border-radius: 4px; } .hj-l small { color: var(--muted); font-weight: 500; font-size: 14px; } .hj-t { font-size: 24px; font-weight: 800; letter-spacing: -.04em; line-height: 1.2; margin: 0; } .hj-s { color: var(--muted); margin: 4px 0 0; }
-.hz { display: grid; grid-template-columns: 26px repeat(7, minmax(0, 1fr)); gap: 4px; } .hz-h { position: relative; height: 300px; margin-top: 54px; } .hz-h span { position: absolute; right: 4px; transform: translateY(-50%); font-size: 12px; color: var(--muted); } .hz-c { appearance: none; border: 0; padding: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; min-width: 0; border-radius: 14px; } .hz-c > b { display: grid; place-items: center; height: 50px; border-radius: 13px; font-size: 16px; line-height: 1.15; } .hz-c > b small { font-size: 12px; font-weight: 600; color: var(--muted); } .hz-c.hj > b { background: var(--accent); color: var(--accent-ink); } .hz-c.hj > b small { color: inherit; } .hz-c > span { display: block; position: relative; height: 300px; margin-top: 4px; border-radius: 12px; background: var(--head); overflow: hidden; } .hz-c > span i { position: absolute; left: 3px; right: 3px; border-radius: 8px; } .hz-c > span em { position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 22px; } .hz-c.fol > span { background: color-mix(in srgb, var(--good) 16%, var(--surface)); } .hz-c.fds > span { opacity: .5; } .hz-c:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; } .sem-n { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; } .sem-n b { font-size: 16px; }
+.hz { display: grid; grid-template-columns: 26px repeat(7, minmax(0, 1fr)); gap: 4px; } .hz-h { position: relative; height: 300px; margin-top: 54px; } .hz-h span { position: absolute; right: 4px; transform: translateY(-50%); font-size: 12px; color: var(--muted); } .hz-c { appearance: none; border: 0; padding: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; min-width: 0; border-radius: 14px; } .hz-c > b { display: grid; place-items: center; height: 50px; border-radius: 13px; font-size: 16px; line-height: 1.15; } .hz-c > b small { font-size: 12px; font-weight: 600; color: var(--muted); } .hz-c.hj > b { background: var(--accent); color: var(--accent-ink); } .hz-c.hj > b small { color: inherit; } .hz-c > span { display: block; position: relative; height: 300px; margin-top: 4px; border-radius: 12px; background: var(--head); overflow: hidden; } .hz-c > span i { position: absolute; left: 3px; right: 3px; border-radius: 8px; } .hz-c > span em { position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 22px; } .hz-c.fol > span { background: color-mix(in srgb, var(--good) 16%, var(--surface)); }
+table.fe-prev { min-width: 0; width: 100%; }
+table.fe-prev th, table.fe-prev td { padding-left: 6px; padding-right: 6px; white-space: nowrap; min-width: 0; font-size: 13px; }
+.fe-contas { list-style: none; margin: 14px 0 0; padding: 0; font-size: 15px; }
+.fe-contas li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; }
+.fe-contas li.tot { border-top: 2px solid var(--muted); font-size: 18px; font-weight: 700; }
+.fe-lin { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 10px; width: 100%; min-height: 64px; padding: 14px 18px; border: 0; border-radius: 22px; justify-content: space-between; line-height: 1.6; background: color-mix(in srgb, var(--good) 16%, var(--surface)); color: inherit; font: inherit; text-align: left; align-items: center; cursor: pointer; }
+.res-t { display: grid; gap: 12px; margin-bottom: 14px; }
+.res-t:empty { display: none; }
+.res-t > * { margin: 0; }
+.hz-c.nao > span { background: color-mix(in srgb, var(--muted) 22%, var(--surface)); } .hz-c.fds > span { opacity: .5; } .hz-c:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; } .sem-n { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; } .sem-n b { font-size: 16px; }
 .hz-k { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px; } .hz-k div { background: var(--head); border-radius: 16px; padding: 12px; } .hz-k small { display: block; color: var(--muted); font-size: 13px; line-height: 1.25; } .hz-k b { font-size: 20px; letter-spacing: -.03em; }
 .pxl { list-style: none; margin: 8px 0 0; padding: 0; } .pxl li { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); } .pxl li:first-child { border-top: 0; } .pxl .dt2 { background: var(--head); border-radius: 13px; text-align: center; padding: 6px 0; font-weight: 800; font-size: 17px; line-height: 1.05; } .pxl .dt2 small { display: block; font-size: 12px; font-weight: 600; color: var(--muted); } .pxl b { display: block; } .pxl span > small { color: var(--muted); font-size: 14px; display: block; } .pxl .btn { min-height: 44px; }
 .dsm { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin: 8px 0 4px; } .dsm button { appearance: none; border: 0; min-height: 46px; border-radius: 14px; background: var(--head); color: var(--ink); font: 700 15px/1 var(--font); cursor: pointer; } .dsm button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); } .dsm button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -1090,6 +1100,10 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
 .ics-t { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .ics-l { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 .ics-c { display: grid; gap: 4px; flex: 1 1 130px; font-size: 13px; color: var(--muted); }
+
+details.avancado>summary{cursor:pointer;font-weight:600;padding:8px 0}details.avancado[open]>summary{margin-bottom:8px}
+
+.pesq{margin:10px 0}.pesq input{width:100%;box-sizing:border-box}.pesq .fe-lin{margin-top:6px;width:100%;text-align:left}
 </style>
 </head>
 <body>
@@ -1426,6 +1440,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     const tabsIrs = {}, tabIrs = y => (y in tabsIrs) ? tabsIrs[y] : (tabsIrs[y] = irsTabela(S, y));   // a tabela de retenção de cada ano, lida uma só vez
     const feriasSet = new Set();
     S.ferias.forEach(r => { if (r.de) eachDay(r.de, r.ate || r.de, d => feriasSet.add(d)); });
+    const naoSet = new Set(S.naoTrab || []);
     const ponteMap = new Map();
     expandirPontes(S).forEach(r => eachDay(r.de, r.ate, d => ponteMap.set(d, r.desconta)));
 
@@ -1443,7 +1458,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       const ym = addM(pr.mesInicial, i), { y, m } = parse(ym), key = mk(ym), nd = dim(y, m);
       const man = S.plano[key] || {};
       const per = periodoAt(S, ym), tw = diasTrabSet(per);
-      let uteis = 0, hol = 0, fer = 0, pont = 0, pontDesc = 0;
+      let uteis = 0, hol = 0, fer = 0, pont = 0, pontDesc = 0, nao = 0;
       for (let d = 1; d <= nd; d++) {
         const w = dow(y, m, d); if (!tw.has(w)) continue;
         const ds = ymd(y, m, d);
@@ -1451,8 +1466,9 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
         uteis++;
         if (feriasSet.has(ds)) fer++;
         else if (ponteMap.has(ds)) { pont++; if (ponteMap.get(ds)) pontDesc++; }
+        else if (naoSet.has(ds)) nao++;   // marcado à mão como não trabalhado: sem subsídio nem deslocação
       }
-      const dias = has(man.dias) ? num(man.dias) : Math.max(0, uteis - fer - pont);
+      const dias = has(man.dias) ? num(man.dias) : Math.max(0, uteis - fer - pont - nao);
       const bruto = per.salMin === 'Sim' ? salMinAno(S, y) : num(per.bruto);
       const bolsaLedger = opt.ignoraLedger ? 0 : num((ledger[key] || {}).bolsa);
       let X = has(man.rendManual) ? num(man.rendManual) : (bolsaLedger > 0 ? bolsaLedger : null);
@@ -1503,6 +1519,8 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
         bruto, liq, irs: irsT, X, contaX, subs: sub, subsExcesso, subsAuto, subsAutoLiq, comb, port, manut, fixas, fixasCat, extra, gastosMes, varPlano: orcM.varPlano, orc: orcM, preco, cartao: per.cartao,
         G: subsAutoLiq, H: 0, totalDesp: comb + port + manut + fixas + extra + orcM.varPlano - cartaoGasto, cartaoGasto, man });
     }
+    // há empresas que pagam o subsídio de alimentação pelos dias do mês anterior (o primeiro mês do plano fica com os seus)
+    if (pr.subsMesAnterior === 'Sim') for (let i = months.length - 1; i > 0; i--) { months[i].subs = months[i - 1].subs; months[i].subsExcesso = months[i - 1].subsExcesso; months[i].subsDe = months[i - 1].key; }
     // extras de rendimento (valor automático = salário líquido do mês da data)
     const liqPorMes = {}; months.forEach(mo => { liqPorMes[mo.key] = mo.liq; });
     const extrasRes = S.extras.map(e => {
@@ -1634,7 +1652,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       const hol = new Set((S.feriados || []).map(f => f.data).filter(d => d && d.slice(0, 4) === String(y)));
       (S.feriados || []).forEach(f => expandir(f, y, y).forEach(r => hol.add(r.de)));
       if (pr.feriadosAuto !== 'Não') feriadosNacionais(y).forEach(f => hol.add(f.data));
-      hol.forEach(d => { const p = parse(d), w = dow(p.y, p.m, p.d); if (w !== 2 && w !== 4) return; const x = addDays(d, w === 2 ? -1 : 1); if (hol.has(x) || (de && x < de)) return; out.push({ de: x, ate: x, desconta: true }); });
+      hol.forEach(d => { const p = parse(d), w = dow(p.y, p.m, p.d); if (w !== 2 && w !== 4) return; const x = addDays(d, w === 2 ? -1 : 1); if (hol.has(x) || (de && x < de) || (S.pontesNao || []).indexOf(x) >= 0) return; out.push({ de: x, ate: x, desconta: true }); });
     }
     return out;
   }
@@ -1710,11 +1728,12 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   function saldoFerias(S, months, rows) {
     const anos = {}, direito = num((S.press || {}).diasFerias);
     months.forEach(m => { const y = m.ym.slice(0, 4); (anos[y] = anos[y] || { planeado: 0, registado: 0 }).planeado += m.fer + m.pontDesc; });
-    // as pontes que descontam (automáticas ou marcadas à mão) entre a entrada na empresa e o primeiro mês do plano também contam
-    if (months.length) { const ini = months[0].key + '-01', de = admissao(S), dias = new Set(); if (de && de < ini) expandirPontes(S).forEach(r => { if (r.desconta) eachDay(r.de, r.ate, d => { if (d >= de && d < ini) dias.add(d); }); }); dias.forEach(d => { (anos[d.slice(0, 4)] = anos[d.slice(0, 4)] || { planeado: 0, registado: 0 }).planeado++; }); }
+    // as férias e as pontes que descontam, entre a entrada na empresa e o primeiro mês do plano, também contam
+    if (months.length) { const ini = months[0].key + '-01', de = admissao(S), dias = new Set(); if (de && de < ini) expandirPontes(S).forEach(r => { if (r.desconta) eachDay(r.de, r.ate, d => { if (d >= de && d < ini) dias.add(d); }); }); if (de && de < ini) { const hol = feriadosSet(S); (S.ferias || []).forEach(r => { if (r.de) eachDay(r.de, r.ate || r.de, d => { const p = parse(d); if (d >= de && d < ini && !hol.has(d) && diasTrabSet(periodoAt(S, d) || {}).has(dow(p.y, p.m, p.d))) dias.add(d); }); }); } dias.forEach(d => { (anos[d.slice(0, 4)] = anos[d.slice(0, 4)] || { planeado: 0, registado: 0 }).planeado++; }); }
     rows.forEach(r => { if (r.tipo === 'Férias') (anos[r.data.slice(0, 4)] = anos[r.data.slice(0, 4)] || { planeado: 0, registado: 0 }).registado++; });
     const ad = admissao(S), ya = ad ? +ad.slice(0, 4) : 0, p = ad ? parse(ad) : null, mesesA = p ? Math.max(0, 12 - p.m + (p.d === 1 ? 1 : 0)) : 0, dA = Math.min(20, 2 * mesesA), seis = p ? (() => { const m = parse(addM(ya + '-' + pad(p.m) + '-01', 6)); return ymd(m.y, m.m, Math.min(p.d, dim(m.y, m.m))); })() : '', passa = p && dA > 0 && seis > ya + '-12-31' ? { dias: dA, de: seis, ate: (ya + 1) + '-06-30' } : null;
-    return Object.keys(anos).sort().map(y => { const usa = Math.max(anos[y].planeado, anos[y].registado), o = { ano: +y, direito, planeado: anos[y].planeado, registado: anos[y].registado }; if (+y === ya) { const fe = (S.press || {}).feriasEntrada; if (has(fe)) o.direito = num(fe); else { o.direito = Math.min(direito, dA); if (passa) o.passa = passa; } } else if (+y === ya + 1 && passa && !has((S.press || {}).feriasEntrada)) { o.direito = Math.min(30, direito + dA); o.transp = passa; } else if (ya && +y < ya) o.direito = 0; o.saldo = o.direito - usa; return o; });
+    let divida = 0, usaEntrada = 0;   // o que se gozar a mais num ano fica a dever e sai do direito do ano seguinte
+    return Object.keys(anos).sort().map(y => { const usa = Math.max(anos[y].planeado, anos[y].registado), o = { ano: +y, direito, planeado: anos[y].planeado, registado: anos[y].registado }; if (+y === ya) { const fe = (S.press || {}).feriasEntrada; if (has(fe)) o.direito = num(fe); else { o.direito = Math.min(direito, dA); if (passa) o.passa = passa; } } else if (+y === ya + 1 && passa && !has((S.press || {}).feriasEntrada)) { const sobra = Math.max(0, dA - usaEntrada); o.direito = Math.min(30, direito + sobra); if (sobra) o.transp = Object.assign({}, passa, { dias: sobra }); } else if (ya && +y < ya) o.direito = 0; if (+y === ya) usaEntrada = usa; if (divida) { o.divida = divida; o.direito -= divida; } o.saldo = o.direito - usa; divida = Math.max(0, -o.saldo); return o; });
   }
   function horasCalc(S, months) { const rows = horasDias(S); return { rows, banco: bancoHoras(S, rows, months), ferias: saldoFerias(S, months, rows) }; }
 
@@ -2275,7 +2294,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       investido: Math.max(0, num(c.investido)), atual: has(c.atual) ? Math.max(0, num(c.atual)) : Math.max(0, num(c.investido)), atualDefinido: has(c.atual),
       aporte: Math.max(0, num(c.aporte)), rend: Math.max(-100, Math.min(1000, num(c.rend))), inicio: dataReal(c.inicio) }));
   }
-  root.PlannerEngine = { pontesAutomaticas, sugestoesExtrato, idMovimento, fechoMes, reservaAnuais, ritmoObjetivo, previsao, semRendimento, horasTaxa1, diasTrabSet, trabalhaEm, DIAS_TRAB_PADRAO, limiteDispensa, mesesAno, investimentos, TIPOS_INVESTIMENTO, contasExtra, contasPoupancaExtra, taxaPoupanca, linhasDeXlsx, irsTabela, subsIsento, SUBS_ISENTO_2026, mesesAno, SUBS_MESES, modoSubsidios, mesSubsidio, carrosDe, carroDoAbast, nomeCarro, unidadeCarro, ENERGIAS, compararCarros, calc, apoios, simularApoio, horizonte, abaixoDoMinimo, combustivel, addM, mk, num, has, parse, fixaEquiv, ocorrencias, periodoAt, salMinAno, ymd, pad, limiteMensal, orcMes, PERIODOS_ORC, irsRetencao, irsTaxa, irsAplicado, IRS_TABELA_I_2026, pascoa, feriadosNacionais, feriadosSet, expandir, expandirPontes, horaDe, horasDias, bancoHoras, saldoFerias, TIPOS_DIA, estudanteAtivo,
+  root.PlannerEngine = { pontesAutomaticas, sugestoesExtrato, idMovimento, fechoMes, reservaAnuais, ritmoObjetivo, previsao, semRendimento, horasTaxa1, diasTrabSet, trabalhaEm, DIAS_TRAB_PADRAO, limiteDispensa, mesesAno, investimentos, TIPOS_INVESTIMENTO, contasExtra, contasPoupancaExtra, taxaPoupanca, linhasDeXlsx, irsTabela, subsIsento, SUBS_ISENTO_2026, mesesAno, SUBS_MESES, modoSubsidios, mesSubsidio, carrosDe, carroDoAbast, nomeCarro, unidadeCarro, ENERGIAS, compararCarros, calc, apoios, simularApoio, horizonte, abaixoDoMinimo, combustivel, addM, mk, num, has, parse, fixaEquiv, ocorrencias, periodoAt, admissao, salMinAno, ymd, pad, limiteMensal, orcMes, PERIODOS_ORC, irsRetencao, irsTaxa, irsAplicado, IRS_TABELA_I_2026, pascoa, feriadosNacionais, feriadosSet, expandir, expandirPontes, horaDe, horasDias, bancoHoras, saldoFerias, TIPOS_DIA, estudanteAtivo,
     parseNumero, parseData, parseCSV, detectarColunas, movimentosDeCSV, movimentosDeTexto, movimentosDePdf, conferirSaldos, normalizaDesc, chaveDesc, categorizar, aprender, jaRegistado, saldosDoExtrato, tipoMovimento, abastRegistado, proximoSalario, saldoConta };
   if (typeof module !== 'undefined') module.exports = root.PlannerEngine;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -3128,6 +3147,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     const o = rapidoLido(), g = o.tipo === 'g', hi = hojeIso(), lista = g ? usoCats() : LISTAS.tipos, ord = o.cat ? [o.cat].concat(lista.filter(c => c !== o.cat)) : lista;
     const det = [g ? (o.cat || 'Escolha a categoria') : 'Entrada, ' + o.cat.toLowerCase(), quandoTxt(o.data)]; if (o.comb && o.litros) det.push(f2.format(o.litros) + ' L' + (o.valor ? ' a ' + f2.format(o.valor / o.litros) + ' €/L' : '')); if (o.comb && o.km) det.push(f0.format(o.km) + ' km');
     const acV = acertoValor(o); if (o.ac.modo === 'devo') { det.length = 0; det.push('Fica por acertar' + (o.desc ? ', ' + o.desc.toLowerCase() : ''), quandoTxt(o.data)); } else if (acV > 0) det.push((o.ac.quem || 'Outros') + (o.ac.n > 2 || !o.ac.quem ? ' devem-lhe ' : ' deve-lhe ') + eur(acV));
+    { const at = ateSalario(); if (g && at && o.valor > 0 && !acV && o.data >= hi) { const f = Math.round((at.fica - o.valor) * 100) / 100; det.push(f < 0 ? 'Faltam ' + eur(-f) + ' até ao salário' : 'Ficam ' + eur(f) + ' até ao salário'); } }
     const er = o.valor ? rapidoErro(o) : '';
     return '<div class="rg-p" aria-live="polite">' + chipIco(o.comb ? '⛽' : g ? catIcon(o.cat) : (TIPO_ICO[o.cat] || '✨'), g ? catCor(o.cat) : '#3FA07A') + '<span><b>' + esc(o.ac.modo === 'devo' ? 'Devo' + (o.ac.quem ? ' ' + o.ac.prep + ' ' + o.ac.quem : '') : nomeDe(o)) + '</b><small>' + esc(det.join(' · ')) + '</small></span><span class="v' + (g ? '' : ' good') + '">' + (o.valor ? (g ? '' : '+') + eur(o.valor) : '— €') + '</span></div>' + (er ? '<p class="rg-e" role="alert">' + er + '</p>' : '') +
       '<div class="rg-f" role="group" aria-label="' + (g ? 'Categoria' : 'Tipo') + '">' + ord.map(c => '<button type="button" class="rg-b" data-act="q-cat:' + lista.indexOf(c) + '" aria-pressed="' + (c === o.cat) + '"><span aria-hidden="true">' + esc(g ? catIcon(c) : (TIPO_ICO[c] || '✨')) + '</span>' + esc(c) + '</button>').join('') + '</div>' + contaRapida(o) +
@@ -3809,6 +3829,154 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
 
   const INI_V = [['previsao', 'Previsão'], ['gastos', 'Gastos'], ['planos', 'Planos']]; let iniVista = '';   // começa fechado; um segundo toque volta a fechar
+  /* ---------- ideias novas: tudo dentro das páginas que já existem ---------- */
+  const semAc = x => String(x == null ? '' : x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const tile = (t, v) => '<div class="fe-lin"><span>' + t + '</span><b>' + v + '</b></div>';
+  // Início: quanto dá por dia até ao salário, contrato a mudar e aniversário na empresa
+  function diaAdiaHtml() {
+    let h = ''; const at = ateSalario(), hi = hojeIso();
+    if (at && at.fica > 0 && at.nd > 0) h += tile('📅 Até ao salário', at.nd + (at.nd === 1 ? ' dia' : ' dias') + ' · <span class="vv">' + eur(at.fica / at.nd) + '</span> por dia');
+    const ps = (S.periodos || []).map(x => x.inicio).filter(d => dataOk(d) && d > hi).sort()[0];
+    if (ps && (Date.parse(ps) - Date.parse(hi)) / 864e5 <= 60) h += tile('📄 Contrato', 'novo período a ' + dataPt(ps));
+    const ad = E.admissao(S);
+    if (ad) { const y = +hi.slice(0, 4); let an = y + ad.slice(4); if (an < hi) an = (y + 1) + ad.slice(4); const n = +an.slice(0, 4) - +ad.slice(0, 4); if (n >= 1 && (Date.parse(an) - Date.parse(hi)) / 864e5 <= 30) h += tile('🎉 Na empresa', n + (n === 1 ? ' ano' : ' anos') + ' a ' + dataPt(an)); }
+    return h;
+  }
+  const tile2 = (t, v, tab) => '<button type="button" class="fe-lin" data-act="ir:' + tab + '"><span>' + t + '</span><b>' + v + '</b></button>';
+  function alertasHtml() {
+    let h = ''; const hi = hojeIso(), ym = hi.slice(0, 7), dia = +hi.slice(8), at = ateSalario();
+    // despesas que costumam aparecer todos os meses e ainda não apareceram
+    const m = {}; S.gastos.forEach(g => { const v = num(g.valor), d = String(g.data || ''); if (!(v > 0) || !dataOk(d)) return; const k = E.normalizaDesc(g.desc || ''); if (!k) return; const z = (m[k] = m[k] || { nome: g.desc, ms: {}, dias: [] }); z.ms[d.slice(0, 7)] = 1; z.dias.push(+d.slice(8)); });
+    const p1 = mesAntes(ym), p2 = mesAntes(p1), p3 = mesAntes(p2), esq = Object.keys(m).map(k => m[k]).filter(z => z.ms[p1] && z.ms[p2] && z.ms[p3] && !z.ms[ym] && dia >= z.dias.slice().sort((a, b) => a - b)[Math.floor(z.dias.length / 2)] + 3).slice(0, 2);
+    esq.forEach(z => { h += tile2('🔔 Ainda não apareceu', esc(String(z.nome).slice(0, 28)), 'despesas'); });
+    // limites por categoria a chegar ao fim
+    (S.categorias || []).map(c => { const lim = num(c.limite); if (!(lim > 0) || (c.periodo && c.periodo !== 'Mensal')) return null; const g = S.gastos.filter(x => x.cat === c.nome && String(x.data || '').slice(0, 7) === ym && num(x.valor) > 0).reduce((a, x) => a + num(x.valor), 0); return { c, pc: g / lim }; }).filter(x => x && x.pc >= 0.8).sort((a, b) => b.pc - a.pc).slice(0, 2).forEach(x => { h += tile2((x.pc >= 1 ? '🚨 ' : '⚠️ ') + esc(x.c.nome), Math.round(x.pc * 100) + '% do mês', 'orcamento'); });
+    // o mesmo gasto duas vezes nos últimos 7 dias
+    const rep = {}; S.gastos.forEach(g => { const d = String(g.data || ''); if (dataOk(d) && d >= addDiasIso(hi, -7) && num(g.valor) > 0) { const k = d + '|' + E.normalizaDesc(g.desc || '') + '|' + num(g.valor); rep[k] = (rep[k] || 0) + 1; } });
+    const dup = S.gastos.find(g => { const d = String(g.data || ''); return rep[d + '|' + E.normalizaDesc(g.desc || '') + '|' + num(g.valor)] > 1 && d >= addDiasIso(hi, -7); });
+    if (dup) h += tile2('⚠️ Gasto repetido', esc(String(dup.desc || 'Gasto').slice(0, 20)) + ' ' + eur(num(dup.valor)), 'despesas');
+    // a meta com data mais próxima: quanto por mês
+    const mt = (S.objetivos || []).filter(x => dataOk(String(x.data || '')) && String(x.data).length === 10 && x.data > hi && num(x.meta) > num(x.poupado)).sort((a, b) => a.data.localeCompare(b.data))[0];
+    if (mt) { const ms = Math.max(1, Math.ceil((Date.parse(mt.data) - Date.parse(hi)) / 864e5 / 30.4)); h += tile2('🎯 ' + esc(String(mt.nome || 'Meta').slice(0, 20)), '<span class="vv">' + eur((num(mt.meta) - num(mt.poupado)) / ms, 0) + '</span> por mês até ' + dataPt(mt.data), 'poupanca'); }
+    // dinheiro parado na conta principal
+    const colch = E.has(S.press.contaMinima) ? num(S.press.contaMinima) : 300;
+    if (at && at.fica - colch >= 200) h += tile2('💤 Parado na conta', '<span class="vv">' + eur(at.fica - colch, 0) + '</span> a mais até ao salário', 'poupanca');
+    return h;
+  }
+  // pesquisa em tudo
+  function pesquisaHtml() { return '<div class="pesq"><input type="search" id="pesq" maxlength="40" autocomplete="off" placeholder="Pesquisar em tudo" aria-label="Pesquisar em tudo"><div id="pesq-r" aria-live="polite"></div></div>'; }
+  function pesquisa(q) {
+    q = semAc(q).trim(); if (q.length < 2) return '';
+    const fonte = [], add = (tabId, nome, lista, f) => (lista || []).forEach(x => { const t = f(x); if (t && semAc(t.txt).indexOf(q) >= 0) fonte.push({ tab: tabId, nome, txt: t.txt, ex: t.ex || '' }); });
+    add('despesas', 'Gasto', S.gastos, x => ({ txt: (x.desc || '') + ' ' + (x.cat || ''), ex: dataPt(x.data) + ' · ' + eur(num(x.valor)) }));
+    add('rendimentos', 'Rendimento', S.extras, x => ({ txt: (x.desc || '') + ' ' + (x.tipo || ''), ex: dataPt(x.data) + ' · ' + eur(num(x.valor)) }));
+    add('recorrentes', 'Recorrente', S.fixas, x => ({ txt: x.desc || '', ex: eur(num(x.valor)) }));
+    add('poupanca', 'Meta', S.objetivos, x => ({ txt: x.nome || '', ex: eur(num(x.poupado)) + ' de ' + eur(num(x.meta)) }));
+    add('semana', 'Nota do dia', Object.keys(S.diaNotas || {}).map(d => ({ d, t: S.diaNotas[d] })), x => ({ txt: x.t, ex: dataPt(x.d) }));
+    if (!fonte.length) return '<p class="note">Nada encontrado.</p>';
+    return fonte.slice(0, 8).map(r => '<button type="button" class="fe-lin" data-act="ir:' + r.tab + '"><span>' + esc(r.nome) + ' · ' + esc(r.txt.trim().slice(0, 40)) + '</span><b>' + esc(r.ex) + '</b></button>').join('') + (fonte.length > 8 ? '<p class="note">Mais ' + (fonte.length - 8) + ' resultados: escreva mais letras.</p>' : '');
+  }
+  document.addEventListener('change', ev => { const t = ev.target; if (!t || t.id !== 'dn-t' || !dataOk(t.dataset.dia)) return; const n = Object.assign({}, S.diaNotas), v = limpaTexto(t.value, 120); if (v) n[t.dataset.dia] = v; else delete n[t.dataset.dia]; S.diaNotas = n; queueSave(); });
+  document.addEventListener('input', ev => { if (ev.target && ev.target.id === 'pesq') { const r = document.getElementById('pesq-r'); if (r) r.innerHTML = pesquisa(ev.target.value); } });
+  // Orçamento: reserva de emergência
+  function emergenciaHtml() {
+    const hi = hojeIso(), l = R.months.filter(m => m.key >= hi.slice(0, 7)).slice(0, 3); if (!l.length) return '';
+    const med = l.reduce((a, m) => a + Math.max(0, num(m.totalDesp)), 0) / l.length, alvo = Math.round(med * 3), ob = (S.objetivos || []).find(x => /reserva/i.test(x.nome || ''));
+    if (!(alvo > 0)) return '';
+    return '<section class="card sec"><h2>Reserva de emergência</h2><p class="note">Três meses de despesas, a <span class="vv">' + eur(med, 0) + '</span> por mês, são <b class="vv">' + eur(alvo, 0) + '</b>.' + (ob ? ' A meta «' + esc(ob.nome) + '» tem <span class="vv">' + eur(num(ob.poupado), 0) + '</span> de <span class="vv">' + eur(num(ob.meta), 0) + '</span>.' : '') + '</p>' + (!ob ? '<button type="button" class="btn" data-act="ex-reserva:' + alvo + '">Criar a meta</button>' : num(ob.meta) !== alvo ? '<button type="button" class="btn" data-act="ex-reserva:' + alvo + '">Atualizar a meta para ' + eur(alvo, 0) + '</button>' : '') + '</section>';
+  }
+  function criaReserva(alvo) {
+    alvo = Math.round(+alvo); if (!(alvo > 0 && alvo < 1e7)) return; const antes = JSON.stringify(S), ob = (S.objetivos || []).find(x => /reserva/i.test(x.nome || ''));
+    if (ob) ob.meta = alvo; else S.objetivos.push(Object.assign(NEW.objetivos(), { nome: 'Reserva de emergência', meta: alvo }));
+    queueSave(); renderKeep(); aviso(ob ? 'Meta atualizada.' : 'Meta criada.', voltaAtras(antes));
+  }
+  // Recorrentes: o que subiu de um mês para o outro (pelos gastos registados)
+  function subiramHtml() {
+    const m = {}; S.gastos.forEach(g => { const v = num(g.valor), d = String(g.data || ''); if (!(v > 0) || !dataOk(d)) return; const k = E.normalizaDesc(g.desc || ''); if (!k) return; const mm = (m[k] = m[k] || { nome: g.desc, por: {} }); mm.por[d.slice(0, 7)] = (mm.por[d.slice(0, 7)] || 0) + v; });
+    const out = []; Object.keys(m).forEach(k => { const ms = Object.keys(m[k].por).sort(); if (ms.length < 2) return; const a = m[k].por[ms[ms.length - 2]], b = m[k].por[ms[ms.length - 1]]; if (b - a >= 1 && b >= a * 1.03 && ms.length >= 3) out.push({ nome: m[k].nome, d: b - a }); });
+    out.sort((x, y) => y.d - x.d); if (!out.length) return '';
+    return '<section class="card sec"><h2>Subiu</h2><ul class="fe-contas">' + out.slice(0, 3).map(x => '<li><span>' + esc(x.nome) + '</span><b class="vv neg-v">+' + eur(x.d) + '</b></li>').join('') + '</ul><p class="note">Pelo que registou nos últimos meses, para as despesas que se repetem.</p></section>';
+  }
+  function fixasAnoHtml() {
+    const f = x => { const p = String(x.period || '').toLowerCase(); return /mensal/.test(p) ? 12 : /trimes/.test(p) ? 4 : /semes/.test(p) ? 2 : /anual/.test(p) ? 1 : /semanal/.test(p) ? 52 : /quinz/.test(p) ? 24 : 0; };
+    const l = (S.fixas || []).filter(x => x.ativa !== 'Não' && num(x.valor) > 0 && f(x)).map(x => ({ n: x.desc || 'Sem nome', a: num(x.valor) * f(x) })).sort((a, b) => b.a - a.a); if (l.length < 2) return '';
+    return '<section class="card sec"><h2>Quanto custam por ano</h2><ul class="fe-contas">' + l.slice(0, 6).map(x => '<li><span>' + esc(x.n) + '</span><b class="vv">' + eur(x.a, 0) + '</b></li>').join('') + '<li class="tot"><span>Total das fixas</span><b class="vv">' + eur(l.reduce((a, x) => a + x.a, 0), 0) + '</b></li></ul><p class="note">Para ver o que vale a pena cancelar.</p></section>';
+  }
+  // Rendimentos: o ano de recebimentos e o simulador de aumento
+  function anoReceberHtml() {
+    const k0 = hojeIso().slice(0, 7), l = R.months.filter(m => m.key >= k0).slice(0, 12); if (l.length < 2) return '';
+    const MC = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'], v = x => '<span class="vv">' + eur(x, 0) + '</span>';
+    return '<section class="card sec"><h2>O ano a receber</h2><div class="tablewrap"><table class="fe-prev"><thead><tr><th>Mês</th><th>Ordenado</th><th>Subs.</th><th>Total</th></tr></thead><tbody>' + l.map(m => { const p = previsto(m); return '<tr><td class="l">' + MC[+m.key.slice(5, 7) - 1] + ' ' + m.key.slice(2, 4) + '</td><td>' + v(m.liq + p.cartao) + '</td><td>' + (m.G + m.H > 0 ? v(m.G + m.H) : '–') + '</td><td>' + v(p.liq + p.cartao) + '</td></tr>'; }).join('') + '</tbody></table></div><p class="note">O previsto pelo plano, com o cartão refeição.</p></section>';
+  }
+  let aumVal = '';
+  function aumentoRes(x) {
+    x = num(x); if (!(x > 0)) return 'Escreva quanto sobe o bruto por mês.';
+    try {
+      const hi = hojeIso(), per = E.periodoAt(S, hi); if (!per || !(num(per.bruto) > 0)) return 'Sem contrato atual com ordenado.';
+      const St = clone(S), p2 = St.periodos.find(p => p.inicio === per.inicio); if (!p2) return ''; p2.bruto = num(p2.bruto) + x;
+      const R2 = E.calc(St), k0 = hi.slice(0, 7), a = R.months.filter(m => m.key >= k0).slice(0, 12), b = R2.months.filter(m => m.key >= k0).slice(0, 12);
+      const ano = b.reduce((t, m, i) => t + m.liq + m.G + m.H - (a[i].liq + a[i].G + a[i].H), 0), mes = b.length ? b[0].liq - a[0].liq : 0;
+      return 'Ficam cerca de <b class="vv">+' + eur(mes) + '</b> líquidos por mês e <b class="vv">+' + eur(ano) + '</b> nos próximos 12 meses.';
+    } catch (e) { return ''; }
+  }
+  const simuladorHtml = () => '<section class="card sec"><h2>E se o ordenado subir?</h2><div class="hr4"><label>Aumento do bruto por mês (€)<input type="number" inputmode="decimal" step="0.01" min="0" id="aum-v" value="' + esc(aumVal) + '"></label></div><p class="note" id="aum-r" aria-live="polite">' + aumentoRes(aumVal) + '</p></section>';
+  document.addEventListener('input', ev => { if (ev.target && ev.target.id === 'aum-v') { aumVal = ev.target.value; const r = document.getElementById('aum-r'); if (r) r.innerHTML = aumentoRes(aumVal); } });
+  // verificação dos dados e versões da cópia
+  let verOn = false, verArm = 0;
+  function verificaHtml() {
+    let c = '<section class="card sec"><h2>Verificar os dados</h2><p class="note">Procura gastos sem data, valores estranhos, categorias que já não existem e repetidos.</p><button type="button" class="btn" data-act="ex-verifica">' + (verOn ? 'Fechar' : 'Verificar agora') + '</button>';
+    if (verOn) {
+      const cats = catNomes(), pr = [], vis = {};
+      const g = S.gastos || [], semData = g.filter(x => !dataOk(String(x.data || '')) || String(x.data).length !== 10).length, estr = g.filter(x => !(num(x.valor) > 0) || num(x.valor) > 10000).length, semDesc = g.filter(x => !String(x.desc || '').trim()).length, catMa = g.filter(x => x.cat && cats.indexOf(x.cat) < 0).length;
+      g.forEach(x => { const k = x.data + '|' + E.normalizaDesc(x.desc || '') + '|' + num(x.valor); vis[k] = (vis[k] || 0) + 1; }); const rep = Object.keys(vis).filter(k => vis[k] > 1).length;
+      const ex = (S.extras || []).filter(x => !dataOk(String(x.data || '')) || !(num(x.valor) > 0)).length, ob = (S.objetivos || []).filter(x => !(num(x.meta) > 0) || num(x.poupado) > num(x.meta)).length;
+      [[semData, 'gasto(s) sem data válida'], [estr, 'gasto(s) com valor a zero, negativo ou acima de 10 000 €'], [semDesc, 'gasto(s) sem descrição'], [catMa, 'gasto(s) numa categoria que já não existe'], [rep, 'grupo(s) de gastos repetidos'], [ex, 'rendimento(s) sem data ou valor'], [ob, 'meta(s) sem valor ou já passadas']].forEach(z => { if (z[0]) pr.push('<li><span>' + z[1] + '</span><b>' + z[0] + '</b></li>'); });
+      c += pr.length ? '<ul class="fe-contas" style="margin-top:10px">' + pr.join('') + '</ul><p class="note">Corrija em Despesas e Rendimentos. Nada foi alterado.</p>' : '<p class="note" style="margin-top:10px"><b>Tudo em ordem.</b> ' + g.length + ' gastos verificados.</p>';
+    }
+    return c + '</section>';
+  }
+  const CHAVE_VERSOES = 'planner-m-versoes';
+  const versoes = () => { try { const v = JSON.parse(localStorage.getItem(CHAVE_VERSOES) || '[]'); return Array.isArray(v) ? v.filter(x => x && typeof x.d === 'string' && typeof x.t === 'number') : []; } catch (e) { return []; } };
+  function guardaVersao() {
+    try { const v = versoes(), u = v[v.length - 1]; if (u && Date.now() - u.t < 864e5) return; v.push({ t: Date.now(), d: JSON.stringify(S) }); while (v.length > 5) v.shift(); localStorage.setItem(CHAVE_VERSOES, JSON.stringify(v)); } catch (e) { try { localStorage.removeItem(CHAVE_VERSOES); } catch (x) { } }
+  }
+  function versoesHtml() {
+    const v = versoes().slice().reverse(); if (v.length < 2) return '';
+    return '<section class="card sec"><h2>Versões guardadas</h2><p class="note">A app guarda uma cópia por dia, até 5, só neste aparelho. Serve para voltar atrás se algo correr mal.</p><ul class="fe-contas">' + v.map(x => '<li><span>' + dataPt(new Date(x.t).toISOString().slice(0, 10)) + '</span><button type="button" class="btn" data-act="ex-versao:' + x.t + '">' + (verArm === x.t ? 'Confirmar' : 'Repor') + '</button></li>').join('') + '</ul></section>';
+  }
+  function reporVersao(t) {
+    t = +t; const x = versoes().find(z => z.t === t); if (!x) return;
+    if (verArm !== t) { verArm = t; renderKeep(); return; }
+    const antes = JSON.stringify(S); verArm = 0; try { S = merge(DEFAULTS, JSON.parse(x.d)); } catch (e) { aviso('Esta versão está estragada.'); return; } queueSave(); renderKeep(); aviso('Versão reposta.', voltaAtras(antes));
+  }
+  // Combustível: quilómetros e portagens do mês, para entregar à empresa
+  function deslocHtml() {
+    const hi = hojeIso(), l = R.months.filter(m => m.key <= hi.slice(0, 7) && (num(m.km) > 0 || num(m.port) > 0)).slice(-3).reverse(); if (!l.length) return '';
+    const MN = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+    return '<section class="card sec"><h2>Deslocações para a empresa</h2><div class="tablewrap"><table class="fe-prev"><thead><tr><th></th><th>Km</th><th>Portagens</th></tr></thead><tbody>' + l.map(m => '<tr><td class="l">' + MN[+m.key.slice(5, 7) - 1] + '</td><td>' + f0.format(num(m.km) * m.dias) + '</td><td><span class="vv">' + eur(num(m.port)) + '</span></td></tr>').join('') + '</tbody></table></div><p class="note">Quilómetros por dia × dias de trabalho do mês. Serve para o reembolso, se a empresa o fizer.</p></section>';
+  }
+  // Dividir despesas: o resumo em texto, para enviar
+  async function resumoAcertos() {
+    const l = lst('acertos'), por = {}; l.forEach(x => { const q = x.quem || 'Alguém', k = x.sentido === 'devo' ? -1 : 1; por[q] = (por[q] || 0) + k * num(x.valor); });
+    const linhas = Object.keys(por).filter(q => Math.abs(por[q]) >= 0.005).map(q => por[q] > 0 ? q + ' deve-me ' + eur(por[q]) : 'Devo ' + eur(-por[q]) + ' a ' + q);
+    if (!linhas.length) { aviso('Não há nada por acertar.'); return; }
+    const txt = 'Por acertar:\n' + linhas.join('\n');
+    try { if (navigator.share) { await navigator.share({ text: txt }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(txt); aviso('Resumo copiado.'); } catch (e) { aviso('Não foi possível copiar.'); }
+  }
+  // esconder os valores ao abrir a app, ou ao voltar a ela passado um minuto
+  let saiuDiscreto = 0;
+  function discretoAuto() { if ((S.press || {}).discretoAuto === 'Sim' && !olho) { olho = true; try { localStorage.setItem('planner-m-olho', '1'); } catch (e) { } renderKeep(); } }
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saiuDiscreto = Date.now(); else { guardaVersao(); if (saiuDiscreto && Date.now() - saiuDiscreto > 60000) discretoAuto(); } });
+  let versaoNova = false;
+  function avisosApp() {
+    let h = '';
+    if (versaoNova) h += '<button type="button" class="fe-lin" data-act="ex-atualizar"><span>✨ Há uma versão nova</span><b>Tocar para atualizar</b></button>';
+    const n = E.has(S.press.avisoCopiaDias) ? num(S.press.avisoCopiaDias) : 30; let t = 0; try { t = +localStorage.getItem('planner-m-ficheiro') || 0; } catch (e) { }
+    if (n > 0 && (S.gastos.length || (S.periodos || []).length) && Date.now() - t >= n * 864e5) h += '<button type="button" class="fe-lin" data-act="export"><span>💾 Cópia de segurança</span><b>' + (t ? 'Há ' + Math.floor((Date.now() - t) / 864e5) + ' dias' : 'Ainda sem cópia') + '. Guardar</b></button>';
+    if (S.press.cartaoDia !== 'Não') h += diaAdiaHtml() + alertasHtml();
+    return (h ? '<div class="res-t">' + h + '</div>' : '') + pesquisaHtml();
+  }
   function tabInicio() {
     const a = AP, mesAtual = R.months.find(m => m.key === hojeYm) || R.months[0];
     const k = (l, v, s, extra, go) => '<div class="kpi' + (go ? ' go' : '') + '"' + (go ? ' data-act="ir:' + go + '" role="link" tabindex="0" title="Abrir"' : '') + '><div class="l">' + l + '</div><div class="v' + (extra || '') + '">' + v + '</div><div class="s">' + s + '</div></div>';
@@ -3840,7 +4008,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       (window.Chart ? '<h3 style="margin-top:20px">Previsão em gráficos</h3><p class="lead">As setas mudam o período: hoje, esta semana, este mês, 3, 6 ou 12 meses. Hoje e esta semana mostram o que registou; os outros, a previsão do plano. Toque numa fatia para ver o detalhe.</p><div class="grid two">' +
         carro('d', 'Para onde vai o dinheiro', '🍕') + carro('r', 'De onde vem o dinheiro', '💖') + '</div>' : '') + '</details>' };
     const ar = arrumo(), poe = g => ar.o[g].filter(c => !ar.off.has(c)).map(c => FZ[c]()).join('');
-    return assHtml() + poe('topo') + '<p class="ini-m largo">Ver também</p><div class="seg vistas" role="group" aria-label="O que ver">' + INI_V.map(x => '<button type="button" data-act="ini-vista:' + x[0] + '" aria-pressed="' + (iniVista === x[0]) + '">' + x[1] + '</button>').join('') + '</div>' + (!iniVista ? '' : poe(iniVista) || '<div class="empty largo">Escondeu todos os cartões desta vista.</div>');
+    return avisosApp() + assHtml() + poe('topo') + '<p class="ini-m largo">Ver também</p><div class="seg vistas" role="group" aria-label="O que ver">' + INI_V.map(x => '<button type="button" data-act="ini-vista:' + x[0] + '" aria-pressed="' + (iniVista === x[0]) + '">' + x[1] + '</button>').join('') + '</div>' + (!iniVista ? '' : poe(iniVista) || '<div class="empty largo">Escondeu todos os cartões desta vista.</div>');
   }
 
   function tabApoios() {
@@ -4102,7 +4270,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     const kpis = '<div class="grid">' + kpi('Total a contar', eur(tot), R.extras.length + ' registo' + (R.extras.length === 1 ? '' : 's')) + kpi('Repetem todos os meses', eur(mensal), mensal ? 'Valor mensal somado' : 'Nenhum') + kpi('Pagamentos únicos', eur(unica), anuais ? 'Mais ' + eur(anuais) + ' que se repetem todos os anos' : '') + kpi('Maior rendimento', eur(maior.val), maior.desc ? esc(maior.desc) : 'Sem rendimentos') + '</div>';
     const chips = LISTAS.tipos.map((t, i) => '<button type="button" class="catchip" data-act="r-tipo:' + i + '" aria-pressed="false"><span class="cem" aria-hidden="true">' + (TIPO_ICO[t] || '✨') + '</span>' + esc(t) + '</button>').join('');
     const grafico = window.Chart ? '<section class="card sec"><h2>Por tipo</h2><div class="chartbox on pizza" data-chart="rend-tipos" role="img" aria-label="Rendimentos extra por tipo"></div><p class="note center">Toque numa fatia para ver os rendimentos desse tipo.</p>' + listaGraf('rend-tipos') + '</section>' : '';
-    return '<section><h2>Rendimentos extra</h2><p class="lead">Ganhos além do salário: subsídios, prendas, transferências, reembolsos, vendas. "Única" entra só no mês da data, "Mensal" repete-se todos os meses até à data de "Repetir até". Com "Contar no plano" em Não fica registado mas não entra nas contas.</p>' + kpis + '</section>' +
+    return '<section><h2>Rendimentos extra</h2><p class="lead">Ganhos além do salário: subsídios, prendas, transferências, reembolsos, vendas. "Única" entra só no mês da data, "Mensal" repete-se todos os meses até à data de "Repetir até". Com "Contar no plano" em Não fica registado mas não entra nas contas.</p>' + '<div class="res-t">' + (S.press.cartaoReceber !== 'Não' ? receberHtml() : '') + (S.press.cartaoRecibo !== 'Não' ? conferirHtml() : '') + (S.press.cartaoSubsidios !== 'Não' ? subsidiosHtml() : '') + '</div>' + '' + kpis + '</section>' +
       '<section><div class="row" style="margin:0 0 12px"><input type="search" id="r-busca" placeholder="Procurar" aria-label="Procurar rendimentos" maxlength="60" style="max-width:260px">' + filtroSelect('r', Object.entries(porTipo), 'Tipos') + '</div>' +
       (rows ? '<div class="paylist duas" id="r-lista">' + rows + '</div><p class="empty" id="r-vazio" hidden>Nenhum rendimento corresponde à pesquisa.</p>' : '<div class="empty">Ainda sem rendimentos extra. Use o botão +.</div>') +
       '<div class="row" style="margin-top:12px">' + '<span class="muted">Toque num rendimento para o alterar. Total registado a contar: <b>' + eur(tot) + '</b>. Nos subsídios, o valor em branco usa o salário líquido do mês.</span></div>' +
@@ -4180,7 +4348,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       return cabD + '<button type="button" class="pay gx' + (selG && selG.has(g.i) ? ' sel' : '') + '"' + (selG ? ' data-act="gsel:' + g.i + '" aria-pressed="' + selG.has(g.i) + '"' : ' data-gx="' + g.i + '" data-act="gasto:' + g.i + '" data-swd="gastos:' + g.i + '"') + ' data-txt="' + esc(((g.desc || '') + ' ' + (g.cat || '')).toLowerCase()) + '" data-cat="' + esc(g.cat || '') + '">' +
         chipIco(catIcon(g.cat), catCor(g.cat)) + '<span class="pt"><span class="sr">Editar </span><b>' + (g.fixa ? '🔁 ' : '') + esc(bonito(g.desc) || 'Sem descrição') + '</b><span class="muted">' + sub + '</span></span><span class="pv">' + eur(num(g.valor)) + '</span><span class="chev" aria-hidden="true">›</span></button>';
     }).join('');
-    return '<section><h2>Despesas</h2><p class="lead">Toque num dia ou numa categoria para ver o que foi. Os recorrentes já pagos aparecem com 🔁 e não contam duas vezes.</p><div class="row" style="margin:0 0 14px">' + stepper('gastoMes', meses, gastoMes, m => mesLongo(m + '-01'), hojeYm) + '</div>' + kpis + '</section>' +
+    return '<section><h2>Despesas</h2><p class="lead">Toque num dia ou numa categoria para ver o que foi. Os recorrentes já pagos aparecem com 🔁 e não contam duas vezes.</p>' + (S.press.cartaoSobra !== 'Não' ? sobraCard() : '') + '<div class="row" style="margin:0 0 14px">' + stepper('gastoMes', meses, gastoMes, m => mesLongo(m + '-01'), hojeYm) + '</div>' + kpis + '</section>' +
       '<section><div class="row" style="margin:0 0 12px"><input type="search" id="g-busca" placeholder="Procurar" aria-label="Procurar gastos" maxlength="60" style="max-width:220px">' + filtroSelect('g', Object.entries(porCatG), 'Categorias') + (gs.length && !selG ? '<button type="button" class="btn" data-act="sel-ini" style="width:auto">Escolher vários</button>' : '') + '</div>' +
       (linhas ? '<div class="paylist duas" id="g-lista">' + linhas + '</div><p class="empty" id="g-vazio" hidden>Nenhum gasto corresponde à pesquisa.</p><p class="note" style="margin-top:10px">Toque num gasto para o alterar. No telemóvel, deslize-o para a esquerda para o apagar, ou carregue sem largar para repetir, dividir ou mudar a categoria.</p>' : '<div class="empty">Sem gastos neste mês.</div>') + '</section>' +
       consultaHtml() +
@@ -4871,6 +5039,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     return '<section><h2 id="def-guia">O que há em cada separador</h2><div class="grid two">' +
       [['Apoios', 'Apoio à compra de elétricos: rendimento de 2026, agregado familiar, simulador de compra e o que se sabe das regras até agora.'], ['Previsão', 'A poupança até 10 anos, com aumentos e inflação à escolha, e quanto tempo duraria sem rendimento.'], ['Plano mensal', 'De 6 meses a 10 anos, fase a fase. Registe aqui o que transferiu para a Revolut e os extras do mês.'], ['Rendimentos', 'Subsídios, prendas, transferências e reembolsos, únicos ou mensais, com registo rápido e gráfico por tipo.'], ['Despesas', 'Registo diário de gastos, com gráficos do mês, pesquisa e filtro por categoria.'], ['Orçamento', 'Limite por categoria, com barras de progresso, projeção do mês e vista do ano. Alimenta os gastos variáveis do plano.'], ['Horas', 'Registo de horas, banco de horas, horas extra e trabalhador-estudante.'], ['Calendário', 'Férias, feriados, dias oferecidos e pontes, um dia de cada vez.'], ['Importar', 'Carregue o extrato do banco (CSV, Excel, PDF ou texto colado), confirme as categorias e importe os gastos. A app aprende com as suas correções e liga os pagamentos aos recorrentes.'], ['Recorrentes', 'Pagamentos que se repetem, com ícones, datas e categorias. Marque como pago quando sair da conta.'], ['Combustível', 'Abastecimentos, consumo medido e preço médio, que alimentam o plano.'], ['Poupança e contas', 'Objetivos, quanto falta, e saldos reais no fim de cada mês.'], ['Propostas', 'Compare as propostas que quiser, arquive as que já não interessam e veja cenários de salário.'], ['Definições', 'Pressupostos, contratos e IRS, salário mínimo, combustível, feriados e férias.'], ['Categorias e ícones', 'Nomes, ícones e cores das categorias dos gastos e dos recorrentes.'], ['Regras do trabalho', 'Como se pagam as horas extra e a dispensa de trabalhador-estudante.']].map(x => '<div class="card"><b>' + x[0] + '</b><div class="muted">' + x[1] + '</div></div>').join('') + '</div>' +
       '<p class="note">Campos com texto azul são para preencher. O resto são cálculos. ' + (mode === 'db' ? 'Os dados ficam guardados na sua conta.' : mode === 'nuvem' ? 'Os dados ficam guardados no seu OneDrive.' : 'Os dados ficam guardados neste aparelho.') + '</p>' +
+      '<p class="note">Mais recentes: conferir o recibo, o simulador de aumento e o ano a receber (Rendimentos); reserva de emergência (Orçamento); o que subiu e o custo das fixas por ano (Recorrentes); notas por dia (Horário, ao tocar num dia); juros nas dívidas (Poupança); verificar os dados e versões da cópia (Listas). A Lumi sabe onde está cada um: pergunte «onde vejo…?».</p>' +
       '<p class="note">Atalhos: o botão ☰ abre o menu lateral, onde ficam as regras e o que se usa de vez em quando (importar extrato, categorias, regras do trabalho, propostas, apoios, definições, dados e tema), o botão + abre as ações rápidas (registar um gasto, uma entrada ou um abastecimento numa só linha, entre outras), e "Ir para" ou a tecla / procuram uma página. As setas ‹ › mudam de mês ou de ano.</p></section>';
   }
 
@@ -4921,6 +5090,20 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       field('Dia do salário', inp(pr + 'diaSalario'), 'Em branco: último dia útil do mês.') +
       field('Contar gastos a partir de', inp(pr + 'contarDesde', { t: 'date' }), 'Os gastos anteriores ficam só como histórico. Deve ser a data dos saldos indicados aqui.') +
       field('Dias de férias por ano', inp(pr + 'diasFerias'), 'Mínimo legal: 22 dias úteis.') +
+      field('Férias ganhas por mês', inp(pr + 'feriasPorMes', { ph: 'todas de uma vez' }), 'Se a empresa as vai dando ao longo do ano (por exemplo 2), a página Férias mostra o que já tem disponível.') +
+      field('Prazo para pedir as férias (dia/mês)', inp(pr + 'feriasPrazo', { t: 'text', max: 5, ph: '15/04' }), 'Para o aviso na página Férias. Em branco: 15 de abril.') +
+      field('Subsídio de alimentação pago pelos dias do mês anterior?', inp(pr + 'subsMesAnterior', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco ou Não: pelos dias do próprio mês.') +
+      '<details class="avancado" style="grid-column:1/-1"><summary>Mostrar ou esconder cartões</summary><div class="fields">' + field('Mostrar o cartão Férias (página Semana)?', inp(pr + 'cartaoFerias', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco: mostra.') +
+      field('Mostrar o cartão Estudante (página Semana)?', inp(pr + 'cartaoEstudante', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco: mostra.') +
+      field('Mostrar o cartão Vai receber (Rendimentos)?', inp(pr + 'cartaoReceber', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco: mostra.') +
+      field('Mostrar o cartão Subsídios (Rendimentos)?', inp(pr + 'cartaoSubsidios', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco: mostra.') +
+      field('Mostrar o cartão Conferir o recibo (Rendimentos)?', inp(pr + 'cartaoRecibo', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco: mostra.') +
+      field('Mostrar o cartão Sobrou no mês (Despesas)?', inp(pr + 'cartaoSobra', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Em branco: mostra.') + field('Mostrar os avisos do dia (Início)?', inp(pr + 'cartaoDia', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Dias até ao salário, contrato e aniversário. Em branco: mostra.') + '</div></details>' +
+      field('Despesas gerais familiares no e-fatura (€)', inp(pr + 'irsGerais', { ph: '0' }), 'Para a estimativa do IRS. Em branco: 0.') +
+      field('Teto das deduções do IRS (€)', inp(pr + 'irsTeto', { ph: 'sem teto' }), 'O limite global que o Portal das Finanças mostra para si. Em branco: não aplica.') +
+      field('Esconder os valores ao abrir a app?', inp(pr + 'discretoAuto', { t: 'sel', list: LISTAS.simnao, blank: true }), 'Sim: também ao voltar à app passado um minuto. Em branco: não.') +
+      field('Quanto deixar sempre na conta principal (€)', inp(pr + 'contaMinima', { ph: '300' }), 'Para o aviso «Parado na conta». Em branco: 300.') +
+      field('Avisar para guardar cópia ao fim de quantos dias?', inp(pr + 'avisoCopiaDias', { ph: '30' }), 'Em branco: 30 dias. 0: sem aviso.') +
       field('Dias de férias no ano de entrada', inp(pr + 'feriasEntrada', { ph: 'pela lei' }), 'O que a empresa lhe dá no primeiro ano, para gozar nesse ano. Em branco: a regra geral da lei.') +
       field('Fazer ponte nos feriados à terça e à quinta?', inp(pr + 'pontesAuto', { t: 'sel', list: LISTAS.simnao }), 'Sim: marca a segunda ou a sexta e desconta um dia de férias, desde a entrada na empresa.') +
       field('Lembrar os prazos do IRS?', inp(pr + 'avisoIrs', { t: 'sel', list: LISTAS.simnao }), 'Faturas em fevereiro e entrega de abril a junho.') +
@@ -5310,11 +5493,12 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
   function diaInfo(iso) {
     const y = +iso.slice(0, 4), fm = fmCache[y] || (fmCache[y] = feriadosMapa(y)), h = horario(), i = diaIdx(iso), o = { iso, i, fer: fmCache.f.has(iso), hol: fm[iso] || '', of: fmCache.p[iso] || null, prova: (S.provas || []).find(p => p.data === iso) || null, reg: S.horas.registo.find(r => r.data === iso) || null };
-    o.trab = !o.hol && !o.fer && !o.of && h.trab[i] || null; o.pausa = !o.hol && h.aulas[i] && emPausa(iso) || null; o.aulas = !o.hol && !o.pausa && h.aulas[i] && (!h.ate || iso <= h.ate) ? h.aulas[i] : null;
+    o.trab = !o.hol && !o.fer && !o.of && !(iso < (h.desde || (E.admissao ? E.admissao(S) : ''))) && h.trab[i] || null; o.pausa = !o.hol && h.aulas[i] && emPausa(iso) || null; o.aulas = !o.hol && !o.pausa && h.aulas[i] && (!h.ate || iso <= h.ate) ? h.aulas[i] : null;
     if (o.trab && o.trab.f2 && h.aulas[i] && !o.aulas) { const sai = horaOk(h.sai) ? h.sai : saiSemDispensa(o.trab.f2, i); if (hm(sai) > hm(o.trab.f2)) o.trab = Object.assign({}, o.trab, { f2: sai }); }   // sem aulas não há dispensa, sai à hora normal
-    o.folga = o.hol ? o.hol : o.fer ? 'Férias' : o.of ? o.of.nome || (o.of.desconta ? 'Ponte' : 'Dia oferecido') : ''; o.emoji = o.hol ? '🎉' : o.fer ? '🌴' : o.of ? '🎁' : ''; return o;
+    o.nao = !o.hol && !o.fer && !o.of && (S.naoTrab || []).indexOf(iso) >= 0; if (o.nao) o.trab = null;
+    o.folga = o.hol ? o.hol : o.fer ? 'Férias' : o.of ? o.of.nome || (o.of.desconta ? 'Ponte' : 'Dia oferecido') : o.nao ? 'Não trabalhado' : ''; o.emoji = o.hol ? '🎉' : o.fer ? '🌴' : o.of ? '🎁' : o.nao ? '🚫' : ''; return o;
   }
-  function preparaDias() { fmCache = { f: feriasSetUi(), p: {} }; const y = hoje.getFullYear(); for (let a = y - 1; a <= y + 5; a++) (S.pontes || []).forEach(p => E.expandir(p, a, a).forEach(r => eachIso(r.de, r.ate, d => { fmCache.p[d] = { desconta: p.desconta === 'Sim', nome: p.desc || '' }; }))); }
+  function preparaDias() { fmCache = { f: feriasSetUi(), p: {} }; const y = hoje.getFullYear(); E.pontesAutomaticas(S, y - 1, y + 5).forEach(r => { fmCache.p[r.de] = { desconta: true, nome: 'Ponte', auto: true }; }); for (let a = y - 1; a <= y + 5; a++) (S.pontes || []).forEach(p => E.expandir(p, a, a).forEach(r => eachIso(r.de, r.ate, d => { fmCache.p[d] = { desconta: p.desconta === 'Sim', nome: p.desc || '' }; }))); }
   const pcH = t => Math.max(0, Math.min(100, (t - HZ0) / (HZ1 - HZ0) * 100));
   function blocos(o) { const b = []; if (o.trab) { b.push(['t', hm(o.trab.i1), hm(o.trab.f1)]); if (o.trab.i2 && o.trab.f2) b.push(['t', hm(o.trab.i2), hm(o.trab.f2)]); } if (o.aulas) b.push(['a', hm(o.aulas.i), hm(o.aulas.f)]); if (o.prova && o.prova.hora) b.push(['p', hm(o.prova.hora), Math.min(24, hm(o.prova.hora) + 2)]); return b; }
   function hojeBloco(iso) {
@@ -5337,7 +5521,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     return '<section><h2>Horário</h2><div class="card sec" style="margin-top:12px"><p class="hj-t">' + b.tit + '</p><p class="hj-s">' + diaTxt(hi).replace(/^./, x => x.toUpperCase()) + (b.o.reg ? '. Dia registado' : '') + '</p><p id="hz-falta">' + faltaTxt() + '</p>' + b.barra + b.lista + (!b.o.reg && b.o.trab ? '<button type="button" class="btn pri acao1" data-act="hz-reg:' + hi + '">Registar hoje, ' + esc(b.o.trab.i1) + ' às ' + esc(fT(b.o.trab)) + '</button>' : '') + '</div></section>' +
       (h.ok ? '' : '<section class="card sec"><h2>Este horário está certo?</h2><p class="note">Usei das 9h às 13h e das 14h às 17h, com aulas das 18h10 às 23h30, de segunda a sexta. Confirme ou mude os dias que forem diferentes.</p><div class="vi-b" style="margin-top:12px"><button type="button" class="btn" data-act="hz-ed">Mudar</button><button type="button" class="btn pri" data-act="hz-certo">Está certo</button></div></section>') +
       '<section class="card sec"><h2>Semana</h2><div class="sem-n" style="margin-top:8px"><button type="button" class="stp-b" data-act="hz-sem:-7" aria-label="Semana anterior">‹</button><b aria-live="polite">' + dm(semIni) + ' a ' + dm(addDiasIso(semIni, 6)) + '</b><button type="button" class="stp-b" data-act="hz-sem:7" aria-label="Semana seguinte">›</button></div><div class="hz"><div class="hz-h" aria-hidden="true">' + [8, 12, 16, 20, 24].map(x => '<span style="top:' + pcH(x) + '%">' + x + '</span>').join('') + '</div>' +
-      ds.map(o => '<button type="button" class="hz-c' + (o.iso === hi ? ' hj' : '') + (o.folga ? ' fol' : o.i > 4 ? ' fds' : '') + '" data-act="hz-dia:' + o.iso + '" aria-label="' + esc(DIAS_N[o.i] + ' ' + dm(o.iso) + ': ' + (o.folga || '') + (o.trab ? ' trabalho das ' + o.trab.i1 + ' às ' + fT(o.trab) : '') + (o.aulas ? ', aulas das ' + o.aulas.i + ' às ' + o.aulas.f : '') + (o.prova ? ', prova' : '')) + '"><b><small>' + DIAS_S[o.i] + '</small>' + (+o.iso.slice(8)) + '</b><span>' + blocos(o).map(x => '<i class="hz-' + x[0] + '" style="top:' + pcH(x[1]).toFixed(1) + '%;height:' + (pcH(x[2]) - pcH(x[1])).toFixed(1) + '%"></i>').join('') + (o.emoji ? '<em style="' + (o.aulas ? 'inset:0 0 40% 0' : '') + '">' + o.emoji + '</em>' : '') + '</span></button>').join('') + '</div>' +
+      ds.map(o => '<button type="button" class="hz-c' + (o.iso === hi ? ' hj' : '') + (o.nao ? ' nao' : o.folga ? ' fol' : o.i > 4 ? ' fds' : '') + '" data-act="hz-dia:' + o.iso + '" aria-label="' + esc(DIAS_N[o.i] + ' ' + dm(o.iso) + ': ' + (o.folga || '') + (o.trab ? ' trabalho das ' + o.trab.i1 + ' às ' + fT(o.trab) : '') + (o.aulas ? ', aulas das ' + o.aulas.i + ' às ' + o.aulas.f : '') + (o.prova ? ', prova' : '')) + '"><b><small>' + DIAS_S[o.i] + '</small>' + (+o.iso.slice(8)) + '</b><span>' + blocos(o).map(x => '<i class="hz-' + x[0] + '" style="top:' + pcH(x[1]).toFixed(1) + '%;height:' + (pcH(x[2]) - pcH(x[1])).toFixed(1) + '%"></i>').join('') + (o.emoji ? '<em style="' + (o.aulas ? 'inset:0 0 40% 0' : '') + '">' + o.emoji + '</em>' : '') + '</span></button>').join('') + '</div>' +
       '<div class="legend" style="margin-top:12px"><span><i class="hz-t pt"></i>Trabalho</span><span><i class="hz-a pt"></i>Aulas</span><span><i class="hz-p pt"></i>Prova</span></div><p class="note">Nesta semana: ' + n1(hT) + ' de trabalho' + (hA ? ' e ' + n1(hA) + ' de aulas' : ', sem aulas') + '.' + (() => { const w = ds.reduce((a, o) => a + ((custoDia(o) || {}).tot || 0), 0); return w > 0 ? ' Deslocações: cerca de ' + eur(w, 0) + '.' : ''; })() + '</p>' + (ds.some(o => o.pausa) ? '<p class="note">' + esc((ds.find(o => o.pausa).pausa.nome || 'Pausa das aulas')) + ': sem aulas nos dias em que só aparece trabalho.</p>' : '') + '<p class="note">Toque num dia para ver tudo o que tem e marcar férias, provas ou lembretes.</p></section>' + hzSemana() + hzPausas() +
       '<section class="card sec"><h2>A seguir</h2>' + (px.length ? pxLista(px) : '<div class="empty">Nada marcado.</div>') + '</section>';
   }
@@ -5348,18 +5532,18 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   function hzHtml() {
     if (hzEd) { const t = (id, v, l) => '<label>' + l + '<input type="time" id="hz-' + id + '" value="' + esc(v) + '"></label>';
       return '<div class="modal baixo" data-act="hz-fechar"><div class="sheet larga" role="dialog" aria-modal="true" aria-label="Mudar o horário"><div class="row sh-topo"><h2>Mudar o horário</h2><button class="x" data-act="hz-fechar" aria-label="Fechar">×</button></div><p class="ia-s" style="margin:8px 0 0">Escolha os dias e escreva as horas. Os outros dias ficam como estão.</p><div class="dsm" role="group" aria-label="Dias">' + DIAS_S.map((d, i) => '<button type="button" data-act="hz-d:' + i + '" aria-pressed="' + !!hzEd.d[i] + '" aria-label="' + DIAS_N[i] + '">' + d + '</button>').join('') + '</div>' +
-        '<label class="ed-t">Trabalho<input type="checkbox" id="hz-t"' + (hzEd.t ? ' checked' : '') + '></label>' + (hzEd.t ? '<div class="hr4">' + t('i1', hzEd.i1, 'Entrada') + t('f1', hzEd.f1, 'Almoço, saída') + t('i2', hzEd.i2, 'Almoço, volta') + t('f2', hzEd.f2, 'Saída') + '</div>' : '') +
+        '<label class="ed-t">Trabalho<input type="checkbox" id="hz-t"' + (hzEd.t ? ' checked' : '') + '></label>' + (hzEd.t ? '<div class="hr4">' + t('i1', hzEd.i1, 'Entrada') + t('f1', hzEd.f1, 'Almoço, saída') + t('i2', hzEd.i2, 'Almoço, volta') + t('f2', hzEd.f2, 'Saída') + '</div><label style="display:block;margin-top:10px;font-size:13px;color:var(--muted);font-weight:600">Trabalho a contar de<input type="date" id="hz-desde" value="' + esc(hzEd.desde) + '" style="width:100%;min-height:48px;margin-top:4px"></label>' : '') +
         '<label class="ed-t">Aulas<input type="checkbox" id="hz-a"' + (hzEd.a ? ' checked' : '') + '></label>' + (hzEd.a ? '<div class="hr4">' + t('ai', hzEd.ai, 'Início') + t('af', hzEd.af, 'Fim') + '</div><label class="hr4" style="display:block;margin-top:10px;font-size:13px;color:var(--muted);font-weight:600">Aulas até (opcional)<input type="date" id="hz-ate" value="' + esc(hzEd.ate) + '" style="width:100%;min-height:48px;margin-top:4px"></label>' : '') +
         '<p class="rg-e" id="hz-msg" role="alert"></p><div class="rg-fim" style="margin-top:8px"><button type="button" class="btn pri" data-act="hz-ok">Guardar</button></div></div></div>'; }
     if (!hzDia) return ''; return diaFolha();
   }
-  function hzAbreEd(i) { const h = horario(), k = i == null ? 0 : i, t = h.trab[k], a = h.aulas[k]; hzDia = ''; hzEd = { d: DIAS_S.map((x, j) => i == null ? j < 5 : j === i), t: !!t, i1: t ? t.i1 : '09:00', f1: t ? t.f1 : '13:00', i2: t ? t.i2 : '14:00', f2: t ? t.f2 : '18:00', a: !!a, ai: a ? a.i : '18:10', af: a ? a.f : '23:30', ate: h.ate || '' }; }
+  function hzAbreEd(i) { const h = horario(), k = i == null ? 0 : i, t = h.trab[k], a = h.aulas[k]; hzDia = ''; hzEd = { d: DIAS_S.map((x, j) => i == null ? j < 5 : j === i), t: !!t, i1: t ? t.i1 : '09:00', f1: t ? t.f1 : '13:00', i2: t ? t.i2 : '14:00', f2: t ? t.f2 : '18:00', a: !!a, ai: a ? a.i : '18:10', af: a ? a.f : '23:30', ate: h.ate || '', desde: h.desde || (E.admissao ? E.admissao(S) : '') }; }
   document.addEventListener('input', ev => { const t = ev.target; if (!hzEd || !t || !/^hz-/.test(t.id || '')) return; const k = t.id.slice(3); if (k === 't' || k === 'a') { hzEd[k] = t.checked; renderKeep(); } else if (k in hzEd) hzEd[k] = t.value; });
   function hzGuarda() {
     const e = hzEd, m = document.getElementById('hz-msg'), diz = x => { if (m) m.textContent = x; }; if (!e.d.some(Boolean)) return diz('Escolha pelo menos um dia.');
     if (e.t) { const er = errosHorario(e.i1, e.f1, e.i2, e.f2); if (er || !horaOk(e.i1) || !horaOk(e.f1) || (!!e.i2 !== !!e.f2)) return diz(er || 'Falta uma hora do trabalho.'); } if (e.a && (!horaOk(e.ai) || !horaOk(e.af) || hm(e.af) <= hm(e.ai))) return diz('As aulas têm de acabar depois de começar.');
     if (e.t && e.a && hm(e.ai) < hm(e.f2 || e.f1)) return diz('As aulas começam antes de sair do trabalho.');
-    const antes = JSON.stringify(S), h = clone(horario()); DIAS_S.forEach((x, i) => { if (!e.d[i]) return; h.trab[i] = e.t ? { i1: e.i1, f1: e.f1, i2: e.i2, f2: e.f2 } : null; h.aulas[i] = e.a ? { i: e.ai, f: e.af } : null; }); h.ate = e.a ? (dataOk(e.ate) ? e.ate : '') : h.ate; h.ok = 1; S.horario = h; hzEd = null; queueSave(); renderKeep(); aviso('Horário guardado.', voltaAtras(antes));
+    const antes = JSON.stringify(S), h = clone(horario()); DIAS_S.forEach((x, i) => { if (!e.d[i]) return; h.trab[i] = e.t ? { i1: e.i1, f1: e.f1, i2: e.i2, f2: e.f2 } : null; h.aulas[i] = e.a ? { i: e.ai, f: e.af } : null; }); h.ate = e.a ? (dataOk(e.ate) ? e.ate : '') : h.ate; h.ok = 1; if (e.t) h.desde = dataOk(e.desde) && e.desde !== (E.admissao ? E.admissao(S) : '') ? e.desde : ''; S.horario = h; hzEd = null; queueSave(); renderKeep(); aviso('Horário guardado.', voltaAtras(antes));
   }
   function hzRegista(iso) { preparaDias(); const o = diaInfo(iso); if (o.reg || !o.trab) return; const antes = JSON.stringify(S); S.horas.registo.push({ data: iso, tipo: 'Trabalho', i1: o.trab.i1, f1: o.trab.f1, i2: o.trab.i2 || '', f2: o.trab.f2 || '', tarefas: '', obs: '', disciplina: '', dispensa: '' }); hzDia = ''; queueSave(); renderKeep(); aviso(diaTxt(iso) + ' registado, ' + o.trab.i1 + ' às ' + fT(o.trab) + '.', voltaAtras(antes)); }
 
@@ -5376,14 +5560,144 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     });
     const us = new Set(); return out.sort((x, y) => y.g - x.g || x.h.localeCompare(y.h)).filter(x => !x.dias.some(d => us.has(d)) && x.dias.every(d => us.add(d))).slice(0, 5).sort((x, y) => x.h.localeCompare(y.h));
   }
-  const feRes = () => { if (!dataOk(feDe)) return 'Escolha o primeiro dia.'; const b = feAte || feDe; if (b < feDe) return 'O último dia tem de ser depois do primeiro.'; const n = uteisEntre(feDe, b); return n ? n + (n === 1 ? ' dia de férias' : ' dias de férias') + '. Os fins de semana e os feriados não contam.' : 'Nesses dias já não trabalha.'; };
+  const feRes = () => { if (!dataOk(feDe)) return 'Escolha o primeiro dia.'; const b = feAte || feDe; if (b < feDe) return 'O último dia tem de ser depois do primeiro.'; const n = uteisEntre(feDe, b); return n ? n + (n === 1 ? ' dia de férias' : ' dias de férias') + '. Os fins de semana e os feriados não contam.' + feImpacto(b) : 'Nesses dias já não trabalha.'; };
+  function feImpacto(b) {   // o que muda nas contas se estes dias forem marcados
+    if (!(S.periodos || []).length || b > addDiasIso(feDe, 60)) return '';
+    try {
+      const St = clone(S); St.ferias = normFerias((St.ferias || []).concat({ de: feDe, ate: b })); const R2 = E.calc(St), p = [];
+      for (let y = +feDe.slice(0, 4); y <= +b.slice(0, 4); y++) { const a = R.horas.ferias.find(x => x.ano === y), c = R2.horas.ferias.find(x => x.ano === y); if (a && c && a.saldo !== c.saldo) p.push('Saldo de ' + y + ': ' + a.saldo + ' → ' + c.saldo + '.'); }
+      let cartao = 0; R.months.forEach((m, i) => { if (m.key >= feDe.slice(0, 7) && m.key <= b.slice(0, 7) && R2.months[i]) cartao += m.subs - R2.months[i].subs; });
+      if (cartao > 0.005) p.push('Perde ' + eur(cartao) + ' de ' + (S.periodos.some(x => x.cartao !== 'Não') ? 'cartão refeição' : 'subsídio de alimentação') + '.');
+      return p.length ? ' ' + p.join(' ') : '';
+    } catch (e) { return ''; }
+  }
+  // para quem vai ganhando as férias ao longo do ano: o que há disponível no fim do mês (o mês atual, ou janeiro nos anos seguintes)
+  function feriasDoMes(x) {
+    const pm = num(S.press.feriasPorMes), y = hojeIso().slice(0, 4), ad = E.admissao(S);
+    if (!(pm > 0) || String(x.ano) < y || (ad && x.ano <= +ad.slice(0, 4))) return '';
+    const m = String(x.ano) === y ? +hojeIso().slice(5, 7) : 1, fim = x.ano + '-' + E.pad(m), divida = x.divida || 0, ganhos = Math.min(x.direito + divida, pm * m);
+    const usados = R.months.filter(z => z.key >= x.ano + '-01' && z.key <= fim).reduce((a, z) => a + z.fer + z.pontDesc, 0), livre = ganhos - divida - usados, dias = n => n + (Math.abs(n) === 1 ? ' dia' : ' dias'), MN = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+    return '<div class="fe-a"><b>No fim de ' + MN[m - 1] + ' de ' + x.ano + ': ' + (livre < 0 ? 'deve ' + dias(-livre) : dias(livre) + ' disponíve' + (livre === 1 ? 'l' : 'is')) + '</b>Ganhou ' + dias(ganhos) + (divida ? ', menos ' + dias(divida) + ' a dever' : '') + (usados ? ', menos ' + dias(usados) + ' marcado' + (usados === 1 ? '' : 's') : '') + '.</div>';
+  }
+  // previsão: no fim de cada mês, o que já se ganhou, o que está marcado e o que sobra (nos anos depois do de entrada)
+  function feriasPrevisao(x) {
+    const hi = hojeIso(), y = hi.slice(0, 4), ad = E.admissao(S);
+    if (String(x.ano) < y || (ad && x.ano <= +ad.slice(0, 4))) return '';
+    const pm = num(S.press.feriasPorMes), divida = x.divida || 0, total = x.direito + divida, MN = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+    let usados = 0; const linhas = [];
+    for (let m = 1; m <= 12; m++) {
+      const k = x.ano + '-' + E.pad(m), z = R.months.find(r => r.key === k), n = z ? z.fer + z.pontDesc : 0; usados += n;
+      if (String(x.ano) === y && m < +hi.slice(5, 7)) continue;
+      const ganhos = pm > 0 ? Math.min(total, pm * m) : total, livre = ganhos - divida - usados;
+      linhas.push('<tr><td>' + MN[m - 1] + '</td><td>' + ganhos + '</td><td>' + (n || '–') + '</td><td' + (livre < 0 ? ' class="neg-v"' : '') + '><b>' + livre + '</b></td></tr>');
+    }
+    return '<section class="card sec"><h2>Previsão de ' + x.ano + '</h2><p class="note">' + (pm > 0 ? 'Ganha ' + pm + ' por mês, até ' + total + '.' : 'Os ' + total + ' dias contam desde janeiro.') + (divida ? ' Já sem ' + divida + ' a dever.' : '') + '</p><div class="tablewrap"><table class="fe-prev"><thead><tr><th>Mês</th><th>Ganhos</th><th>Usa</th><th>Sobram</th></tr></thead><tbody>' + linhas.join('') + '</tbody></table></div></section>';
+  }
+  // as contas do ano, à vista: direito, o que ficou a dever, pontes, férias marcadas e o que resta
+  function feriasContas(x) {
+    const usados = Math.max(x.planeado, x.registado), pontes = Math.min(usados, R.months.filter(m => m.key.slice(0, 4) === String(x.ano)).reduce((a, m) => a + m.pontDesc, 0)), divida = x.divida || 0;
+    const li = (t, v, c) => '<li' + (c ? ' class="' + c + '"' : '') + '><span>' + t + '</span><b>' + v + '</b></li>';
+    return '<ul class="fe-contas">' + li('Direito de ' + x.ano, x.direito + divida) + (divida ? li('A dever de ' + (x.ano - 1), '−' + divida) : '') + (pontes ? li('Pontes', '−' + pontes) : '') + li('Férias marcadas', usados - pontes ? '−' + (usados - pontes) : 0) + li(x.saldo < 0 ? 'Fica a dever' : 'Por marcar', Math.abs(x.saldo), 'tot' + (x.saldo < 0 ? ' neg-v' : '')) + '</ul>';
+  }
+  const feriasLinha = () => { const y = +hojeIso().slice(0, 4), l = R.horas.ferias, a = l.find(x => x.ano === y), b = l.find(x => x.ano === y + 1); const t = x => x.ano + ': ' + (x.saldo < 0 ? 'deve ' + -x.saldo : x.saldo + ' por marcar'); return (S.periodos || []).length ? [a, b].filter(Boolean).map(t).join('<br>') : ''; };
+  // o que entra no próximo pagamento, com as contas dos dias à vista
+  function receberHtml() {
+    const bh = (R.horas.banco || []).find(b => b.key === (ateSalario() && ateSalario().dia ? ateSalario().dia.slice(0, 7) : hojeIso().slice(0, 7))), extraH = bh && bh.estimado > 0 ? bh.estimado : 0;
+    const at = ateSalario(), k = at && at.dia ? at.dia.slice(0, 7) : hojeIso().slice(0, 7), m = R.months.find(z => z.key === k);
+    if (!m) return '';
+    const cartao = m.cartao !== 'Não', total = m.liq + m.subs + m.G + m.H, nao = m.man && E.has(m.man.dias) ? 0 : Math.max(0, m.uteis - m.fer - m.pont - m.dias), MN = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+    if (!(total > 0)) return '';
+    const li = (t, v) => '<li><span>' + t + '</span><b class="vv">' + eur(v) + '</b></li>', dn = (n, um, muitos) => n + ' ' + (n === 1 ? um : muitos);
+    const contas = dn(m.uteis, 'dia útil', 'dias úteis') + (m.fer ? ' − ' + dn(m.fer, 'de férias', 'de férias') : '') + (m.pont ? ' − ' + dn(m.pont, 'de ponte', 'de ponte') : '') + (nao ? ' − ' + dn(nao, 'não trabalhado', 'não trabalhados') : '') + ' = ' + dn(m.dias, 'dia', 'dias') + (m.man && E.has(m.man.dias) ? ' (acertado à mão)' : '');
+    return '<section class="card sec rec"><h2>Vai receber por ' + MN[+k.slice(5, 7) - 1] + '</h2><ul class="fe-contas">' + li(m.X !== null ? 'Rendimento indicado' : 'Ordenado líquido', m.liq) + (m.subs > 0 ? li(cartao ? 'Cartão refeição' : 'Subsídio de alimentação', m.subs) : '') + (m.G > 0 ? li('Subsídios e prémios', m.G) : '') + (m.H > 0 ? li('Extras', m.H) : '') + (extraH > 0 ? li('Horas extra (bruto, fora do total)', extraH) : '') + '<li class="tot"><span>Total previsto</span><b class="vv">' + eur(total) + '</b></li></ul><p class="note">' + contas + '.' + (m.subsDe ? ' O ' + (cartao ? 'cartão refeição' : 'subsídio de alimentação') + ' é o dos dias de ' + MN[+m.subsDe.slice(5, 7) - 1] + '.' : '') + '</p></section>';
+  }
+  // subsídios de férias e de Natal: quanto e em que mês (o que o plano já calcula)
+  function subsidiosHtml() {
+    const k0 = hojeIso().slice(0, 7), MN = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+    const l = R.months.filter(m => m.key >= k0 && m.G > 0).slice(0, 12); if (!l.length) return '';
+    const todos = l.length >= 12, li = (t, v) => '<li><span>' + t + '</span><b class="vv">' + eur(v) + '</b></li>';
+    return '<section class="card sec rec sub"><h2>Subsídios</h2><ul class="fe-contas">' + (todos ? li('Em duodécimos, por mês', l[0].G) : l.slice(0, 4).map(m => li(MN[+m.key.slice(5, 7) - 1].replace(/^./, x => x.toUpperCase()) + ' de ' + m.key.slice(0, 4), m.G)).join('')) + '</ul><p class="note">Férias e Natal, valores líquidos previstos.</p></section>';
+  }
+  // trabalhador-estudante: o que já usou, contando os dias registados em Horas
+  function estudanteLinha() {
+    const e = S.press.estudante || {}, hi = hojeIso(); if (e.ativo !== 'Sim') return '';
+    const y = +hi.slice(0, 4) - (+hi.slice(5, 7) < 9 ? 1 : 0), seg = addDiasIso(hi, -diaIdx(hi)), rows = R.horas.rows;
+    const semana = rows.filter(r => r.data >= seg && r.data <= addDiasIso(seg, 6)).reduce((a, r) => a + num(r.dispensa), 0);
+    const provas = {}; rows.filter(r => r.tipo === 'Exame' && r.data >= y + '-09-01').forEach(r => { const k = String((S.horas.registo[r._i] || {}).disciplina || '').trim() || 'Sem disciplina'; provas[k] = (provas[k] || 0) + 1; });
+    const lim = num(e.limiteProvas) || 4, p = Object.keys(provas).map(k => esc(k) + ' ' + provas[k] + ' de ' + lim);
+    return '<button type="button" class="fe-lin" data-act="ir:horas"><span>🎓 Estudante</span><b>Dispensa esta semana: ' + hh(semana) + '<br>' + (p.length ? 'Exames: ' + p.join(', ') : 'Sem faltas para exames') + '</b></button>';
+  }
+  // prazos das férias: o pedido do ano, o que está a acabar e o fim do ano
+  function prazosFerias() {
+    const hi = hojeIso(), m = /^\s*(\d{1,2})[\/.-](\d{1,2})\s*$/.exec(String(S.press.feriasPrazo || '')), dd = m && +m[1] >= 1 && +m[1] <= 31 ? +m[1] : 15, mm = m && +m[2] >= 1 && +m[2] <= 12 ? +m[2] : 4, l = [], dias = n => n + (n === 1 ? ' dia' : ' dias');
+    R.horas.ferias.filter(x => String(x.ano) >= hi.slice(0, 4) && x.saldo > 0).slice(0, 2).forEach(x => {
+      const pedido = x.ano + '-' + E.pad(mm) + '-' + E.pad(dd);
+      if (pedido >= hi) l.push({ d: pedido, t: 'Pedir as férias de ' + x.ano, s: 'A empresa fecha o mapa de férias' });
+      if (x.transp && x.transp.ate >= hi) l.push({ d: x.transp.ate, t: dias(x.transp.dias) + ' de ' + (x.ano - 1) + ' acabam', s: 'São os do ano em que entrou' });
+      l.push({ d: x.ano + '-12-31', t: dias(x.saldo) + ' de ' + x.ano + ' por marcar', s: 'Depois só até 30 de abril, com acordo' });
+    });
+    return l.filter(z => Date.parse(z.d) - Date.parse(hi) <= 400 * 864e5).sort((a, b) => a.d.localeCompare(b.d));
+  }
+  function prazosHtml() { const l = prazosFerias(); return l.length ? '<section class="card sec"><h2>Prazos das férias</h2>' + pxLista(l) + '</section>' : ''; }
+  function resumoTrabalho() {
+    const p = prazosFerias()[0], l = feriasLinha(), f = l && S.press.cartaoFerias !== 'Não' ? '<button type="button" class="fe-lin" data-act="ir:ferias"><span>🌴 Férias</span><b>' + l + (p && Date.parse(p.d) - Date.parse(hojeIso()) <= 60 * 864e5 ? '<br><small>' + esc(p.t) + ', ' + daqui(p.d) + '</small>' : '') + '</b></button>' : '', h = f + (S.press.cartaoEstudante !== 'Não' ? estudanteLinha() : '');
+    return h ? '<div class="res-t">' + h + '</div>' : '';
+  }
+  const MESES_ANO = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  const mesNome = k => MESES_ANO[+k.slice(5, 7) - 1];
+  const mesAntes = k => { const y = +k.slice(0, 4), m = +k.slice(5, 7); return m > 1 ? y + '-' + E.pad(m - 1) : (y - 1) + '-12'; };
+  const previsto = m => ({ liq: m.liq + m.G + m.H, cartao: m.subs });
+  const recibo = k => (S.recibos || {})[k] || null;
+  // conferir o recibo: o que veio, comparado com o que a app previa
+  let recMes = '';
+  function conferirHtml() {
+    const at = ateSalario(), k0 = at && at.dia ? at.dia.slice(0, 7) : hojeIso().slice(0, 7), l = [k0, mesAntes(k0)].filter(k => R.months.some(m => m.key === k)); if (!l.length) return '';
+    const k = l.indexOf(recMes) >= 0 ? recMes : l[0], m = R.months.find(z => z.key === k), p = previsto(m), r = recibo(k), cartao = m.cartao !== 'Não';
+    const irsPrev = Math.round(num(m.bruto) * num(m.irs) * 100) / 100, campo = (id, t, v) => '<label>' + t + '<input type="number" inputmode="decimal" step="0.01" min="0" id="' + id + '" value="' + (v === null || v === undefined || v === '' ? '' : esc(v)) + '"></label>';
+    const dif = (t, veio, prev) => { if (veio === null || veio === undefined || veio === '') return ''; const d = Math.round((num(veio) - prev) * 100) / 100; return '<li><span>' + t + '</span><b class="vv' + (d < 0 ? ' neg-v' : '') + '">' + (Math.abs(d) < 0.01 ? 'bate certo' : (d > 0 ? '+' : '−') + eur(Math.abs(d))) + '</b></li>'; };
+    const difs = r ? dif('Ordenado', r.liq, p.liq) + (cartao ? dif('Cartão refeição', r.cartao, p.cartao) : '') + dif('IRS retido', r.irs, irsPrev) : '';
+    return '<section class="card sec"><h2>Conferir o recibo</h2><p class="note">Previsto para ' + mesNome(k) + ': <span class="vv">' + eur(p.liq) + '</span>' + (cartao && p.cartao > 0 ? ' e <span class="vv">' + eur(p.cartao) + '</span> no cartão' : '') + '.</p><div class="hr4"><label>Mês<select id="rec-mes">' + l.map(x => '<option value="' + x + '"' + (x === k ? ' selected' : '') + '>' + mesNome(x) + '</option>').join('') + '</select></label>' + campo('rec-liq', 'Líquido recebido', r && r.liq) + (cartao ? campo('rec-cartao', 'Carregado no cartão', r && r.cartao) : '') + campo('rec-irs', 'IRS retido', r && r.irs) + '<button type="button" class="btn pri" data-act="ex-recibo:' + k + '">Guardar</button></div>' + (difs ? '<ul class="fe-contas">' + difs + '</ul>' : '') + '</section>';
+  }
+  document.addEventListener('change', ev => { if (ev.target && ev.target.id === 'rec-mes') { recMes = ev.target.value; renderKeep(); } });
+  function guardaRecibo(k) {
+    const n = id => { const v = valorDe(id); return String(v).trim() !== '' && isFinite(+v) && +v >= 0 ? +v : ''; };
+    const liq = n('rec-liq'), cartao = n('rec-cartao'), irs = n('rec-irs'), antes = JSON.stringify(S), r = Object.assign({}, S.recibos);
+    if (liq === '' && cartao === '' && irs === '') delete r[k]; else r[k] = { liq, cartao, irs };
+    S.recibos = r; recMes = k; queueSave(); renderKeep(); aviso('Recibo guardado.', voltaAtras(antes));
+  }
+  function sobraDoMes() {   // o que sobrou no mês anterior, se ainda não foi repartido
+    const k = mesAntes(hojeIso().slice(0, 7)), m = R.months.find(z => z.key === k), r = recibo(k);
+    if ((S.sobraUsada || []).indexOf(k) >= 0) return null;
+    const entrou = r ? num(r.liq) + num(r.cartao) : m ? previsto(m).liq + previsto(m).cartao : null; if (entrou === null) return null;
+    const saiu = S.gastos.reduce((a, g) => a + ((g.data || '').slice(0, 7) === k && num(g.valor) > 0 ? num(g.valor) : 0), 0), v = Math.round((entrou - saiu) * 100) / 100;
+    return v > 0 && saiu > 0 ? { k, v } : null;
+  }
+  function sobraHtml() {
+    const o = sobraDoMes(), metas = (S.objetivos || []).map((x, i) => ({ x, i })).filter(z => num(z.x.meta) > num(z.x.poupado)).slice(0, 3); if (!o || !metas.length) return '';
+    return '<div class="sobra"><p><b>Sobrou <span class="vv">' + eur(o.v) + '</span> em ' + mesNome(o.k) + '.</b> Juntar a uma meta?</p><div class="row">' + metas.map(z => '<button type="button" class="btn" data-act="ex-sobra:' + z.i + '">' + esc(z.x.nome || 'Meta') + '</button>').join('') + '<button type="button" class="btn" data-act="ex-sobra:-1">Agora não</button></div></div>';
+  }
+  function repartirSobra(i) {
+    const o = sobraDoMes(); if (!o) return; const antes = JSON.stringify(S);
+    if (+i >= 0 && S.objetivos[+i]) S.objetivos[+i].poupado = Math.round((num(S.objetivos[+i].poupado) + o.v) * 100) / 100;
+    S.sobraUsada = (S.sobraUsada || []).concat(o.k); queueSave(); renderKeep(); aviso(+i >= 0 ? eur(o.v) + ' juntos a ' + (S.objetivos[+i].nome || 'meta') + '.' : 'Está bem.', voltaAtras(antes));
+  }
+  function sobraCard() { const h = sobraHtml(); return h ? '<section class="card sec"><h2>Sobrou no mês</h2>' + h + '</section>' : ''; }
+  function anoHtml() {
+    const hi = hojeIso(), y = hi.slice(0, 4), meses = R.months.filter(m => m.key.slice(0, 4) === y && m.key <= hi.slice(0, 7)); if (!meses.length) return '';
+    const entrou = meses.reduce((a, m) => { const r = recibo(m.key); return a + (r ? num(r.liq) + num(r.cartao) : previsto(m).liq + previsto(m).cartao); }, 0), gastos = S.gastos.filter(g => (g.data || '').slice(0, 4) === y && num(g.valor) > 0), saiu = gastos.reduce((a, g) => a + num(g.valor), 0);
+    const cat = {}; gastos.forEach(g => { const k = (g.cat || 'Sem categoria'); cat[k] = (cat[k] || 0) + num(g.valor); }); const top = Object.keys(cat).sort((a, b) => cat[b] - cat[a]).slice(0, 3);
+    const fe = R.horas.ferias.find(x => String(x.ano) === y), li = (t, v, c) => '<li' + (c ? ' class="' + c + '"' : '') + '><span>' + t + '</span><b>' + v + '</b></li>', vv = x => '<span class="vv">' + eur(x) + '</span>';
+    return '<section class="card sec"><h2>O ano em números, ' + y + '</h2><ul class="fe-contas">' + li('Entrou', vv(entrou)) + li('Saiu', vv(saiu)) + li('Ficou', vv(entrou - saiu), 'tot' + (entrou - saiu < 0 ? ' neg-v' : '')) + (top.length ? li('Onde mais gastou', top.map(k => esc(k) + ' ' + vv(cat[k])).join('<br>')) : '') + li('Dias de trabalho', meses.reduce((a, m) => a + m.dias, 0)) + (fe ? li('Férias usadas', Math.max(fe.planeado, fe.registado) + ' de ' + fe.direito) : '') + '</ul><p class="note">Até ' + mesNome(hi.slice(0, 7)) + '. Entradas pelos recibos, ou previstas.</p></section>';
+  }
   function tabFerias() {
     preparaDias(); const hi = hojeIso(), anos = R.horas.ferias.map(x => String(x.ano)); if (!feAno || anos.indexOf(feAno) < 0) { const y0 = hi.slice(0, 4), x0 = R.horas.ferias.find(x => String(x.ano) === y0); feAno = x0 && x0.passa && anos[anos.indexOf(y0) + 1] ? anos[anos.indexOf(y0) + 1] : y0; if (anos.indexOf(feAno) < 0) feAno = anos[0]; }
     const x = R.horas.ferias.find(z => String(z.ano) === feAno) || { direito: 0, planeado: 0, registado: 0, saldo: 0 }, usados = Math.max(x.planeado, x.registado), l = S.ferias.map((f, i) => ({ f, i })).filter(z => z.f.de && z.f.de.slice(0, 4) === feAno).sort((a, b) => a.f.de.localeCompare(b.f.de)), pb = pontesBoas(+feAno), fm = feriadosMapa(+feAno), antesJul = x.transp ? l.reduce((a, z) => { const b = (z.f.ate || z.f.de) < x.transp.ate ? (z.f.ate || z.f.de) : x.transp.ate; return a + (b >= z.f.de ? uteisEntre(z.f.de, b) : 0); }, 0) : 0;
     const fds = Object.keys(fm).filter(d => diaIdx(d) > 4).length;
-    return '<section><h2>Férias</h2><div class="row" style="margin:4px 0 12px">' + stepper('feAno', anos, feAno, a => a, hi.slice(0, 4)) + '</div><div class="card sec"><div class="an">' + anel(x.direito ? usados / x.direito : 0, x.saldo < 0 ? 'var(--bad)' : 'var(--c1)', 104, 'Férias marcadas') + '<div><div class="pode-v' + (x.saldo < 0 ? ' neg-v' : '') + '">' + (x.saldo < 0 ? 'Passou ' + -x.saldo : x.saldo) + ' dias</div><p class="note">' + (x.saldo < 0 ? 'Marcou ' + usados + ', mais do que os ' + x.direito + ' a que tem direito.' : 'por marcar. Já marcou ' + usados + ' de ' + x.direito + '.') + '</p></div></div>' +
-      (x.passa ? '<div class="fe-a"><b>Ano em que entrou</b>Tem 2 dias úteis por cada mês de contrato. Como ainda não passaram 6 meses, estes ' + x.direito + ' dias gozam-se entre ' + dataPt(x.passa.de) + ' e ' + dataPt(x.passa.ate) + '. Já estão somados em ' + (x.ano + 1) + '.</div>' : '') + (x.transp ? '<div class="fe-a"><b>' + x.transp.dias + ' dias acabam a 30 de junho</b>São os de ' + (x.ano - 1) + ', o ano em que entrou. Podem gozar-se a partir de ' + dataPt(x.transp.de) + '. ' + (antesJul >= x.transp.dias ? 'Já os tem marcados até essa data.' : 'Ainda não tem ' + (antesJul ? 'todos marcados' : 'nenhum marcado') + ' até essa data.') + '</div>' : '') + '</div></section>' +
+    return '<section><h2>Férias</h2><div class="row" style="margin:4px 0 12px">' + stepper('feAno', anos, feAno, a => a, hi.slice(0, 4)) + '</div><div class="card sec"><div class="an">' + anel(x.direito ? usados / x.direito : 0, x.saldo < 0 ? 'var(--bad)' : 'var(--c1)', 104, 'Férias marcadas') + '<div><div class="pode-v' + (x.saldo < 0 ? ' neg-v' : '') + '">' + (x.saldo < 0 ? 'Deve ' + -x.saldo : x.saldo) + (Math.abs(x.saldo) === 1 ? ' dia</div>' : ' dias</div>')  + '<p class="note">' + (x.saldo < 0 ? 'Marcou ' + usados + ', mais do que os ' + x.direito + ' a que tem direito.' : 'por marcar. Já marcou ' + usados + ' de ' + x.direito + '.') + '</p></div></div>' + feriasContas(x) +
+      (x.passa ? '<div class="fe-a"><b>Ano em que entrou</b>Tem 2 dias úteis por cada mês de contrato. Como ainda não passaram 6 meses, estes ' + x.direito + ' dias gozam-se entre ' + dataPt(x.passa.de) + ' e ' + dataPt(x.passa.ate) + '. Já estão somados em ' + (x.ano + 1) + '.</div>' : '') + feriasDoMes(x) + (x.transp ? '<div class="fe-a"><b>' + x.transp.dias + ' dias acabam a 30 de junho</b>São os de ' + (x.ano - 1) + ', o ano em que entrou. Podem gozar-se a partir de ' + dataPt(x.transp.de) + '. ' + (antesJul >= x.transp.dias ? 'Já os tem marcados até essa data.' : 'Ainda não tem ' + (antesJul ? 'todos marcados' : 'nenhum marcado') + ' até essa data.') + '</div>' : '') + '</div></section>' +
       '<section class="card sec"><h2>Marcar férias</h2><div class="hr4" style="margin-top:10px"><label>Primeiro dia<input type="date" id="fe-de" value="' + esc(feDe) + '"></label><label>Último dia<input type="date" id="fe-ate" value="' + esc(feAte) + '"></label></div><p class="fe-r" id="fe-r" aria-live="polite">' + feRes() + '</p><button type="button" class="btn pri acao1" style="margin-top:0" data-act="fe-ok">Marcar</button></section>' +
+      prazosHtml() +
+      feriasPrevisao(x) +
       (pb.length ? '<section class="card sec"><h2>Melhores pontes de ' + feAno + '</h2><ul class="pxl">' + (secAb.pontes ? pb : pb.slice(0, 2)).map(z => '<li><span class="dt2">' + z.L + '<small>dias</small></span><span><b>' + esc(z.nome) + '</b><small>' + dm(z.a) + ' a ' + dm(z.b) + ', gasta ' + z.n + (z.n === 1 ? ' dia' : ' dias') + '</small></span><button type="button" class="btn" data-act="fe-ponte:' + z.dias.join('_') + '">Marcar</button></li>').join('') + '</ul>' + (pb.length > 2 && !secAb.pontes ? '<button type="button" class="btn ver-t" data-act="sec" data-sec="pontes">Ver todas (' + pb.length + ')</button>' : '') + '<p class="note">Combine as datas com a empresa antes de contar com elas.</p></section>' : '') +
       '<section class="card sec"><h2>Marcadas em ' + feAno + '</h2>' + (l.length ? '<ul class="pxl">' + l.map(z => { const a = z.f.ate || z.f.de, n = uteisEntre(z.f.de, a); return '<li><span class="dt2">' + (+z.f.de.slice(8)) + '<small>' + MES[+z.f.de.slice(5, 7) - 1] + '</small></span><span><b>' + (a === z.f.de ? DIAS_N[diaIdx(a)].replace(/^./, c => c.toUpperCase()) : dm(z.f.de) + ' a ' + dm(a)) + '</b><small>' + n + (n === 1 ? ' dia útil' : ' dias úteis') + '</small></span><button type="button" class="x" data-act="del:ferias:' + z.i + '" aria-label="Desmarcar as férias de ' + dm(z.f.de) + '">×</button></li>'; }).join('') + '</ul>' : '<div class="empty">Ainda sem férias marcadas.</div>') + '</section>' +
       '<section class="card sec"><h2>Feriados de ' + feAno + '</h2><p class="note">' + (fds ? fds + ' calham ao fim de semana. ' : '') + 'O feriado municipal só conta se o marcar no Calendário.</p><ul class="pxl">' + Object.keys(fm).sort().map(d => '<li><span class="dt2">' + (+d.slice(8)) + '<small>' + MES[+d.slice(5, 7) - 1] + '</small></span><span><b>' + esc(fm[d]) + '</b><small>' + DIAS_N[diaIdx(d)] + '</small></span>' + (d < hi ? '<small class="muted">já foi</small>' : '<small class="muted">' + daqui(d) + '</small>') + '</li>').join('') + '</ul></section>';
@@ -5547,7 +5861,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       [novo && tem(/ (gasto|gastos|despesa|despesas|compra|compras) /), 'Toque no + e escolha a categoria, ou escreva-me, por exemplo "8,50 almoço" ou "ontem 12 farmácia".', 'Registar um gasto', 'rapido']
     ];
     const h = H.find(x => x[0]); if (h) return P_(h[1]) + (h[3] ? lumiIr(h[2], h[3]) : '');
-    if (tem(/ (vejo|ver|consulto|consultar|encontro|encontrar|procuro|procurar) /) || tem(/ onde (esta|estao|fica|ficam) (a |o |as |os )?(categoria|categorias|definicoes) /)) { const pg = lumiPagina(q); if (pg) return P_('Isso está em <b>' + nomePag(pg) + '</b>.') + lumiIr('Abrir ' + nomePag(pg), 'ir:' + pg); }
+    if (tem(/ (vejo|ver|consulto|consultar|encontro|encontrar|procuro|procurar) /) || tem(/ onde (esta|estao|fica|ficam) /)) { const pg = lumiPagina(q); if (pg) return P_('Isso está em <b>' + nomePag(pg) + '</b>.') + lumiIr('Abrir ' + nomePag(pg), 'ir:' + pg); }
     return '';
   }
 
@@ -5765,7 +6079,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
 
   function lumiPagina(q) {   // a página onde um assunto costuma estar
-    const n = ' ' + E.normalizaDesc(q) + ' ', p = [[/ (carro|gasolina|gasoleo|combustivel)/, 'combustivel'], [/ (hora|horas) /, 'horas'], [/ (ferias|feriado)/, 'ferias'], [/ (horario|aula|aulas|trabalho|turno)/, 'horario'], [/ orcament/, 'orcamento'], [/ (pagament|renda|fatura|subscri|propina|mensalidade)/, 'recorrentes'], [/ (poupa|objetiv|invest|juros)/, 'poupanca'], [/ (gast|compra|despesa)/, 'despesas'], [/ (receb|rendimento|salario|subsidio|ordenado)/, 'rendimentos'], [/ (irs|contrato|imposto|definic)/, 'definicoes'], [/ (categoria|icone)/, 'categorias'], [/ (extrato|banco)/, 'importar']].find(x => x[0].test(n));
+    const n = ' ' + E.normalizaDesc(q) + ' ', p = [[/ (recibo|recibos|simulador|aumento|ano a receber)/, 'rendimentos'], [/ (reserva de emergencia|emergencia)/, 'orcamento'], [/ (subiu|subiram|subscri|fixas por ano|quanto custam)/, 'recorrentes'], [/ (nota do dia|notas do dia|notas dos dias)/, 'horario'], [/ (verificar os dados|verificacao|versoes|versao anterior|copia de seguranca|dividir|resumo)/, 'papeis'], [/ (irs|deduc)/, 'papeis'], [/ (emprestimo|emprestimos|divida|dividas|prestacao)/, 'poupanca'], [/ (portagens|quilometros|deslocac)/, 'combustivel'], [/ (pesquisa|pesquisar)/, 'inicio'], [/ (carro|gasolina|gasoleo|combustivel)/, 'combustivel'], [/ (hora|horas) /, 'horas'], [/ (ferias|feriado)/, 'ferias'], [/ (horario|aula|aulas|trabalho|turno)/, 'horario'], [/ orcament/, 'orcamento'], [/ (pagament|renda|fatura|subscri|propina|mensalidade)/, 'recorrentes'], [/ (poupa|objetiv|invest|juros)/, 'poupanca'], [/ (gast|compra|despesa)/, 'despesas'], [/ (receb|rendimento|salario|subsidio|ordenado)/, 'rendimentos'], [/ (irs|contrato|imposto|definic)/, 'definicoes'], [/ (categoria|icone)/, 'categorias'], [/ (extrato|banco)/, 'importar']].find(x => x[0].test(n));
     return p ? p[1] : '';
   }
   function lumiPerto(q) {   // não sei a resposta, mas sei onde isso costuma estar
@@ -5948,7 +6262,8 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   function diaFolha() {
     preparaDias(); const b = hojeBloco(hzDia), o = b.o, h = horario(), hi = hojeIso(), bt = (act, e, t, c) => '<button type="button" data-act="' + act + '"' + (c ? ' class="' + c + '"' : '') + '><span aria-hidden="true">' + e + '</span>' + t + '</button>', N = DIAS_N[o.i].replace(/^./, x => x.toUpperCase()), aulaDia = !!h.aulas[o.i] && !o.hol && (!h.ate || hzDia <= h.ate), dif = Math.round((Date.parse(hzDia) - Date.parse(hi)) / 864e5);
     return '<div class="modal baixo" data-act="hz-fechar"><div class="sheet larga" role="dialog" aria-modal="true" aria-label="' + DIAS_N[o.i] + ', ' + dm(hzDia) + '"><div class="row sh-topo"><button type="button" class="stp-b" data-act="hz-mv:-1" aria-label="Dia anterior">‹</button><h2 class="di-h">' + N + ', ' + dm(hzDia) + '<small>' + (dif === 0 ? 'hoje' : dif === -1 ? 'ontem' : dif < 0 ? 'há ' + -dif + ' dias' : daqui(hzDia)) + '</small></h2><button type="button" class="stp-b" data-act="hz-mv:1" aria-label="Dia seguinte">›</button><button class="x" data-act="hz-fechar" aria-label="Fechar">×</button></div><p class="hj-t" style="margin-top:14px">' + b.tit + '</p>' + (o.pausa ? '<p class="hj-s">Sem aulas' + (o.pausa.nome ? ': ' + esc(o.pausa.nome) : '') + '</p>' : '') + b.barra + b.lista + custoHtml(o) + diaLista(hzDia) +
-      '<div class="gm dois">' + (o.trab && !o.reg && hzDia <= hi ? bt('hz-reg:' + hzDia, '✅', 'Registar horas') : '') + (hzDia <= hi ? bt('hz-gasto', '🧾', 'Gasto') : '') + (hzDia >= hi ? bt('hz-mais:lem', '🔔', 'Lembrete', hzMais === 'lem' ? 'on' : '') : '') + (aulaDia ? bt('hz-sa', '🎒', o.pausa ? 'Voltar a ter aulas' : 'Sem aulas') : '') + (o.i < 5 && !o.hol ? bt('hz-fer', '🌴', o.fer ? 'Desmarcar férias' : 'Férias') : '') + (o.prova ? bt('pv-x:' + esc(o.prova.id), '🗑️', 'Apagar a prova', 'del') : hzDia >= hi ? bt('hz-mais:prova', '📝', 'Prova', hzMais === 'prova' ? 'on' : '') : '') + '</div>' +
+      '<div class="field" style="margin:10px 0"><label for="dn-t">Nota do dia</label><input type="text" id="dn-t" maxlength="120" autocomplete="off" placeholder="Por exemplo: médico às 15h" value="' + esc((S.diaNotas || {})[hzDia] || '') + '" data-dia="' + esc(hzDia) + '"></div>' +
+      '<div class="gm dois">' + (o.trab && !o.reg && hzDia <= hi ? bt('hz-reg:' + hzDia, '✅', 'Registar horas') : '') + (hzDia <= hi ? bt('hz-gasto', '🧾', 'Gasto') : '') + (hzDia >= hi ? bt('hz-mais:lem', '🔔', 'Lembrete', hzMais === 'lem' ? 'on' : '') : '') + (aulaDia ? bt('hz-sa', '🎒', o.pausa ? 'Voltar a ter aulas' : 'Sem aulas') : '') + (o.i < 5 && !o.hol ? bt('hz-fer', '🌴', o.fer ? 'Desmarcar férias' : 'Férias') : '') + (h.trab[o.i] && !o.hol && !o.fer && !o.of ? bt('hz-nao', o.nao ? '↩️' : '🚫', o.nao ? 'Voltar a marcar trabalho' : 'Não trabalhado') : '') + (o.of && o.of.auto && !o.fer ? bt('hz-ponte', '💼', 'Afinal trabalho') : (S.pontesNao || []).indexOf(hzDia) >= 0 ? bt('hz-ponte', '🎁', 'Voltar a ser ponte') : '') + (o.prova ? bt('pv-x:' + esc(o.prova.id), '🗑️', 'Apagar a prova', 'del') : hzDia >= hi ? bt('hz-mais:prova', '📝', 'Prova', hzMais === 'prova' ? 'on' : '') : '') + '</div>' +
       (hzMais === 'prova' && !o.prova ? '<div class="hr4" style="margin-top:14px"><label>Disciplina<input type="text" id="pv-d" maxlength="60" autocomplete="off"></label><label>Hora (opcional)<input type="time" id="pv-h"></label></div><div class="rg-fim" style="margin-top:10px"><button type="button" class="btn pri" data-act="pv-ok">Marcar prova</button></div>' : '') +
       (hzMais === 'lem' ? '<div class="hr4 um" style="margin-top:14px"><label>O que devo lembrar?<input type="text" id="lm-t" maxlength="120" autocomplete="off"></label></div><div class="rg-fim" style="margin-top:10px"><button type="button" class="btn pri" data-act="hz-lem">Guardar lembrete</button></div>' : '') + '</div></div>';
   }
@@ -5986,38 +6301,48 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   const DIV = k => { const d = !k || k === '0' ? S.divida : (Array.isArray(S.dividas) ? S.dividas : []).find(x => x.id === k); return d && typeof d === 'object' ? d : null; };
   const divKeys = () => (DIV('0') ? ['0'] : []).concat((Array.isArray(S.dividas) ? S.dividas : []).map(x => x.id));
   function divCalc(k) {
-    const d = DIV(k); if (!d) return null; const pago = (d.pagos || []).reduce((a, x) => a + num(x.valor), 0), total = num(d.total), falta = Math.max(0, Math.round((total - pago) * 100) / 100), m = num(d.mensal), n = m > 0 ? Math.ceil(falta / m - 1e-9) : 0, hi = hojeIso(), este = (d.pagos || []).some(x => x.data.slice(0, 7) === hi.slice(0, 7));
-    const ini = este ? E.addM(hi.slice(0, 7) + '-01', 1) : hi.slice(0, 7) + '-01'; return { k: k || '0', d, nome: d.nome || 'Dívida', pago, total, falta, m, n, este, fim: n ? E.addM(ini, n - 1) : '', pc: total > 0 ? Math.min(1, pago / total) : 0 };
+    const d = DIV(k); if (!d) return null; const pago = (d.pagos || []).reduce((a, x) => a + num(x.valor) - num(x.juros), 0), total = num(d.total), falta = Math.max(0, Math.round((total - pago) * 100) / 100), m = num(d.mensal), n = m > 0 ? Math.ceil(falta / m - 1e-9) : 0, hi = hojeIso(), este = (d.pagos || []).some(x => x.data.slice(0, 7) === hi.slice(0, 7));
+    const ini = este ? E.addM(hi.slice(0, 7) + '-01', 1) : hi.slice(0, 7) + '-01', taxa = num(d.taxa);
+    let nn = n, juros = 0, nunca = false, mais = null;
+    if (taxa > 0 && m > 0 && falta > 0) { const a = amortiza(falta, m, taxa / 1200); if (!a) { nn = 0; nunca = true; } else { nn = a.n; juros = a.juros; const b = amortiza(falta, m + 50, taxa / 1200); if (b && b.n < a.n) mais = { dn: a.n - b.n, poupa: a.juros - b.juros }; } }
+    return { k: k || '0', d, nome: d.nome || 'Dívida', pago, total, falta, m, n: nn, este, taxa, juros, nunca, mais, fim: nn ? E.addM(ini, nn - 1) : '', pc: total > 0 ? Math.min(1, pago / total) : 0 };
   }
+  // quantos meses e quantos juros, pagando m por mês sobre o capital em dívida com taxa mensal r
+  function amortiza(bal, m, r) {
+    if (m <= bal * r + 1e-9) return null; let n = 0, tot = 0;
+    while (bal > 0.005 && n < 1200) { const j = bal * r, pg = Math.min(m, bal + j); tot += j; bal = bal + j - pg; n++; }
+    return n >= 1200 ? null : { n, juros: tot };
+  }
+  const jurosDivTxt = c => !(c.taxa > 0) || c.falta <= 0 ? '' : !(c.m > 0) ? ' Juros: ' + c.taxa + '% ao ano.' : c.nunca ? ' <b>Com este valor por mês nem os juros ficam pagos.</b>' : ' Juros até ao fim: cerca de <span class="vv">' + eur(c.juros, 0) + '</span>.' + (c.mais ? ' Com mais 50 € por mês acabava ' + c.mais.dn + (c.mais.dn === 1 ? ' mês' : ' meses') + ' antes e poupava <span class="vv">' + eur(c.mais.poupa, 0) + '</span>.' : '');
   const divTodas = () => divKeys().map(divCalc);
   let divEd = '', divOutro = '', divNova = false;
   function dvCartao(c, compacto) {
     const k = c.k, edit = divEd === k && !compacto, outro = divOutro === k;
-    const fimT = c.falta <= 0 ? 'Está tudo pago. 🎉' : c.m > 0 ? 'Com ' + VV(c.m, 0) + ' por mês acaba em <b>' + mesLongo(c.fim) + '</b>, ' + (c.n === 1 ? 'falta 1 pagamento.' : 'faltam ' + c.n + ' pagamentos.') : 'Escolha quanto dá por mês para saber quando acaba.';
+    const fimT = c.falta <= 0 ? 'Está tudo pago. 🎉' : c.m > 0 && !c.nunca ? 'Com ' + VV(c.m, 0) + ' por mês acaba em <b>' + mesLongo(c.fim) + '</b>, ' + (c.n === 1 ? 'falta 1 pagamento.' : 'faltam ' + c.n + ' pagamentos.') : (c.nunca ? '' : 'Escolha quanto dá por mês para saber quando acaba.');
     const bt = c.falta <= 0 && compacto ? '' : '<div class="as-a" style="margin-top:12px">' + (c.falta <= 0 ? '' : (c.m > 0 && !c.este ? BT('<span>Paguei <span class="vv">' + eur(Math.min(c.m, c.falta), 0) + '</span> este mês</span>', 'dv-pg:' + k, 1) : '') + BT(outro ? 'Cancelar' : c.m > 0 && !c.este ? 'Outro valor' : 'Registar pagamento', 'dv-outro:' + k, !(c.m > 0 && !c.este) && !outro)) + (compacto ? '' : BT(edit ? 'Fechar' : 'Mudar valores', 'dv-ed:' + k)) + '</div>' + (outro ? '<div class="as-a" style="margin-top:8px"><input type="number" inputmode="decimal" id="dv-v-' + k + '" aria-label="Valor pago" placeholder="Valor"><button type="button" class="btn pri" data-act="dv-ok:' + k + '">Registar</button></div>' : '');
-    const top = '<div class="ct"><h2>' + esc(c.nome) + '</h2>' + (compacto ? '<button type="button" class="vt" data-act="ir:poupanca">Ver</button>' : '') + '</div><p class="dv-v"><b class="vv">' + eur(c.falta, 0) + '</b> por pagar de <span class="vv">' + eur(c.total, 0) + '</span></p><span class="bar" role="progressbar" aria-label="Pago" aria-valuenow="' + Math.round(c.pc * 100) + '" aria-valuemin="0" aria-valuemax="100"><i style="width:' + (c.pc * 100).toFixed(1) + '%"></i></span><p class="note" style="margin-top:8px">' + fimT + (c.este && c.falta > 0 ? ' Este mês já está pago.' : '') + '</p>';
-    const ed = edit ? '<div class="hr4" style="margin-top:12px"><label>Total<input type="number" inputmode="decimal" id="dv-t-' + k + '" value="' + esc(c.total) + '"></label><label>Por mês<input type="number" inputmode="decimal" id="dv-m-' + k + '" value="' + esc(c.m || '') + '"></label><label>Dia para lembrar (opcional)<input type="number" inputmode="numeric" min="1" max="31" id="dv-dia-' + k + '" value="' + esc(c.d.dia || '') + '"></label><label>Nome<input type="text" maxlength="40" id="dv-n-' + k + '" value="' + esc(c.d.nome || '') + '"></label></div><p class="rg-e" id="dv-msg-' + k + '" role="alert"></p><div class="as-a" style="margin-top:8px"><button type="button" class="btn pri" data-act="dv-guarda:' + k + '">Guardar</button><button type="button" class="btn" data-act="dv-apaga:' + k + '">Apagar tudo</button></div>' : '';
+    const top = '<div class="ct"><h2>' + esc(c.nome) + '</h2>' + (compacto ? '<button type="button" class="vt" data-act="ir:poupanca">Ver</button>' : '') + '</div><p class="dv-v"><b class="vv">' + eur(c.falta, 0) + '</b> por pagar de <span class="vv">' + eur(c.total, 0) + '</span></p><span class="bar" role="progressbar" aria-label="Pago" aria-valuenow="' + Math.round(c.pc * 100) + '" aria-valuemin="0" aria-valuemax="100"><i style="width:' + (c.pc * 100).toFixed(1) + '%"></i></span><p class="note" style="margin-top:8px">' + fimT + (c.este && c.falta > 0 ? ' Este mês já está pago.' : '') + jurosDivTxt(c) + '</p>';
+    const ed = edit ? '<div class="hr4" style="margin-top:12px"><label>Total<input type="number" inputmode="decimal" id="dv-t-' + k + '" value="' + esc(c.total) + '"></label><label>Por mês<input type="number" inputmode="decimal" id="dv-m-' + k + '" value="' + esc(c.m || '') + '"></label><label>Dia para lembrar (opcional)<input type="number" inputmode="numeric" min="1" max="31" id="dv-dia-' + k + '" value="' + esc(c.d.dia || '') + '"></label><label>Nome<input type="text" maxlength="40" id="dv-n-' + k + '" value="' + esc(c.d.nome || '') + '"></label><label>Juros por ano, % (se houver)<input type="number" inputmode="decimal" step="0.01" id="dv-j-' + k + '" value="' + esc(c.d.taxa || '') + '"></label></div><p class="rg-e" id="dv-msg-' + k + '" role="alert"></p><div class="as-a" style="margin-top:8px"><button type="button" class="btn pri" data-act="dv-guarda:' + k + '">Guardar</button><button type="button" class="btn" data-act="dv-apaga:' + k + '">Apagar tudo</button></div>' : '';
     const lst = compacto || !(c.d.pagos || []).length ? '' : '<h3 style="margin:16px 0 4px">Pagamentos</h3><ul class="pxl">' + c.d.pagos.slice().sort((a, b) => b.data.localeCompare(a.data)).map(x => '<li><span class="dt2">' + (+x.data.slice(8)) + '<small>' + MES[+x.data.slice(5, 7) - 1] + '</small></span><span><b class="vv">' + eur(x.valor) + '</b><small>' + x.data.slice(0, 4) + '</small></span><button type="button" class="x" data-act="dv-x:' + k + ':' + esc(x.id) + '" aria-label="Apagar o pagamento de ' + dm(x.data) + '">×</button></li>').join('') + '</ul>';
     return '<section class="card sec dv">' + top + bt + ed + lst + '</section>';
   }
   function dvHtml(compacto) {
     const l = divTodas(), cartoes = l.map(c => dvCartao(c, compacto)).join('');
     if (compacto) return cartoes;
-    if (!l.length) return '<section class="card sec dv"><h2>Pagar uma dívida aos poucos</h2><p class="note">Diga quanto é ao todo e quanto quer dar por mês. A app mostra quando acaba e marca cada pagamento como gasto em Família.</p><div class="hr4" style="margin-top:12px"><label>Total<input type="number" inputmode="decimal" id="dv-t-novo" value="2500"></label><label>Por mês (pode ficar em branco)<input type="number" inputmode="decimal" id="dv-m-novo"></label></div><p class="rg-e" id="dv-msg-novo" role="alert"></p><button type="button" class="btn pri acao1" data-act="dv-cria:0">Começar</button></section>';
-    const nova = divNova ? '<section class="card sec dv"><h2>Outra dívida</h2><div class="hr4" style="margin-top:12px"><label>Nome<input type="text" maxlength="40" id="dv-n-novo" placeholder="A quem ou de quê"></label><label>Total<input type="number" inputmode="decimal" id="dv-t-novo"></label><label>Por mês (pode ficar em branco)<input type="number" inputmode="decimal" id="dv-m-novo"></label></div><p class="rg-e" id="dv-msg-novo" role="alert"></p><div class="as-a" style="margin-top:8px"><button type="button" class="btn pri" data-act="dv-cria:n">Guardar</button><button type="button" class="btn" data-act="dv-nova">Cancelar</button></div></section>' : '<div style="margin-top:12px">' + BT('+ Outra dívida', 'dv-nova') + '</div>';
+    if (!l.length) return '<section class="card sec dv"><h2>Pagar uma dívida aos poucos</h2><p class="note">Diga quanto é ao todo e quanto quer dar por mês. A app mostra quando acaba e marca cada pagamento como gasto em Família.</p><div class="hr4" style="margin-top:12px"><label>Total<input type="number" inputmode="decimal" id="dv-t-novo" value="2500"></label><label>Por mês (pode ficar em branco)<input type="number" inputmode="decimal" id="dv-m-novo"></label><label>Juros por ano, % (se houver)<input type="number" inputmode="decimal" step="0.01" id="dv-j-novo"></label></div><p class="rg-e" id="dv-msg-novo" role="alert"></p><button type="button" class="btn pri acao1" data-act="dv-cria:0">Começar</button></section>';
+    const nova = divNova ? '<section class="card sec dv"><h2>Outra dívida</h2><div class="hr4" style="margin-top:12px"><label>Nome<input type="text" maxlength="40" id="dv-n-novo" placeholder="A quem ou de quê"></label><label>Total<input type="number" inputmode="decimal" id="dv-t-novo"></label><label>Por mês (pode ficar em branco)<input type="number" inputmode="decimal" id="dv-m-novo"></label><label>Juros por ano, % (se houver)<input type="number" inputmode="decimal" step="0.01" id="dv-j-novo"></label></div><p class="rg-e" id="dv-msg-novo" role="alert"></p><div class="as-a" style="margin-top:8px"><button type="button" class="btn pri" data-act="dv-cria:n">Guardar</button><button type="button" class="btn" data-act="dv-nova">Cancelar</button></div></section>' : '<div style="margin-top:12px">' + BT('+ Outra dívida', 'dv-nova') + '</div>';
     return cartoes + nova;
   }
-  function divAdd(v, k) { const c = divCalc(k); if (!c || !(v > 0)) return; const hi = hojeIso(), id = novoId(), x = Math.round(v * 100) / 100, cat = c.k === '0' ? 'Família' : 'Outros'; c.d.pagos = (c.d.pagos || []).concat({ id, data: hi, valor: x }); S.gastos.push({ data: hi, desc: c.nome, cat: catNomes().indexOf(cat) >= 0 ? cat : '', valor: x, conta: 'Principal', notas: '', divida: id }); }
+  function divAdd(v, k) { const c = divCalc(k); if (!c || !(v > 0)) return; const hi = hojeIso(), id = novoId(), x = Math.round(v * 100) / 100, cat = c.k === '0' ? 'Família' : 'Outros'; c.d.pagos = (c.d.pagos || []).concat({ id, data: hi, valor: x, juros: c.taxa > 0 ? Math.min(x, Math.round(c.falta * c.taxa / 1200 * 100) / 100) : 0 }); S.gastos.push({ data: hi, desc: c.nome, cat: catNomes().indexOf(cat) >= 0 ? cat : '', valor: x, conta: 'Principal', notas: '', divida: id }); }
   function divPaga(v, k) {
     const c = divCalc(k); if (!c || !(v > 0)) return; const antes = JSON.stringify(S); divAdd(v, k); divOutro = ''; queueSave(); renderKeep();
     aviso((c.falta - v <= 0 ? 'Pago! A dívida «' + c.nome + '» acabou.' : 'Registado. Faltam ' + eur(Math.max(0, c.falta - v), 0) + '.'), voltaAtras(antes));
   }
   function divGuarda(k) {   // k: a chave da dívida a mudar, ou 'n' (outra, nova); sem a primeira, '0' cria-a
-    const novo = k === 'n' || !DIV(k), suf = novo ? 'novo' : k, g = id => (document.getElementById(id + '-' + suf) || {}).value, t = numPt(String(g('dv-t') || '')), m = String(g('dv-m') || '').trim() ? numPt(String(g('dv-m'))) : 0, dia = parseInt(g('dv-dia') || '', 10), nome = limpaTexto(g('dv-n') || '', 40).trim(), msg = document.getElementById('dv-msg-' + suf);
+    const novo = k === 'n' || !DIV(k), suf = novo ? 'novo' : k, g = id => (document.getElementById(id + '-' + suf) || {}).value, t = numPt(String(g('dv-t') || '')), m = String(g('dv-m') || '').trim() ? numPt(String(g('dv-m'))) : 0, dia = parseInt(g('dv-dia') || '', 10), jr = String(g('dv-j') || '').trim() ? numPt(String(g('dv-j'))) : 0, nome = limpaTexto(g('dv-n') || '', 40).trim(), msg = document.getElementById('dv-msg-' + suf);
     if (!(t > 0) || t > 1e6 || !(m >= 0) || m > 1e6) { if (msg) msg.textContent = 'Veja os valores: o total tem de ser maior que zero.'; return; }
     if (k === 'n' && !nome) { if (msg) msg.textContent = 'Dê um nome à dívida.'; return; }
     if (k === 'n' && (S.dividas || []).length >= 20) { if (msg) msg.textContent = 'No máximo 20 dívidas além da primeira.'; return; }
-    const antes = JSON.stringify(S), d = novo ? { nome: k === 'n' ? nome : 'Dívida', pagos: [] } : DIV(k); d.total = t; d.mensal = m || '';
+    const antes = JSON.stringify(S), d = novo ? { nome: k === 'n' ? nome : 'Dívida', pagos: [] } : DIV(k); d.total = t; d.mensal = m || ''; d.taxa = jr > 0 && jr < 100 ? jr : '';
     if (!novo) { d.dia = dia >= 1 && dia <= 31 ? dia : ''; d.nome = nome || (k === '0' ? 'Dívida' : 'Dívida'); }
     if (k === 'n') { d.id = novoId(); S.dividas = (Array.isArray(S.dividas) ? S.dividas : []).concat(d); } else if (k === '0') S.divida = d;
     divEd = ''; divNova = false; queueSave(); renderKeep(); aviso(novo ? 'Combinado. Está no Início e em Poupança.' : 'Guardado.', voltaAtras(antes));
@@ -6374,7 +6699,17 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
   function ordem(q) {   // devolve { p: confirmação, faz, ok } ou { ja: função, ok } ou { h: resposta }, ou null se não for um pedido
     const f = ' ' + dobra(q).replace(/[?!.]+$/, '') + ' ', tem = re => re.test(f), hi = hojeIso(), nv = /(\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d+(?:[.,]\d{1,2})?)\s*(?:€|euros?)?\s*$/.exec(q.replace(/[?!.]+$/, '').trim()); let m;
-    if ((tem(/ (o que sabe|o que sabes|que sabe fazer|sabes fazer|o que faz|o que fazes|ajuda) /) || tem(/^ ajuda-me $/)) && f.length < 45) return { h: P_('Pergunte-me, por exemplo:') + '<ul class="lu-l"><li>Quanto gastei esta semana?</li><li>Chego ao fim do mês?</li><li>O que falta pagar?</li><li>Que horas saio amanhã?</li><li>Quando recebo o subsídio de Natal?</li><li>Como vão os objetivos?</li><li>Como importo o extrato?</li></ul>' + P_('Também faço por si:') + '<ul class="lu-l"><li>8,50 almoço</li><li>Paguei a renda</li><li>Lembra-me de ligar ao banco sexta</li><li>Marca prova dia 21 às 18h</li><li>Marca férias de 7 a 11 de junho</li><li>À sexta saio às 18h</li><li>Aulas à terça das 19h00 às 22h00</li><li>Orçamento de janeiro para 200</li><li>O saldo é 45,20</li><li>Deixa de contar o ginásio</li><li>Abre o orçamento</li><li>Muda a cor para rosa</li><li>Letra maior</li><li>O que mudou?</li><li>Chama-te Nina</li></ul>' };
+    if (tem(/ (funcionalidades?|funcoes|o que (existe|ha|tem) (na|nesta) app|o que (posso|da para) fazer (na|nesta) app|o que (a )?app faz|o que (a )?app tem) /) && f.length < 60) {
+      const z = (t, d, l) => P_('<b>' + t + '</b>: ' + d) + cvBts(...l.map(x => BT(x[0], 'ir:' + x[1], 1)));
+      return { h: P_('A app tem cinco zonas. Toque para abrir:') +
+        z('Início', 'saldo, dias até ao salário, avisos do dia, pesquisa em tudo e a Lumi.', [['Início', 'inicio']]) +
+        z('Dia a dia', 'gastos e rendimentos, orçamento e reserva de emergência, recorrentes e o que subiu, combustível e deslocações, conferir o recibo e o simulador de aumento.', [['Despesas', 'despesas'], ['Rendimentos', 'rendimentos'], ['Orçamento', 'orcamento'], ['Recorrentes', 'recorrentes'], ['Combustível', 'combustivel']]) +
+        z('Trabalho', 'horário, férias com «e se…?», horas, calendário, estudos e notas do dia.', [['Semana', 'semana'], ['Horário', 'horario'], ['Férias', 'ferias'], ['Horas', 'horas'], ['Estudos', 'notas']]) +
+        z('Planeamento', 'metas, dívidas com juros, previsão, plano mensal, propostas e apoios.', [['Poupança', 'poupanca'], ['Previsão', 'sintese'], ['Plano', 'plano'], ['Propostas', 'propostas'], ['Apoios', 'apoios']]) +
+        z('Menu', 'IRS, dividir despesas, verificar os dados, versões da cópia, importar extratos e definições.', [['Listas', 'papeis'], ['Importar', 'importar'], ['Definições', 'definicoes']]) +
+        P_('Pergunte-me «onde vejo os juros?» ou «onde está o recibo?» e levo-o lá.') };
+    }
+    if ((tem(/ (o que sabe|o que sabes|que sabe fazer|sabes fazer|o que faz|o que fazes|ajuda) /) || tem(/^ ajuda-me $/)) && f.length < 45) return { h: P_('Pergunte-me, por exemplo:') + '<ul class="lu-l"><li>Quanto gastei esta semana?</li><li>Chego ao fim do mês?</li><li>O que falta pagar?</li><li>Que horas saio amanhã?</li><li>Quando recebo o subsídio de Natal?</li><li>Como vão os objetivos?</li><li>Como importo o extrato?</li><li>Que funcionalidades existem?</li><li>Onde vejo os juros?</li></ul>' + P_('Também faço por si:') + '<ul class="lu-l"><li>8,50 almoço</li><li>Paguei a renda</li><li>Lembra-me de ligar ao banco sexta</li><li>Marca prova dia 21 às 18h</li><li>Marca férias de 7 a 11 de junho</li><li>À sexta saio às 18h</li><li>Aulas à terça das 19h00 às 22h00</li><li>Orçamento de janeiro para 200</li><li>O saldo é 45,20</li><li>Deixa de contar o ginásio</li><li>Abre o orçamento</li><li>Muda a cor para rosa</li><li>Letra maior</li><li>O que mudou?</li><li>Chama-te Nina</li></ul>' };
     if (tem(/ como (e que )?(chego|aguento|faco para chegar|evito)|ate ao salario \?*$|ajuda(-| )me a chegar /)) return { h: planoAperto() };
     if ((m = /\b(?:chama-te|passas a chamar-te|o teu nome (?:e|passa a ser))\s+(\S.{0,19})$/.exec(dobra(q).trim()))) { const n = limpaTexto(q.trim().slice(-m[1].length), 20).replace(/[.!?]+$/, '').trim(); if (n) return { ja: () => { ass().nome = n[0].toUpperCase() + n.slice(1); }, ok: 'Combinado. A partir de agora chamo-me ' + n[0].toUpperCase() + n.slice(1) + '.' }; }
     if (tem(/ (lembra-me|lembrar-me|lembre-me|lembrete|nao me deixes esquecer) /)) { const r = lerQuando(q), t = semPonta(r.resto.replace(/lembr\S*-me|lembrete|n[aã]o me deixes? esquecer/i, '')); if (!t) return { h: P_('Diga-me o quê e quando, por exemplo "lembra-me de ligar ao banco sexta".') }; const d = r.de || addDiasIso(hi, 1), tx = limpaTexto(t[0].toUpperCase() + t.slice(1) + (r.hora ? ', às ' + r.hora : ''), 120); return { p: 'Crio o lembrete <b>' + esc(tx) + '</b> para ' + (d === hi ? 'hoje' : d === addDiasIso(hi, 1) ? 'amanhã' : DIAS_N[diaIdx(d)] + ', ' + dm(d)) + '?', faz: () => { S.lembretes = (S.lembretes || []).concat({ id: novoId(), data: d, txt: tx, feito: 0 }); }, ok: 'Fica combinado. Nesse dia digo-lhe aqui no Início; não envio notificações para o telemóvel.' }; }
@@ -6585,7 +6920,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       lst('docs').filter(x => x.validade === d).forEach(x => it.push(['', '🪪 Acaba a validade: ' + esc(x.nome)]));
       pags.filter(x => x.data === d).forEach(x => it.push(['', '💶 ' + esc((S.fixas[x.idx] || {}).desc || 'Pagamento') + ' ' + VV(x.valor)]));
       return '<section class="card sec"' + (d === hi ? ' aria-current="date"' : '') + '><h3>' + diaTxt(d) + (d === hi ? ' · hoje' : '') + '</h3><ul class="lista">' + (it.length ? it.map(x => '<li>' + (x[0] ? '<i class="hz-' + x[0] + '"></i> ' : '') + x[1] + '</li>').join('') : '<li><small>Livre</small></li>') + '</ul></section>'; }).join('');
-    return '<section><h2>A minha semana</h2><p class="lead">' + dm(seg) + ' a ' + dm(fim) + '</p><div class="row"><button type="button" class="btn" data-act="ex-sem:-1">‹ Anterior</button><button type="button" class="btn" data-act="ex-sem:0">Esta semana</button><button type="button" class="btn" data-act="ex-sem:1">Seguinte ›</button></div></section>' + dias;
+    return '<section><h2>A minha semana</h2><p class="lead">' + dm(seg) + ' a ' + dm(fim) + '</p>' + resumoTrabalho() + '<div class="row"><button type="button" class="btn" data-act="ex-sem:-1">‹ Anterior</button><button type="button" class="btn" data-act="ex-sem:0">Esta semana</button><button type="button" class="btn" data-act="ex-sem:1">Seguinte ›</button></div></section>' + dias;
   }
   /* 7. documentos com validade */
   const docsPerto = () => lst('docs').filter(d => d.validade && diasAte(d.validade) <= (num(d.dias) > 0 ? num(d.dias) : 30));
@@ -6606,21 +6941,21 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     return cartao2('Lista de desejos', 'O mês em que cada um passa a caber no que sobra do plano, por ordem, sem mexer na poupança. É uma estimativa.', '<div class="abs">' + (linhas || vazio('A lista está vazia.')) + '</div>' + botaoAdd('desejos', 'Juntar desejo'));
   }
   /* 9. despesas para o IRS */
-  const IRS_GRUPOS = [['Saúde', /sa[uú]de|farm[aá]cia/i], ['Educação', /estudo|educa|escola/i], ['Habitação', /casa|renda|habita/i]];
+  const IRS_GRUPOS = [['Saúde', /sa[uú]de|farm[aá]cia/i, 0.15, 1000], ['Educação', /estudo|educa|escola/i, 0.30, 800], ['Habitação', /casa|renda|habita/i, 0.15, 900]];   // percentagem e limite gerais: confirmar no Portal das Finanças
   let irsAno = 0;
   function irsDespHtml() {
     const atual = +hojeIso().slice(0, 4), ano = irsAno || atual;
-    const linhas = IRS_GRUPOS.map(([n, re]) => { const g = lst('gastos').filter(x => String(x.data || '').slice(0, 4) === String(ano) && re.test(x.cat || '') && num(x.valor) > 0); return '<tr><td class="l">' + n + '</td><td>' + g.length + '</td><td>' + eur(g.reduce((a, x) => a + num(x.valor), 0)) + '</td></tr>'; }).join('');
-    return cartao2('Despesas para o IRS', 'Soma dos gastos registados nas categorias de saúde, estudos e casa. Para o IRS vale o que está no e-fatura: use isto para comparar.', '<div class="row"><button type="button" class="btn" data-act="ex-irs:' + (ano - 1) + '">‹ ' + (ano - 1) + '</button><b>' + ano + '</b>' + (ano < atual ? '<button type="button" class="btn" data-act="ex-irs:' + (ano + 1) + '">' + (ano + 1) + ' ›</button>' : '') + '</div><table class="mini" style="margin-top:8px"><thead><tr><th class="l">Grupo</th><th>Gastos</th><th>Total</th></tr></thead><tbody>' + linhas + '</tbody></table>');
+    let ded = 0; const linhas = IRS_GRUPOS.map(([n, re, pc, lim]) => { const g = lst('gastos').filter(x => String(x.data || '').slice(0, 4) === String(ano) && re.test(x.cat || '') && num(x.valor) > 0), t = g.reduce((a, x) => a + num(x.valor), 0), d = Math.min(lim, t * pc); ded += d; return '<tr><td class="l">' + n + '</td><td>' + g.length + '</td><td>' + eur(t) + '</td><td>' + eur(d) + '</td></tr>'; }).join(''), teto = num(S.press.irsTeto), ger = Math.min(250, Math.max(0, num(S.press.irsGerais)) * 0.35), ms = R.months.filter(m => m.key.slice(0, 4) === String(ano)), ret = ms.reduce((a, m) => a + num(m.bruto) * num(m.irs), 0);
+    return cartao2('Despesas para o IRS', 'Soma dos gastos registados nas categorias de saúde, estudos e casa. Para o IRS vale o que está no e-fatura: use isto para comparar.', '<div class="row"><button type="button" class="btn" data-act="ex-irs:' + (ano - 1) + '">‹ ' + (ano - 1) + '</button><b>' + ano + '</b>' + (ano < atual ? '<button type="button" class="btn" data-act="ex-irs:' + (ano + 1) + '">' + (ano + 1) + ' ›</button>' : '') + '</div><div class="tablewrap"><table class="mini fe-prev" style="margin-top:8px"><thead><tr><th class="l">Grupo</th><th>Nº</th><th>Total</th><th>Deduz</th></tr></thead><tbody>' + linhas + (ger > 0 ? '<tr><td class="l">Gerais familiares</td><td></td><td>' + eur(num(S.press.irsGerais)) + '</td><td>' + eur(ger) + '</td></tr>' : '') + '<tr><td class="l"><b>Dedução estimada</b></td><td></td><td></td><td><b>' + eur(teto > 0 ? Math.min(ded, teto) + ger : ded + ger) + '</b></td></tr></tbody></table></div>' + (ms.length ? '<p style="margin-top:8px">Retido na fonte em ' + ano + ' (aprox.): <b>' + VV(ret) + '</b></p>' : '') + '<p class="note">Dedução à coleta com os limites gerais (saúde 15% até 1 000 €, educação 30% até 800 €, casa 15% até 900 €). Gerais familiares: 35% até 250 €, a partir do valor que indicas em Pressupostos. O teto global só conta se o indicares em Pressupostos. É uma estimativa: o que conta é o e-fatura.</p>');
   }
   /* 10. dividir despesas */
   function dividirHtml() {
     const l = lst('acertos').filter(x => x.sentido !== 'devo'), t = l.reduce((a, x) => a + num(x.valor), 0);
     return cartao2('Dividir despesas', 'Escreva o total e com quem. A app guarda o que cada pessoa lhe deve; o gasto em si regista-se à parte.',
-      '<div class="hr4">' + campo('O que foi', 'dd-o', 'text', 'maxlength="60" placeholder="Jantar"') + campo('Total (€)', 'dd-v', 'number', 'inputmode="decimal" step="0.01" min="0"') + campo('Com quem (separe por vírgulas)', 'dd-q', 'text', 'maxlength="200" placeholder="Ana, Rui"') + '<label class="row"><input type="checkbox" id="dd-eu" checked> Eu também pago parte</label><button type="button" class="btn primary" data-act="ex-dividir">Dividir</button></div>' +
+      '<div class="hr4">' + campo('O que foi', 'dd-o', 'text', 'maxlength="60" placeholder="Jantar"') + campo('Total (€)', 'dd-v', 'number', 'inputmode="decimal" step="0.01" min="0"') + campo('Com quem (separe por vírgulas)', 'dd-q', 'text', 'maxlength="200" placeholder="Ana, Rui"') + '<label class="row"><input type="checkbox" id="dd-eu" checked> Eu também pago parte</label><button type="button" class="btn primary" data-act="ex-dividir">Dividir</button></div>' + (l.length || lst('acertos').length ? '<button type="button" class="btn" data-act="ex-resumo" style="margin-top:8px">Enviar o resumo</button>' : '') +
       (l.length ? '<p style="margin-top:10px">Devem-lhe <b>' + VV(t) + '</b></p><table class="mini"><tbody>' + l.map(x => '<tr><td class="l">' + esc(x.quem || 'Alguém') + '<br><small>' + esc(x.desc || '') + '</small></td><td>' + VV(num(x.valor)) + '</td><td><button type="button" class="btn" data-act="ex-recebi:' + x.id + '">Já acertámos</button></td></tr>').join('') + '</tbody></table>' : ''));
   }
-  function tabPapeis() { return '<section><h2>Listas e documentos</h2></section>' + docsHtml() + desejosHtml() + dividirHtml() + irsDespHtml(); }
+  function tabPapeis() { return '<section><h2>Listas e documentos</h2></section>' + docsHtml() + desejosHtml() + dividirHtml() + irsDespHtml() + verificaHtml() + versoesHtml(); }
   /* 12. esconder páginas */
   const SEMPRE = ['inicio', 'definicoes'];
   const visivel = id => SEMPRE.indexOf(id) >= 0 || ((S.ui || {}).escondidas || []).indexOf(id) < 0;
@@ -6646,6 +6981,13 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     else if (act === 'ex-sem') { semDesvio = +a1 ? semDesvio + +a1 : 0; renderKeep(); }
     else if (act === 'ex-irs') { irsAno = +a1; renderKeep(); }
     else if (act === 'ex-cod') codigoAcao(a1);
+    else if (act === 'ex-recibo') guardaRecibo(a1);
+    else if (act === 'ex-sobra') repartirSobra(a1);
+    else if (act === 'ex-reserva') criaReserva(a1);
+    else if (act === 'ex-verifica') { verOn = !verOn; renderKeep(); }
+    else if (act === 'ex-versao') reporVersao(a1);
+    else if (act === 'ex-resumo') resumoAcertos();
+    else if (act === 'ex-atualizar') location.reload();
     else if (act === 'ex-ditar') dita();
     else if (act === 'ex-recebi') { S.acertos = lst('acertos').filter(x => x.id !== a1); queueSave(); renderKeep(); aviso('Acerto feito.', voltaAtras(antes)); }
     else if (act === 'ex-dividir') {
@@ -6757,7 +7099,7 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   }
   tranca();
 
-  const RENDER = { semana: tabSemana, papeis: tabPapeis, notas: () => tabNotas() + regrasHtml() + metaHtml() + testesHtml() + progressoHtml() + propinasHtml(), inicio: tabInicio, apoios: tabApoios, plano: tabPlano, sintese: tabSintese, rendimentos: tabRendimentos, despesas: () => tabDespesas() + garantiasHtml(), importar: tabImportar, orcamento: tabOrcamento, recorrentes: tabRecorrentes, horario: tabHorario, ferias: tabFerias, horas: () => tabHoras() + dispensasHtml(), calendario: tabCalendario, combustivel: tabCombustivel, poupanca: () => depois1(tabPoupanca(), dvHtml()), propostas: tabPropostas, definicoes: () => paginasHtml() + codigoHtml() + depois1(tabDefinicoes(), letraHtml() + '<section class="card sec"><h2>O que mudou</h2><p class="note">As alterações feitas desde que abriu a app, cada uma com o seu desfazer.</p><button type="button" class="btn ver-t" data-act="hist">Ver o que mudou</button></section>'), categorias: tabCategorias, trabcfg: tabTrabCfg };
+  const RENDER = { semana: tabSemana, papeis: tabPapeis, notas: () => tabNotas() + regrasHtml() + metaHtml() + testesHtml() + progressoHtml() + propinasHtml(), inicio: tabInicio, apoios: tabApoios, plano: tabPlano, sintese: () => tabSintese() + anoHtml(), rendimentos: () => depois1(tabRendimentos(), anoReceberHtml() + simuladorHtml()), despesas: () => tabDespesas() + garantiasHtml(), importar: tabImportar, orcamento: () => depois1(tabOrcamento(), emergenciaHtml()), recorrentes: () => depois1(tabRecorrentes(), subiramHtml() + fixasAnoHtml()), horario: tabHorario, ferias: tabFerias, horas: () => tabHoras() + dispensasHtml(), calendario: tabCalendario, combustivel: () => depois1(tabCombustivel(), deslocHtml()), poupanca: () => depois1(tabPoupanca(), dvHtml()), propostas: tabPropostas, definicoes: () => paginasHtml() + codigoHtml() + depois1(tabDefinicoes(), letraHtml() + '<section class="card sec"><h2>O que mudou</h2><p class="note">As alterações feitas desde que abriu a app, cada uma com o seu desfazer.</p><button type="button" class="btn ver-t" data-act="hist">Ver o que mudou</button></section>'), categorias: tabCategorias, trabcfg: tabTrabCfg };
   /* Folhas e menus: ao abrir, o foco vai para a folha; Tab não sai dela; ao fechar, o foco volta ao botão que a abriu */
   let focoOrigem = null;
   const dialogoTopo = () => { const l = Array.from(document.querySelectorAll('[role="dialog"][aria-modal="true"]')); return l.length ? l[l.length - 1] : null; };
@@ -6879,11 +7221,11 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       out.combustivel.carros.forEach(c => { c.id = String(c.id || '').replace(/[^A-Za-z0-9_-]/g, ''); if (!c.id || vistos.has(c.id)) c.id = novoId(); vistos.add(c.id); c.nome = limpaTexto(c.nome, 40); if (E.ENERGIAS.indexOf(c.energia) < 0) c.energia = ''; });
     }
     [['irsLinhas', 400], ['subsLimites', 60], ['contasExtra', 20], ['investimentos', 30]].forEach(([k, max]) => { out[k] = (Array.isArray(out[k]) ? out[k] : []).filter(r => r && typeof r === 'object' && !Array.isArray(r)).slice(0, max); out[k].forEach(r => Object.keys(r).forEach(c => { if (r[c] !== null && typeof r[c] === 'object') r[c] = ''; })); });
-    if (out.horario) { const z = seguro(out.horario), hr = x => horaOk(x) ? x : '', sete = (l, f) => Array.from({ length: 7 }, (_, i) => Array.isArray(l) && l[i] && typeof l[i] === 'object' ? f(l[i]) : null); out.horario = { ok: z.ok ? 1 : 0, trab: sete(z.trab, x => hr(x.i1) && hr(x.f1) ? { i1: x.i1, f1: x.f1, i2: hr(x.i2), f2: hr(x.f2) } : null), aulas: sete(z.aulas, x => hr(x.i) && hr(x.f) ? { i: x.i, f: x.f } : null), ate: dataOk(String(z.ate || '')) ? z.ate : '', sai: hr(z.sai) || '18:00', kmAulas: num(z.kmAulas) > 0 && num(z.kmAulas) < 1000 ? num(z.kmAulas) : '', pausas: (Array.isArray(z.pausas) ? z.pausas : []).slice(0, 60).map(seguro).filter(p => dataOk(String(p.de || '')) && dataOk(String(p.ate || '')) && p.ate >= p.de).map(p => ({ de: p.de, ate: p.ate, nome: limpaTexto(p.nome, 40) })) }; }
+    if (out.horario) { const z = seguro(out.horario), hr = x => horaOk(x) ? x : '', sete = (l, f) => Array.from({ length: 7 }, (_, i) => Array.isArray(l) && l[i] && typeof l[i] === 'object' ? f(l[i]) : null); out.horario = { ok: z.ok ? 1 : 0, trab: sete(z.trab, x => hr(x.i1) && hr(x.f1) ? { i1: x.i1, f1: x.f1, i2: hr(x.i2), f2: hr(x.f2) } : null), aulas: sete(z.aulas, x => hr(x.i) && hr(x.f) ? { i: x.i, f: x.f } : null), ate: dataOk(String(z.ate || '')) ? z.ate : '', desde: dataOk(String(z.desde || '')) ? z.desde : '', sai: hr(z.sai) || '18:00', kmAulas: num(z.kmAulas) > 0 && num(z.kmAulas) < 1000 ? num(z.kmAulas) : '', pausas: (Array.isArray(z.pausas) ? z.pausas : []).slice(0, 60).map(seguro).filter(p => dataOk(String(p.de || '')) && dataOk(String(p.ate || '')) && p.ate >= p.de).map(p => ({ de: p.de, ate: p.ate, nome: limpaTexto(p.nome, 40) })) }; }
     out.provas = (Array.isArray(out.provas) ? out.provas : []).filter(x => x && typeof x === 'object' && dataOk(String(x.data || ''))).map(x => ({ id: String(x.id || novoId()).replace(/[^A-Za-z0-9_-]/g, '') || novoId(), data: x.data, disc: limpaTexto(x.disc, 60), hora: horaOk(x.hora) ? x.hora : '' }));
     { const u = seguro(out.ui), i = seguro(u.inicio), lst = x => Array.isArray(x) ? x.filter(c => typeof c === 'string').slice(0, 40) : []; out.ui = { cor: ['rosa', 'verde', 'azul', 'petroleo', 'grafite'].indexOf(u.cor) >= 0 ? u.cor : 'lilas', escondidas: lst(u.escondidas), visita: u.visita ? 1 : 0, semana: dataOk(String(u.semana || '')) ? u.semana : '', ass: { nome: limpaTexto(seguro(u.ass).nome, 20).trim() || 'Lumi', auto: seguro(u.ass).auto ? 1 : 0 } }; if (i.ordem) { const o = seguro(i.ordem); out.ui.inicio = { ordem: { topo: lst(o.topo), previsao: lst(o.previsao), gastos: lst(o.gastos), planos: lst(o.planos) }, off: lst(i.off) }; } const nc = seguro(u.nomesContas), m = {}; CONTAS_APP.forEach(k => { const v = limpaTexto(nc[k], 30).replace(/[<>]/g, ' ').trim(); if (v && v !== k) m[k] = v; }); if (Object.keys(m).length) out.ui.nomesContas = m; if (Array.isArray(u.fab)) out.ui.fab = lst(u.fab); if (u.cal) { const k = seguro(u.cal), t = seguro(k.t), o = {}; ['lem', 'prova', 'pag'].forEach(n => { const x = seguro(t[n]); o[n] = { h: limpaTexto(x.h, 5), a1: Number(x.a1), a2: Number(x.a2) }; }); out.ui.cal = { off: lst(k.off), meses: Number(k.meses) || 12, t: o }; } }
     out.lembretes = (Array.isArray(out.lembretes) ? out.lembretes : []).filter(x => x && typeof x === 'object' && dataOk(String(x.data || '')) && x.txt).map(x => ({ id: String(x.id || novoId()).replace(/[^A-Za-z0-9_-]/g, '') || novoId(), data: x.data, txt: limpaTexto(x.txt, 120), feito: x.feito ? 1 : 0 })).filter(x => !x.feito || x.data >= addDiasIso(hojeIso(), -30));
-    { const limpa = z => ({ nome: limpaTexto(z.nome, 40).trim() || 'Dívida', total: num(z.total), mensal: num(z.mensal) > 0 && num(z.mensal) < 1e6 ? num(z.mensal) : '', dia: +z.dia >= 1 && +z.dia <= 31 ? +z.dia : '', pagos: (Array.isArray(z.pagos) ? z.pagos : []).slice(0, 600).map(seguro).filter(p => dataOk(String(p.data || '')) && num(p.valor) > 0 && num(p.valor) < 1e6).map(p => ({ id: String(p.id || novoId()).replace(/[^A-Za-z0-9_-]/g, '') || novoId(), data: p.data, valor: num(p.valor) })) }), ok = z => num(z.total) > 0 && num(z.total) < 1e6; const z = seguro(out.divida); if (out.divida && ok(z)) out.divida = limpa(z); else delete out.divida;
+    { const limpa = z => ({ nome: limpaTexto(z.nome, 40).trim() || 'Dívida', total: num(z.total), mensal: num(z.mensal) > 0 && num(z.mensal) < 1e6 ? num(z.mensal) : '', taxa: num(z.taxa) > 0 && num(z.taxa) < 100 ? num(z.taxa) : '', dia: +z.dia >= 1 && +z.dia <= 31 ? +z.dia : '', pagos: (Array.isArray(z.pagos) ? z.pagos : []).slice(0, 600).map(seguro).filter(p => dataOk(String(p.data || '')) && num(p.valor) > 0 && num(p.valor) < 1e6).map(p => ({ id: String(p.id || novoId()).replace(/[^A-Za-z0-9_-]/g, '') || novoId(), data: p.data, valor: num(p.valor), juros: num(p.juros) > 0 && num(p.juros) <= num(p.valor) ? num(p.juros) : 0 })) }), ok = z => num(z.total) > 0 && num(z.total) < 1e6; const z = seguro(out.divida); if (out.divida && ok(z)) out.divida = limpa(z); else delete out.divida;
       if (out.notas !== undefined) { const nn = v => E.has(v) && String(v).trim() !== '' && isFinite(+v) ? +v : ''; out.notas = (Array.isArray(out.notas) ? out.notas : []).slice(0, 200).map(seguro).map(x => ({ id: String(x.id || '').replace(/[^A-Za-z0-9_-]/g, '') || novoId(), nome: limpaTexto(x.nome, 90), nota: nn(x.nota), ects: nn(x.ects), para: limpaTexto(x.para, 90), peso: nn(x.peso), ectsPara: nn(x.ectsPara), fase: x.fase === 'Atual' ? 'Atual' : 'Anterior', sem: nn(x.sem) })); }
       { const nn = v => E.has(v) && String(v).trim() !== '' && isFinite(+v) ? +v : '', ids = v => String(v || '').replace(/[^A-Za-z0-9_-]/g, '') || novoId(), dt = v => dataOk(String(v || '')) && String(v).length === 10 ? String(v) : '', li = k => (Array.isArray(out[k]) ? out[k] : []).slice(0, 200).map(seguro);
         if (out.testes !== undefined) out.testes = li('testes').map(x => ({ id: ids(x.id), disc: limpaTexto(x.disc, 60), tipo: ['Teste', 'Trabalho', 'Exame', 'Apresentação'].indexOf(x.tipo) >= 0 ? x.tipo : 'Teste', data: dt(x.data), hora: horaOk(x.hora) ? x.hora : '', peso: nn(x.peso), nota: nn(x.nota) }));
@@ -6891,6 +7233,10 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
         if (out.desejos !== undefined) out.desejos = li('desejos').map(x => ({ id: ids(x.id), nome: limpaTexto(x.nome, 60), preco: nn(x.preco), prio: nn(x.prio) })); }
       { const gs = (Array.isArray(out.garantias) ? out.garantias : []).slice(0, 200).map(seguro).filter(g => dataOk(String(g.data || '')) && String(g.data).length === 10).map(g => ({ id: String(g.id || '').replace(/[^A-Za-z0-9_-]/g, '') || novoId(), nome: limpaTexto(g.nome, 60).trim() || 'Sem nome', data: g.data, anos: num(g.anos) >= 1 && num(g.anos) <= 30 ? Math.floor(num(g.anos)) : 3, valor: num(g.valor) > 0 && num(g.valor) < 1e6 ? num(g.valor) : '', visto: g.visto ? 1 : 0 })); if (gs.length) out.garantias = gs; else delete out.garantias; }
       const mais = (Array.isArray(out.dividas) ? out.dividas : []).slice(0, 20).map(seguro).filter(ok).map(x => Object.assign(limpa(x), { id: String(x.id || '').replace(/[^A-Za-z0-9_-]/g, '') || novoId() })); if (mais.length) out.dividas = mais; else delete out.dividas; }
+    ['naoTrab', 'pontesNao'].forEach(k => { if (out[k] !== undefined) out[k] = (Array.isArray(out[k]) ? out[k] : []).filter((d, i, l) => typeof d === 'string' && d.length === 10 && dataOk(d) && l.indexOf(d) === i).slice(-1000); });
+    if (out.diaNotas !== undefined) { const o = seguro(out.diaNotas), r = {}; Object.keys(o).filter(k => /^\d{4}-\d{2}-\d{2}$/.test(k) && typeof o[k] === 'string' && o[k].trim()).sort().slice(-800).forEach(k => { r[k] = o[k].replace(/[\u0000-\u001F]/g, ' ').trim().slice(0, 120); }); out.diaNotas = r; }
+    if (out.sobraUsada !== undefined) out.sobraUsada = (Array.isArray(out.sobraUsada) ? out.sobraUsada : []).filter((k, i, l) => typeof k === 'string' && /^\d{4}-\d{2}$/.test(k) && l.indexOf(k) === i).slice(-120);
+    if (out.recibos !== undefined) { const o = seguro(out.recibos), r = {}, n = v => String(v).trim() !== '' && isFinite(+v) && +v >= 0 && +v < 1e7 ? +v : ''; Object.keys(o).filter(k => /^\d{4}-\d{2}$/.test(k)).sort().slice(-240).forEach(k => { const x = seguro(o[k]); r[k] = { liq: n(x.liq), cartao: n(x.cartao), irs: n(x.irs) }; }); out.recibos = r; }
     out.acertos = (Array.isArray(out.acertos) ? out.acertos : []).filter(x => x && typeof x === 'object' && num(x.valor) > 0).map(x => ({ id: String(x.id || novoId()).replace(/[^A-Za-z0-9_-]/g, '') || novoId(), quem: limpaTexto(x.quem, 60), prep: /^(ao|à|aos|às)$/.test(x.prep) ? x.prep : 'a', valor: num(x.valor), desc: limpaTexto(x.desc, 80), data: dataOk(String(x.data || '')) ? x.data : hojeIso(), sentido: x.sentido === 'devo' ? 'devo' : 'deve' }));
     out.fixas.forEach(f => {   // os ids entram em atributos HTML e em ações separadas por ":", por isso só ficam letras, números, _ e -
       const limpo = String(f.id).replace(/[^A-Za-z0-9_-]/g, '');
@@ -7290,6 +7636,8 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
     else if (act === 'hz-d') { if (hzEd) { hzEd.d[+a1] = !hzEd.d[+a1]; b.setAttribute('aria-pressed', hzEd.d[+a1]); } }
     else if (act === 'hz-ok') { if (hzEd) hzGuarda(); }
     else if (act === 'hz-reg') hzRegista(a1);
+    else if (act === 'hz-ponte') { const d = hzDia, antes = JSON.stringify(S), l = S.pontesNao || [], tem = l.indexOf(d) >= 0; S.pontesNao = tem ? l.filter(x => x !== d) : l.concat(d); hzDia = ''; queueSave(); render(); aviso(diaTxt(d) + (tem ? ' volta a ser ponte.' : ' passa a dia de trabalho.'), voltaAtras(antes)); }
+    else if (act === 'hz-nao') { const d = hzDia, antes = JSON.stringify(S), l = S.naoTrab || [], tem = l.indexOf(d) >= 0; S.naoTrab = tem ? l.filter(x => x !== d) : l.concat(d); hzDia = ''; queueSave(); render(); aviso(diaTxt(d) + (tem ? ' volta a contar como trabalho.' : ' marcado como não trabalhado.'), voltaAtras(antes)); }
     else if (act === 'hz-fer') { const d = hzDia, antes = JSON.stringify(S), tem = feriasSetUi().has(d); if (tem) tirarFerias(S, d); else S.ferias.push({ de: d, ate: d }); S.ferias = normFerias(S.ferias); hzDia = ''; queueSave(); renderKeep(); aviso(tem ? 'Férias desmarcadas.' : 'Férias marcadas a ' + dm(d) + '.', voltaAtras(antes)); }
     else if (act === 'pv-ok') { const v = id => ((document.getElementById(id) || {}).value || '').trim(), antes = JSON.stringify(S); if (!Array.isArray(S.provas)) S.provas = []; S.provas.push({ id: novoId(), data: hzDia, disc: limpaTexto(v('pv-d'), 60), hora: horaOk(v('pv-h')) ? v('pv-h') : '' }); const d = hzDia; hzDia = ''; queueSave(); renderKeep(); aviso('Prova marcada a ' + dm(d) + '.', voltaAtras(antes)); }
     else if (act === 'pv-x') { const antes = JSON.stringify(S); S.provas = (S.provas || []).filter(p => p.id !== a1); hzDia = ''; queueSave(); renderKeep(); aviso('Prova apagada.', voltaAtras(antes)); }
@@ -7586,9 +7934,13 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
       const nome = 'planner-' + hojeIso() + '.json', dados = JSON.stringify(S, null, 1);
       let feito = false;
       try { const dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; if (dl) { await dl.save({ filename: nome, data: dados }); feito = true; } } catch (e) { feito = null; /* a pessoa recusou */ }
+      if (feito === false) {   // telemóvel: a folha de partilha (Ficheiros, OneDrive, iCloud…)
+        try { const fi = new File([dados], nome, { type: 'application/json' }); if (navigator.canShare && navigator.canShare({ files: [fi] })) { await navigator.share({ files: [fi], title: nome }); feito = true; } } catch (e) { feito = e && e.name === 'AbortError' ? null : false; }
+      }
       if (feito === false) {   // aberta como ficheiro no computador: descarrega pelo navegador
         try { const u = URL.createObjectURL(new Blob([dados], { type: 'application/json' })), a = document.createElement('a'); a.href = u; a.download = nome; a.style.display = 'none'; (document.body || document.head).appendChild(a); a.click(); setTimeout(() => { try { a.remove(); URL.revokeObjectURL(u); } catch (e) { } }, 1000); feito = true; } catch (e) { feito = false; }
       }
+      if (feito === true) { try { localStorage.setItem('planner-m-ficheiro', String(Date.now())); } catch (e) { } renderKeep(); }
       if (feito) { S.ultimaCopia = hojeIso(); queueSave(); }   // lembra a data da última cópia em ficheiro (e vai com os dados para o outro aparelho)
       aviso(feito ? 'Cópia guardada: ' + nome : feito === null ? 'A cópia não foi guardada.' : 'Não foi possível guardar a cópia neste navegador.');
     }
@@ -7612,11 +7964,11 @@ main.oculto input.vvc:not(:focus) { filter: blur(6px); }
   try { window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (tema === 'auto') renderKeep(); }); } catch (e) { }
   render();
   connect().then(() => setTimeout(visitaTalvez, 2500));
+  guardaVersao();
+  discretoAuto();
+  if (navigator.serviceWorker && navigator.serviceWorker.controller) { let avisado = false; navigator.serviceWorker.addEventListener('controllerchange', () => { if (avisado) return; avisado = true; versaoNova = true; renderKeep(); aviso('Há uma versão nova da app.', () => location.reload(), 'Atualizar'); }); }
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').then(r => document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') r.update().catch(() => { }); })).catch(() => { });   // abre sem internet
 })();
-
-
-  if (navigator.serviceWorker && navigator.serviceWorker.controller) { let avisado = false; navigator.serviceWorker.addEventListener('controllerchange', () => { if (avisado) return; avisado = true; aviso('Há uma versão nova da app.', () => location.reload(), 'Atualizar'); }); }
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });   // abre sem internet
 </script>
 
 </body></html>
